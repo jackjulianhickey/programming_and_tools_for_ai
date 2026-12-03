@@ -3,7 +3,7 @@
 ← Back to [Master Interview Playbook](./README.md)
 
 **Module:** CT5148 — Programming and Tools for AI  
-**Source Directory:** [`assignment_01/W03/`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03)  
+**Source Directory:** [`assignment_01/W03/`](../assignment_01/W03)  
 **Core Week 03 Themes:** Key functions (`sorted` / `max` with `lambda`), in-place mutation vs returning new objects, structural recursion over nested lists and JSON Bill-of-Materials (BOM) trees, eager list comprehensions vs lazy generators (`yield` / `yield from`), passing state *down* a recursion (`prefix`), and non-mutating functional tree updates (`repriced`).
 
 > **Why Week 03 Matters for 8–10 Marks:** Recursion, call-stack depth (`O(d)`), lazy generator evaluation, and non-mutating tree copying (`E06`–`E08`) are prime 8–10 mark interview territory. Expect the interviewer to ask you to trace recursive frames by hand, distinguish a `generator` object from a `list`, and prove why `repriced` does not mutate the caller's input tree.
@@ -31,37 +31,37 @@
 
 | Exercise File | Functions | Difficulty Tier | Time Complexity | Auxiliary Space Complexity |
 | :--- | :--- | :--- | :--- | :--- |
-| [E01_bom.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py) | [`unit_mass`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L57-L78), [`parts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L81-L97) | Reference (Given) | `O(N)` | `O(d)` call/generator stack |
-| [E02_sort_by_key.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py) | [`sort_by_mass`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L14-L30) | Warm-up | `O(n log n)` | `O(n)` (new sorted list) |
-| [E02_sort_by_key.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py) | [`heaviest`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L33-L43) | Warm-up | `O(n)` | `O(1)` |
-| [E03_nested_sum.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E03_nested_sum.py) | [`nested_sum`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E03_nested_sum.py#L11-L33) | Warm-up / Moderate | `O(N)` | `O(d)` call + generator frames |
-| [E04_flatten.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E04_flatten.py) | [`flatten`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E04_flatten.py#L11-L37) | Moderate | `O(N + L * d)` (`O(N^2)` worst skew) | `O(L + d)` (`O(L)` output + `O(d)` stack) |
-| [E05_count_parts.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py) | [`count_parts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py#L27-L44), [`deepest`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py#L47-L63) | Moderate | `O(N)` | `O(d)` call + generator frames |
-| [E06_apply_fn.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py) | [`apply_fn_to_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L24-L47) | Moderate | `O(n)` (assuming `fn` is `O(1)`) | `O(n)` (eager output list) |
-| [E06_apply_fn.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py) | [`apply_fn_to_list_gen`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L50-L74) | Hard (8–10 Mark Target) | `O(1)` at call; `O(1)` per `next()` | `O(1)` (lazy generator state) |
-| [E07_part_paths.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py) | [`part_paths`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py#L27-L63) | Hard (8–10 Mark Target) | `O(N * S + L * d)` | `O(L * S + d * S)` |
-| [E07_part_paths.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py) | [`find_part`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py#L66-L94) | Hard (8–10 Mark Target) | `O(d * (b + S))` | `O(d * S)` (recursive string slices) |
-| [E08_bom_json.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py) | [`load_bom`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L30-L41), [`save_bom`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L73-L96) | Moderate | `O(N)` (JSON serialization) | `O(N)` (`load_bom`) / `O(d)` (`save_bom`) |
-| [E08_bom_json.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py) | [`repriced`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L44-L70) | Hard (8–10 Mark Target) | `O(N)` | `O(N)` new tree (`O(d)` call stack) |
+| [E01_bom.py](../assignment_01/W03/E01_bom.py) | [`unit_mass`](../assignment_01/W03/E01_bom.py#L57-L78), [`parts`](../assignment_01/W03/E01_bom.py#L81-L97) | Reference (Given) | `O(N)` | `O(d)` call/generator stack |
+| [E02_sort_by_key.py](../assignment_01/W03/E02_sort_by_key.py) | [`sort_by_mass`](../assignment_01/W03/E02_sort_by_key.py#L14-L30) | Warm-up | `O(n log n)` | `O(n)` (new sorted list) |
+| [E02_sort_by_key.py](../assignment_01/W03/E02_sort_by_key.py) | [`heaviest`](../assignment_01/W03/E02_sort_by_key.py#L33-L43) | Warm-up | `O(n)` | `O(1)` |
+| [E03_nested_sum.py](../assignment_01/W03/E03_nested_sum.py) | [`nested_sum`](../assignment_01/W03/E03_nested_sum.py#L11-L33) | Warm-up / Moderate | `O(N)` | `O(d)` call + generator frames |
+| [E04_flatten.py](../assignment_01/W03/E04_flatten.py) | [`flatten`](../assignment_01/W03/E04_flatten.py#L11-L37) | Moderate | `O(N + L * d)` (`O(N^2)` worst skew) | `O(L + d)` (`O(L)` output + `O(d)` stack) |
+| [E05_count_parts.py](../assignment_01/W03/E05_count_parts.py) | [`count_parts`](../assignment_01/W03/E05_count_parts.py#L27-L44), [`deepest`](../assignment_01/W03/E05_count_parts.py#L47-L63) | Moderate | `O(N)` | `O(d)` call + generator frames |
+| [E06_apply_fn.py](../assignment_01/W03/E06_apply_fn.py) | [`apply_fn_to_list`](../assignment_01/W03/E06_apply_fn.py#L24-L47) | Moderate | `O(n)` (assuming `fn` is `O(1)`) | `O(n)` (eager output list) |
+| [E06_apply_fn.py](../assignment_01/W03/E06_apply_fn.py) | [`apply_fn_to_list_gen`](../assignment_01/W03/E06_apply_fn.py#L50-L74) | Hard (8–10 Mark Target) | `O(1)` at call; `O(1)` per `next()` | `O(1)` (lazy generator state) |
+| [E07_part_paths.py](../assignment_01/W03/E07_part_paths.py) | [`part_paths`](../assignment_01/W03/E07_part_paths.py#L27-L63) | Hard (8–10 Mark Target) | `O(N * S + L * d)` | `O(L * S + d * S)` |
+| [E07_part_paths.py](../assignment_01/W03/E07_part_paths.py) | [`find_part`](../assignment_01/W03/E07_part_paths.py#L66-L94) | Hard (8–10 Mark Target) | `O(d * (b + S))` | `O(d * S)` (recursive string slices) |
+| [E08_bom_json.py](../assignment_01/W03/E08_bom_json.py) | [`load_bom`](../assignment_01/W03/E08_bom_json.py#L30-L41), [`save_bom`](../assignment_01/W03/E08_bom_json.py#L73-L96) | Moderate | `O(N)` (JSON serialization) | `O(N)` (`load_bom`) / `O(d)` (`save_bom`) |
+| [E08_bom_json.py](../assignment_01/W03/E08_bom_json.py) | [`repriced`](../assignment_01/W03/E08_bom_json.py#L44-L70) | Hard (8–10 Mark Target) | `O(N)` | `O(N)` new tree (`O(d)` call stack) |
 
 ---
 
 ## Reference Context — `E01_bom.py` (Given Code)
 
-**File:** [E01_bom.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py) | **Data:** [bicycle.json](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/data/bicycle.json)
+**File:** [E01_bom.py](../assignment_01/W03/E01_bom.py) | **Data:** [bicycle.json](../assignment_01/W03/data/bicycle.json)
 
-Every tree exercise in Week 03 (`E05`, `E07`, `E08`) operates on the **Bill of Materials (BOM)** tree introduced in [E01_bom.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py). Make sure you know its exact data shape cold:
+Every tree exercise in Week 03 (`E05`, `E07`, `E08`) operates on the **Bill of Materials (BOM)** tree introduced in [E01_bom.py](../assignment_01/W03/E01_bom.py). Make sure you know its exact data shape cold:
 
 ### 1. The Two Node Shapes in a BOM Tree
 Every node is a Python `dict`, and every subtree is itself a valid BOM:
-- **Bought part (Leaf / Base Case):** Has `"name"`, `"qty"`, `"material"`, `"mass"` (and `"cost"` in [bicycle.json](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/data/bicycle.json)), and **no `"children"` key**.
+- **Bought part (Leaf / Base Case):** Has `"name"`, `"qty"`, `"material"`, `"mass"` (and `"cost"` in [bicycle.json](../assignment_01/W03/data/bicycle.json)), and **no `"children"` key**.
   - Example: `{"name": "spoke", "qty": 32, "material": "steel", "mass": 5, "cost": 0.40}`
 - **Built assembly (Internal Node / Recursive Case):** Has `"name"`, `"qty"`, and `"children"` (a `list` of child node dicts), and **no `"mass"`, `"material"`, or `"cost"` key**.
   - Example: `bicycle` (`qty: 1`, 5 children: `wheel`, `frame`, `handlebar`, `saddle`, `chain`), where `wheel` (`qty: 2`) itself has 4 leaf children (`rim`, `spoke`, `hub`, `tyre`).
 
 ### 2. Key Functions in `E01_bom.py`
-- [`everything`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L37-L43) & [`is_steel`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L46-L54): Predicate functions (`dict -> bool`) passed into `unit_mass` via its `keep` parameter. Notice `is_steel(node)` accesses `node["material"]` directly — it never crashes on `bicycle` or `wheel` (which have no `"material"` key) **only because** `unit_mass` calls `keep(node)` *inside* the leaf base case!
-- [`unit_mass`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L57-L78):
+- [`everything`](../assignment_01/W03/E01_bom.py#L37-L43) & [`is_steel`](../assignment_01/W03/E01_bom.py#L46-L54): Predicate functions (`dict -> bool`) passed into `unit_mass` via its `keep` parameter. Notice `is_steel(node)` accesses `node["material"]` directly — it never crashes on `bicycle` or `wheel` (which have no `"material"` key) **only because** `unit_mass` calls `keep(node)` *inside* the leaf base case!
+- [`unit_mass`](../assignment_01/W03/E01_bom.py#L57-L78):
   ```python
   def unit_mass(node, keep=everything):
       if "mass" in node:
@@ -69,7 +69,7 @@ Every node is a Python `dict`, and every subtree is itself a valid BOM:
       return sum(c["qty"] * unit_mass(c, keep) for c in node["children"])
   ```
   - **Crucial detail (`unit_mass` ignores `node["qty"]` at the top level):** Calling `unit_mass(wheel)` returns `1060` (`380 + 32*5 + 200 + 320`), **not** `2120`, even though `wheel["qty"] == 2`! Why? Because `unit_mass` computes the mass of **one** unit of `node`; the parent (`bicycle`) is responsible for multiplying `c["qty"] * unit_mass(c, keep)`. If `unit_mass` also multiplied by `node["qty"]`, quantities would get squared down the tree!
-- [`parts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L81-L97):
+- [`parts`](../assignment_01/W03/E01_bom.py#L81-L97):
   ```python
   def parts(node):
       if "children" not in node:
@@ -86,8 +86,8 @@ Every node is a Python `dict`, and every subtree is itself a valid BOM:
 
 ## `E02_sort_by_key.py` — `sort_by_mass` & `heaviest`
 
-- **File:** [E02_sort_by_key.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E02_sort_by_key.py))
-- **Symbols:** [`sort_by_mass`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L14-L30), [`heaviest`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L33-L43)
+- **File:** [E02_sort_by_key.py](../assignment_01/W03/E02_sort_by_key.py) (Compare: [Official Solution](../week_03/W03_Solutions/E02_sort_by_key.py))
+- **Symbols:** [`sort_by_mass`](../assignment_01/W03/E02_sort_by_key.py#L14-L30), [`heaviest`](../assignment_01/W03/E02_sort_by_key.py#L33-L43)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -110,7 +110,7 @@ def heaviest(pairs):
 - **Line-by-Line & Variable Breakdown:**
   - `pairs` (parameter): Expected to be an iterable (typically `list[tuple[str, int | float]]`) of `(name, mass)` pairs.
   - `lambda p: p[1]` (anonymous key function): Called **once per element** (the *decorate-sort-undecorate* / Schwartzian transform pattern in CPython). Here `p` stands for a single `(name, mass)` pair, and `p[1]` selects its numeric mass for comparison instead of Python's default tuple comparison (which would sort alphabetically by `p[0]` first!).
-  - `[0]` at the end of [`heaviest`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L43): `max(...)` returns the winning *tuple* (e.g. `('frame', 2200)`), not the key value `2200`; indexing `[0]` extracts `'frame'`.
+  - `[0]` at the end of [`heaviest`](../assignment_01/W03/E02_sort_by_key.py#L43): `max(...)` returns the winning *tuple* (e.g. `('frame', 2200)`), not the key value `2200`; indexing `[0]` extracts `'frame'`.
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
 - **Types:**
@@ -147,7 +147,7 @@ def heaviest(pairs):
     1. Asymptotically slower: `O(n log n)` time and `O(n)` memory instead of `O(n)` time and `O(1)` memory.
     2. Subtle tie-breaking difference: on `[("handlebar", 300), ("chain", 300)]`, `max(...)[0]` returns `'handlebar'` (the first tied item), whereas `sorted(...)[-1][0]` returns `'chain'` (the last tied item)!
   - Alternative to `lambda p: p[1]`: `from operator import itemgetter; itemgetter(1)` runs in C rather than creating a Python stack frame per call, giving slightly lower constant-factor overhead.
-- **Embedded File Question (`# ANSWER` on [Line 46](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L46)):**
+- **Embedded File Question (`# ANSWER` on [Line 46](../assignment_01/W03/E02_sort_by_key.py#L46)):**
   - *Question:* Why does `xs = xs.sort()` throw away your list?
   - *Your written answer:* `# ANSWER: sort returns none so by assigning xs to the return value of sort(xs) you are changing the value to none`
   - **Interview Polish (Watch the syntax slip!):** Your conceptual explanation is spot-on, **but watch out**: in your comment you wrote `sort(xs)` instead of `xs.sort()`. There is **no** built-in `sort(xs)` function in Python (`NameError`). Say explicitly: *"`list.sort()` is a method (`xs.sort()`) that mutates the list in-place and returns `None` — following Python's convention for in-place mutators like `.append()`, `.extend()`, and `.reverse()` so callers don't mistake mutation for copying. Rebinding `xs = xs.sort()` overwrites the variable `xs` with `None`, losing the reference to the newly sorted list."*
@@ -164,8 +164,8 @@ def heaviest(pairs):
 
 ## `E03_nested_sum.py` — `nested_sum`
 
-- **File:** [E03_nested_sum.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E03_nested_sum.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E03_nested_sum.py))
-- **Symbol:** [`nested_sum`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E03_nested_sum.py#L11-L33)
+- **File:** [E03_nested_sum.py](../assignment_01/W03/E03_nested_sum.py) (Compare: [Official Solution](../week_03/W03_Solutions/E03_nested_sum.py))
+- **Symbol:** [`nested_sum`](../assignment_01/W03/E03_nested_sum.py#L11-L33)
 - **Difficulty Tier:** `Warm-up / Moderate`
 
 ### Your Submitted Code
@@ -212,7 +212,7 @@ def nested_sum(items):
 - **Complexity:**
   - **Time:** **`O(N)`** where `N` is the total number of list containers + leaf numbers across all levels. Every node is visited once.
   - **Space:** **`O(d)`** where `d` is the maximum nesting depth. Crucially, because you wrote `sum(nested_sum(x) for x in items)` with a **generator expression** rather than `sum([nested_sum(x) for x in items])` with a list comprehension, no intermediate lists are built at each level — at most `d` function frames and `d` suspended generator frames exist simultaneously on the stack!
-- **Comparison with [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E03_nested_sum.py#L30-L36):**
+- **Comparison with [Official Solution](../week_03/W03_Solutions/E03_nested_sum.py#L30-L36):**
   - The official solution checks `if isinstance(item, list):` *before* recursing inside an explicit `for item in items:` loop, avoiding recursive calls on leaf numbers (`1` call vs `4` calls on `[1, 2, 3]`).
   - Your version is shorter (3 lines vs 7 lines), mirrors `unit_mass`'s node-first recursion pattern, and handles scalar top-level inputs gracefully, at the tiny constant cost of one extra function call per leaf number.
 
@@ -226,8 +226,8 @@ def nested_sum(items):
 
 ## `E04_flatten.py` — `flatten`
 
-- **File:** [E04_flatten.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E04_flatten.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E04_flatten.py))
-- **Symbol:** [`flatten`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E04_flatten.py#L11-L37)
+- **File:** [E04_flatten.py](../assignment_01/W03/E04_flatten.py) (Compare: [Official Solution](../week_03/W03_Solutions/E04_flatten.py))
+- **Symbol:** [`flatten`](../assignment_01/W03/E04_flatten.py#L11-L37)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -289,7 +289,7 @@ def flatten(items):
                  yield from flatten_gen(x)
      ```
      Calling `list(flatten_gen(items))` runs in `O(N)` time (or `O(N * d)` in CPython `yield from` chaining without bytecode flattening, though only `O(d)` memory during lazy iteration!).
-  3. **Comparison with [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E04_flatten.py#L29-L35):** The official solution checks `if isinstance(item, list): out.extend(flatten(item)) else: out.append(item)` — avoiding creating `L` temporary single-element `[items]` lists and avoiding allocating `result = []` before the base case check.
+  3. **Comparison with [Official Solution](../week_03/W03_Solutions/E04_flatten.py#L29-L35):** The official solution checks `if isinstance(item, list): out.extend(flatten(item)) else: out.append(item)` — avoiding creating `L` temporary single-element `[items]` lists and avoiding allocating `result = []` before the base case check.
 
 ### Likely Interview Q&A
 1. **Q: On line 30, you wrote `result = []` before `if not isinstance(items, list): return [items]`. Does that hurt anything?**  
@@ -301,8 +301,8 @@ def flatten(items):
 
 ## `E05_count_parts.py` — `count_parts` & `deepest`
 
-- **File:** [E05_count_parts.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E05_count_parts.py))
-- **Symbols:** [`count_parts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py#L27-L44), [`deepest`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py#L47-L63)
+- **File:** [E05_count_parts.py](../assignment_01/W03/E05_count_parts.py) (Compare: [Official Solution](../week_03/W03_Solutions/E05_count_parts.py))
+- **Symbols:** [`count_parts`](../assignment_01/W03/E05_count_parts.py#L27-L44), [`deepest`](../assignment_01/W03/E05_count_parts.py#L47-L63)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -326,7 +326,7 @@ def deepest(node):
   - `deepest`: *"It computes the height (maximum edge depth) of the BOM tree rooted at `node`: a leaf part has depth `0`, and an assembly node has depth `1` plus the maximum depth among its children."*
 - **Line-by-Line & Variable Breakdown:**
   - `if "children" not in node:` (Lines 42, 60): Distinguishes a bought leaf part from a built assembly node.
-  - `x["qty"] * count_parts(x)` (Line 44): Multiplies how many physical parts live inside *one* child `x` by how many copies of `x` go into `node` (e.g., `2` wheels × `35` parts per wheel = `70` wheel parts). Notice `count_parts` has the **exact same recursive shape** as [`unit_mass`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E01_bom.py#L57-L78), with `1` replacing `node["mass"]`!
+  - `x["qty"] * count_parts(x)` (Line 44): Multiplies how many physical parts live inside *one* child `x` by how many copies of `x` go into `node` (e.g., `2` wheels × `35` parts per wheel = `70` wheel parts). Notice `count_parts` has the **exact same recursive shape** as [`unit_mass`](../assignment_01/W03/E01_bom.py#L57-L78), with `1` replacing `node["mass"]`!
   - `1 + max(deepest(x) for x in node["children"])` (Line 63): Post-order aggregation where `+ 1` counts the edge from `node` down to its deepest child, and `qty` is irrelevant because having 2 wheels doesn't make the hierarchy deeper!
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
@@ -357,7 +357,7 @@ def deepest(node):
 - **Complexity:**
   - Both `count_parts` and `deepest` visit every node in the tree once: **Time `O(N)`** where `N` is the number of nodes in the BOM tree (`10` dict nodes for `bicycle`, NOT `74` — notice we multiply by `32` in `O(1)` arithmetic rather than visiting `spoke` 32 times!).
   - **Space `O(d)`** where `d` is tree height (`d = 2` for `bicycle`), since both `sum(...)` and `max(...)` consume generator expressions lazily (`O(1)` space per active stack frame).
-- **Comparison with [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E05_count_parts.py#L42-L62):** Identical logic and complexity (only loop variable `x` vs `c`). Also note: in [`E08_bom_json.py`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L23-L27), you could even express `count_parts(node)` using higher-order functions if leaves had a key, or generalize `unit_mass(node, value_fn)` where `count_parts` passes `lambda _: 1`!
+- **Comparison with [Official Solution](../week_03/W03_Solutions/E05_count_parts.py#L42-L62):** Identical logic and complexity (only loop variable `x` vs `c`). Also note: in [`E08_bom_json.py`](../assignment_01/W03/E08_bom_json.py#L23-L27), you could even express `count_parts(node)` using higher-order functions if leaves had a key, or generalize `unit_mass(node, value_fn)` where `count_parts` passes `lambda _: 1`!
 
 ### Likely Interview Q&A
 1. **Q: Why did `len(list(parts(bicycle)))` in `E01` give `8`, whereas `count_parts(bicycle)` gives `74`?**  
@@ -369,8 +369,8 @@ def deepest(node):
 
 ## `E06_apply_fn.py` — `apply_fn_to_list` & `apply_fn_to_list_gen`
 
-- **File:** [E06_apply_fn.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E06_apply_fn.py))
-- **Symbols:** [`naturals`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L16-L21), [`apply_fn_to_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L24-L47), [`apply_fn_to_list_gen`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L50-L74)
+- **File:** [E06_apply_fn.py](../assignment_01/W03/E06_apply_fn.py) (Compare: [Official Solution](../week_03/W03_Solutions/E06_apply_fn.py))
+- **Symbols:** [`naturals`](../assignment_01/W03/E06_apply_fn.py#L16-L21), [`apply_fn_to_list`](../assignment_01/W03/E06_apply_fn.py#L24-L47), [`apply_fn_to_list_gen`](../assignment_01/W03/E06_apply_fn.py#L50-L74)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)` (Eager vs Lazy Evaluation & Generators)
 
 ### Your Submitted Code
@@ -431,7 +431,7 @@ def apply_fn_to_list_gen(fn, g):
     - Calling `apply_fn_to_list_gen(fn, g)`: **Time `O(1)`**, **Space `O(1)`**.
     - Advancing one step `next(...)`: **Time `O(1)`**, **Space `O(1)`**.
     - Consuming `k` items from an infinite stream: **Time `O(k)`**, **Space `O(1)`** (if processed one by one without storing in a list!).
-- **Comparison with [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_03/W03_Solutions/E06_apply_fn.py#L42-L71) & Built-in `map`:**
+- **Comparison with [Official Solution](../week_03/W03_Solutions/E06_apply_fn.py#L42-L71) & Built-in `map`:**
   1. In `apply_fn_to_list`, the official solution wrote `[fn(x) for x in L]` (a true **list comprehension**), whereas you wrote `list(fn(x) for x in L)` (`list()` around a **generator expression**). Both are `O(n)` time and `O(n)` space, though `[fn(x) for x in L]` has a smaller constant factor in CPython because it avoids allocating a generator object, avoids repeated generator frame suspension/resumption, and can pre-allocate list capacity when `L` defines `__len__`.
   2. In `apply_fn_to_list_gen`, the official solution wrote:
      ```python
@@ -440,7 +440,7 @@ def apply_fn_to_list_gen(fn, g):
      ```
      Your `yield from (fn(x) for x in g)` is functionally identical and equally lazy (`O(1)` memory), just creating two generator frames (the outer generator function delegating to the inner generator expression) instead of one! Note also that `return (fn(x) for x in g)` (without `yield from`) would *also* return a single generator object!
   3. Built-in `map(fn, g)` in Python 3 is implemented in C as a lazy iterator just like `apply_fn_to_list_gen`.
-- **Embedded File Question (`# ANSWER` on [Line 89](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L89)):**
+- **Embedded File Question (`# ANSWER` on [Line 89](../assignment_01/W03/E06_apply_fn.py#L89)):**
   - *Your written answer:* `# ANSWER: the first one would get stuck in a loop as it tries to process all elements immediately. The second one processes elements one by when and only when requested.` *(minor typo: "one by when" → "one by one")*.
   - **Interview Polish:** Mention **both** non-termination **and** memory exhaustion (`MemoryError`): `apply_fn_to_list` uses **eager evaluation** — it must exhaust `L` and store every element in RAM before returning, so on an infinite generator like `naturals()` it loops until memory runs out. `apply_fn_to_list_gen` uses **lazy evaluation** — returning a generator immediately in `O(1)` space and computing elements on-demand one `next()` at a time.
 
@@ -456,8 +456,8 @@ def apply_fn_to_list_gen(fn, g):
 
 ## `E07_part_paths.py` — `part_paths` & `find_part`
 
-- **File:** [E07_part_paths.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py) *(Extension Exercise — no official solution file released)*
-- **Symbols:** [`part_paths`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py#L27-L63), [`find_part`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py#L66-L94)
+- **File:** [E07_part_paths.py](../assignment_01/W03/E07_part_paths.py) *(Extension Exercise — no official solution file released)*
+- **Symbols:** [`part_paths`](../assignment_01/W03/E07_part_paths.py#L27-L63), [`find_part`](../assignment_01/W03/E07_part_paths.py#L66-L94)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -554,8 +554,8 @@ def find_part(node, path):
 
 ## `E08_bom_json.py` — `load_bom`, `repriced` & `save_bom`
 
-- **File:** [E08_bom_json.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py) *(Extension Exercise — no official solution file released)*
-- **Symbols:** [`unit_total`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L23-L27) *(given)*, [`load_bom`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L30-L41), [`repriced`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L44-L70), [`save_bom`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L73-L96)
+- **File:** [E08_bom_json.py](../assignment_01/W03/E08_bom_json.py) *(Extension Exercise — no official solution file released)*
+- **Symbols:** [`unit_total`](../assignment_01/W03/E08_bom_json.py#L23-L27) *(given)*, [`load_bom`](../assignment_01/W03/E08_bom_json.py#L30-L41), [`repriced`](../assignment_01/W03/E08_bom_json.py#L44-L70), [`save_bom`](../assignment_01/W03/E08_bom_json.py#L73-L96)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)` (Shallow vs Deep Copy, Immutability & JSON I/O)
 
 ### Your Submitted Code
@@ -604,7 +604,7 @@ def save_bom(bom, path):
      - `bicycle` gets new `"children"` list of 5 new dicts.
   2. `unit_total(bom, key="cost")` is still `279.6`; `round(unit_total(dearer, key="cost"), 2)` is `295.46` (`144.60` of steel × `0.10` = `+14.46`... wait: steel cost in `bicycle.json` is `2*(32*0.40 + 12.00) + 95.00 + 14.00 = 2*24.80 + 109.00 = 158.60`; `158.60 * 0.10 = 15.86`; `279.60 + 15.86 = 295.46`!).
 - **"What If the Caller Passed...?" (Edge Cases — READ #1 & #2 CAREFULLY!):**
-  1. **CRITICAL QUIRK IN `save_bom` ([Line 95](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L95)): `with open((DATA / path), "w") as f:`!**
+  1. **CRITICAL QUIRK IN `save_bom` ([Line 95](../assignment_01/W03/E08_bom_json.py#L95)): `with open((DATA / path), "w") as f:`!**
      - *Why did the doctest pass when `path = Path(tempfile.mkdtemp()) / "dearer.json"`?*  
        Because in Python's `pathlib`, joining any path with an **absolute** path on the right (`DATA / Path("/tmp/.../dearer.json")`) **discards the left-hand path `DATA`** and evaluates to `Path("/tmp/.../dearer.json")`!
      - *What if a caller passes a **relative** path, like `save_bom(dearer, "out.json")`?*  
@@ -639,9 +639,9 @@ def save_bom(bom, path):
 
 Review these 6 points for 60 seconds right before walking into the interview — if the lecturer probes any of them, already knowing the answer turns a trap into easy top marks:
 
-1. **[`E02_sort_by_key.py` L46](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E02_sort_by_key.py#L46):** Your `# ANSWER` comment says `sort(xs)` instead of `xs.sort()`. Clarify verbally that `.sort()` is a **list method** (`xs.sort()`), whereas `sorted(xs)` is the built-in function.
-2. **[`E04_flatten.py` L30](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E04_flatten.py#L30):** `result = []` runs *before* the base-case `if not isinstance(items, list): return [items]`, allocating an unused empty list on every leaf call. Also remember that copying lists up `d` levels costs `O(N + L * d)` time.
-3. **[`E05_count_parts.py` L63](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E05_count_parts.py#L63):** If an assembly node has `"children": []` (empty list), `deepest` raises `ValueError: max() iterable argument is empty`.
-4. **[`E06_apply_fn.py` L47 & L74](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E06_apply_fn.py#L47):** `list(fn(x) for x in L)` wraps a **generator expression** in `list()` (vs list comprehension `[fn(x) for x in L]`), and `yield from (fn(x) for x in g)` delegates to an inner generator expression (vs `for x in g: yield fn(x)`). Know both forms!
-5. **[`E07_part_paths.py` L88–L93](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E07_part_paths.py#L88-L93):** Remember *why* `try ... except KeyError: raise KeyError(path)` is there (re-attaching stripped path prefixes on error), and note that splitting/joining at each recursive call costs `O(d * S)` string work vs `O(S)` iteratively.
-6. **[`E08_bom_json.py` L68 & L95](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W03/E08_bom_json.py#L68):** `repriced(bom, None, 1.1)` would match `node.get("material") == None` on assembly nodes and raise `KeyError: 'cost'`; and `DATA / path` in `save_bom` only wrote to `tempfile` because `pathlib` ignores `DATA` when `path` is absolute!
+1. **[`E02_sort_by_key.py` L46](../assignment_01/W03/E02_sort_by_key.py#L46):** Your `# ANSWER` comment says `sort(xs)` instead of `xs.sort()`. Clarify verbally that `.sort()` is a **list method** (`xs.sort()`), whereas `sorted(xs)` is the built-in function.
+2. **[`E04_flatten.py` L30](../assignment_01/W03/E04_flatten.py#L30):** `result = []` runs *before* the base-case `if not isinstance(items, list): return [items]`, allocating an unused empty list on every leaf call. Also remember that copying lists up `d` levels costs `O(N + L * d)` time.
+3. **[`E05_count_parts.py` L63](../assignment_01/W03/E05_count_parts.py#L63):** If an assembly node has `"children": []` (empty list), `deepest` raises `ValueError: max() iterable argument is empty`.
+4. **[`E06_apply_fn.py` L47 & L74](../assignment_01/W03/E06_apply_fn.py#L47):** `list(fn(x) for x in L)` wraps a **generator expression** in `list()` (vs list comprehension `[fn(x) for x in L]`), and `yield from (fn(x) for x in g)` delegates to an inner generator expression (vs `for x in g: yield fn(x)`). Know both forms!
+5. **[`E07_part_paths.py` L88–L93](../assignment_01/W03/E07_part_paths.py#L88-L93):** Remember *why* `try ... except KeyError: raise KeyError(path)` is there (re-attaching stripped path prefixes on error), and note that splitting/joining at each recursive call costs `O(d * S)` string work vs `O(S)` iteratively.
+6. **[`E08_bom_json.py` L68 & L95](../assignment_01/W03/E08_bom_json.py#L68):** `repriced(bom, None, 1.1)` would match `node.get("material") == None` on assembly nodes and raise `KeyError: 'cost'`; and `DATA / path` in `save_bom` only wrote to `tempfile` because `pathlib` ignores `DATA` when `path` is absolute!

@@ -26,52 +26,52 @@
 
 | File | Function(s) | Difficulty Tier | Input → Output Shapes & Dtypes | Time Complexity | Aux Space Complexity |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [E01_photos.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py) | [`load`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L25-L34), [`histogram_numpy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L67-L89), [`as_proportions`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L103-L119), [`distances_to`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L122-L135), [`most_similar`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L138-L149) | Reference (Given) | `(H, W, 3)` `uint8` → `(n, 64)` `float64` → `(k,)` `int64` | `O(B^3 * H * W)` hist; `O(n * d + n log n)` k-NN | `O(H * W)` / `O(n * d)` |
-| [E02_vectorise.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py) | [`softplus`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py#L20-L42) | Warm-up | Scalar → `np.float64`; `(...)` → `(...)` `float64` | `O(N)` (`N = x.size`) | `O(N)` |
-| [E03_broadcast.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py) | [`combine`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L22-L43), [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L46-L58) | Moderate | `(n, m), (n,), (m,), scalar` → `(n, m)` `float64`; `int` → `(n, n)` `int64` | `O(n * m)` / `O(n^2)` | `O(n * m)` / `O(n^2)` |
-| [E04_axis_masks.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py) | [`count_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L19-L28), [`values_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L31-L40), [`column_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L43-L52), [`row_maxes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L55-L64) | Warm-up / Moderate | `(...)` → `int` / `(k,)`; `(n, m)` → `(m,)` / `(n,)` | `O(N)` (`N` = total elements) | `O(N)` mask; `O(m)` / `O(n)` reductions |
-| [E05_broadcastable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E05_broadcastable.py) | [`is_broadcastable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E05_broadcastable.py#L22-L42) | **Hard (8–10 Mark Target)** | `ndarray, ndarray` → `bool` | `O(min(X.ndim, Y.ndim))` (`O(1)` in data size!) | `O(1)` |
-| [E06_heatmap.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py) | [`distance_matrix`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L31-L45) | **Hard (8–10 Mark Target)** | `(n, d)` → `(n, n)` `float64` | `O(n^2 * d)` | `O(n^2)` (no `(n, n, d)` tensor!) |
-| [E07_brightness.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py) | [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33), [`darkest_first`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50) | Moderate | `(H, W, 3)` `uint8` → `float`; `list[str], list[float]` → `(n,)` `<U...` | `O(H * W)` / `O(n log n + n * L)` | `O(1)` / `O(n * L)` |
-| [E08_grayscale.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py) | [`to_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L34-L51) | **Hard (8–10 Mark Target)** | `(H, W, 3)` `uint8` `@` `(3,)` `float64` → `(H, W)` `float64` | `O(H * W * C)` (`C = 3`) | `O(H * W)` |
+| [E01_photos.py](../week_08/W08/E01_photos.py) | [`load`](../week_08/W08/E01_photos.py#L25-L34), [`histogram_numpy`](../week_08/W08/E01_photos.py#L67-L89), [`as_proportions`](../week_08/W08/E01_photos.py#L103-L119), [`distances_to`](../week_08/W08/E01_photos.py#L122-L135), [`most_similar`](../week_08/W08/E01_photos.py#L138-L149) | Reference (Given) | `(H, W, 3)` `uint8` → `(n, 64)` `float64` → `(k,)` `int64` | `O(B^3 * H * W)` hist; `O(n * d + n log n)` k-NN | `O(H * W)` / `O(n * d)` |
+| [E02_vectorise.py](../week_08/W08/E02_vectorise.py) | [`softplus`](../week_08/W08/E02_vectorise.py#L20-L42) | Warm-up | Scalar → `np.float64`; `(...)` → `(...)` `float64` | `O(N)` (`N = x.size`) | `O(N)` |
+| [E03_broadcast.py](../week_08/W08/E03_broadcast.py) | [`combine`](../week_08/W08/E03_broadcast.py#L22-L43), [`times_table`](../week_08/W08/E03_broadcast.py#L46-L58) | Moderate | `(n, m), (n,), (m,), scalar` → `(n, m)` `float64`; `int` → `(n, n)` `int64` | `O(n * m)` / `O(n^2)` | `O(n * m)` / `O(n^2)` |
+| [E04_axis_masks.py](../week_08/W08/E04_axis_masks.py) | [`count_above`](../week_08/W08/E04_axis_masks.py#L19-L28), [`values_above`](../week_08/W08/E04_axis_masks.py#L31-L40), [`column_means`](../week_08/W08/E04_axis_masks.py#L43-L52), [`row_maxes`](../week_08/W08/E04_axis_masks.py#L55-L64) | Warm-up / Moderate | `(...)` → `int` / `(k,)`; `(n, m)` → `(m,)` / `(n,)` | `O(N)` (`N` = total elements) | `O(N)` mask; `O(m)` / `O(n)` reductions |
+| [E05_broadcastable.py](../week_08/W08/E05_broadcastable.py) | [`is_broadcastable`](../week_08/W08/E05_broadcastable.py#L22-L42) | **Hard (8–10 Mark Target)** | `ndarray, ndarray` → `bool` | `O(min(X.ndim, Y.ndim))` (`O(1)` in data size!) | `O(1)` |
+| [E06_heatmap.py](../week_08/W08/E06_heatmap.py) | [`distance_matrix`](../week_08/W08/E06_heatmap.py#L31-L45) | **Hard (8–10 Mark Target)** | `(n, d)` → `(n, n)` `float64` | `O(n^2 * d)` | `O(n^2)` (no `(n, n, d)` tensor!) |
+| [E07_brightness.py](../week_08/W08/E07_brightness.py) | [`brightness`](../week_08/W08/E07_brightness.py#L24-L33), [`darkest_first`](../week_08/W08/E07_brightness.py#L36-L50) | Moderate | `(H, W, 3)` `uint8` → `float`; `list[str], list[float]` → `(n,)` `<U...` | `O(H * W)` / `O(n log n + n * L)` | `O(1)` / `O(n * L)` |
+| [E08_grayscale.py](../week_08/W08/E08_grayscale.py) | [`to_gray`](../week_08/W08/E08_grayscale.py#L34-L51) | **Hard (8–10 Mark Target)** | `(H, W, 3)` `uint8` `@` `(3,)` `float64` → `(H, W)` `float64` | `O(H * W * C)` (`C = 3`) | `O(H * W)` |
 
 ---
 
 ## 2. Pre-Interview Checklist & Key NumPy Mental Models
 
 > [!TIP]
-> **Portfolio Status for Week 8:** Every exercise file (`E02` through `E08`) passes all doctests, matches the expected return types (`int`, `float`, `bool`, `ndarray`), and both written `# ANSWER` comments ([E03_broadcast.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L60-L66) and [E06_heatmap.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L80)) are filled in. One tiny optional polish point: in [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L58), know why `np.arange(1, n + 1)` is slightly cleaner than `np.array(range(1, n + 1))` if the interviewer asks.
+> **Portfolio Status for Week 8:** Every exercise file (`E02` through `E08`) passes all doctests, matches the expected return types (`int`, `float`, `bool`, `ndarray`), and both written `# ANSWER` comments ([E03_broadcast.py](../week_08/W08/E03_broadcast.py#L60-L66) and [E06_heatmap.py](../week_08/W08/E06_heatmap.py#L80)) are filled in. One tiny optional polish point: in [`times_table`](../week_08/W08/E03_broadcast.py#L58), know why `np.arange(1, n + 1)` is slightly cleaner than `np.array(range(1, n + 1))` if the interviewer asks.
 
 ### Four Rules That Answer 90% of Week 8 Trace & Analyse Questions
 1. **`axis=k` is the axis that collapses (disappears):** If `X` has shape `(n, m)`, `X.mean(axis=0)` collapses the `n` rows and leaves shape `(m,)`; `X.max(axis=1)` collapses the `m` columns and leaves shape `(n,)`.
 2. **Views vs Copies (`O(1)` vs `O(N)` memory):**
    - **Views (`O(1)` time & space, shares data buffer):** `.reshape(...)` (on contiguous arrays), basic slicing (`image[:, :, :3]`), and broadcasting's "virtual stretching" (setting stride `= 0` along a length-1 axis without copying bytes).
    - **Copies (`O(N)` time & space, new buffer):** Arithmetic operations (`A + b`), boolean mask indexing (`x[x > t]`), fancy integer-array indexing (`names_arr[order]`), and `.astype(...)`.
-3. **NumPy Scalars vs Python Scalars:** Reductions like `np.sum(...)` or `image.mean()` return `np.int64` / `np.float64` (0-D NumPy scalars), *not* built-in Python `int` or `float`. In NumPy 2.x, `repr(np.int64(3))` prints `'np.int64(3)'`, which is why [`count_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L28) wraps in `int(...)` and [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L33) wraps in `float(...)`.
+3. **NumPy Scalars vs Python Scalars:** Reductions like `np.sum(...)` or `image.mean()` return `np.int64` / `np.float64` (0-D NumPy scalars), *not* built-in Python `int` or `float`. In NumPy 2.x, `repr(np.int64(3))` prints `'np.int64(3)'`, which is why [`count_above`](../week_08/W08/E04_axis_masks.py#L28) wraps in `int(...)` and [`brightness`](../week_08/W08/E07_brightness.py#L33) wraps in `float(...)`.
 4. **`uint8` Arithmetic Overflow Trap:** Raw images have `dtype=uint8` (unsigned 8-bit integers in `0..255`). Direct addition like `np.uint8(200) + np.uint8(200)` wraps modulo 256 to `144`! Reductions like `.mean()` and `.sum()` avoid this by automatically upcasting accumulators to `float64` / `uint64`, and `image @ WEIGHTS` promotes `uint8` × `float64` → `float64`.
 
 ---
 
 ## 3. Reference Context: `E01_photos.py` & `prep_data.py` (Given Code)
 
-**Files:** [E01_photos.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py) and [prep_data.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/prep_data.py)
+**Files:** [E01_photos.py](../week_08/W08/E01_photos.py) and [prep_data.py](../week_08/W08/prep_data.py)
 
-Even though `E01_photos.py` is given code, exercises `E06`, `E07`, and `E08` import directly from it (`DATA`, [`load`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L25-L34), [`build_matrix`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L92-L100), [`as_proportions`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L103-L119)), and Week 9's k-NN classifier builds directly on [`distances_to`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L122-L135) and [`most_similar`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L138-L149).
+Even though `E01_photos.py` is given code, exercises `E06`, `E07`, and `E08` import directly from it (`DATA`, [`load`](../week_08/W08/E01_photos.py#L25-L34), [`build_matrix`](../week_08/W08/E01_photos.py#L92-L100), [`as_proportions`](../week_08/W08/E01_photos.py#L103-L119)), and Week 9's k-NN classifier builds directly on [`distances_to`](../week_08/W08/E01_photos.py#L122-L135) and [`most_similar`](../week_08/W08/E01_photos.py#L138-L149).
 
 ### End-to-End Pipeline Walkthrough
-1. **Dataset Generation ([`make_sizes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/prep_data.py#L32-L41)):** Downloads 24 Kodak True Color PNGs (`768×512` or `512×768`) and saves each at 3 scales: `full` (`1.0×`), `half` (`0.5×`), and `thumb` (`0.125×`, i.e., `1/8` width × `1/8` height = `1/64` as many pixels), producing `72` PNGs in `data/photos/`.
-2. **Image Representation ([`load`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L25-L34)):**
+1. **Dataset Generation ([`make_sizes`](../week_08/W08/prep_data.py#L32-L41)):** Downloads 24 Kodak True Color PNGs (`768×512` or `512×768`) and saves each at 3 scales: `full` (`1.0×`), `half` (`0.5×`), and `thumb` (`0.125×`, i.e., `1/8` width × `1/8` height = `1/64` as many pixels), producing `72` PNGs in `data/photos/`.
+2. **Image Representation ([`load`](../week_08/W08/E01_photos.py#L25-L34)):**
    - `plt.imread(path)` reads a PNG as `float32` in `[0.0, 1.0]` with shape `(H, W, 3)` or `(H, W, 4)` (if RGBA).
    - `[:, :, :3]` slices off any alpha channel (a view), and `np.round(rgb * 255).astype(np.uint8)` converts to `(H, W, 3)` `uint8` in `{0, ..., 255}`.
-3. **3-D Colour Histogram Extraction ([`histogram_python`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L37-L64) vs [`histogram_numpy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L67-L89)):**
+3. **3-D Colour Histogram Extraction ([`histogram_python`](../week_08/W08/E01_photos.py#L37-L64) vs [`histogram_numpy`](../week_08/W08/E01_photos.py#L67-L89)):**
    - Quantises each RGB channel into `B = 4` bins of width `WIDTH = 256 // 4 = 64` via integer floor division `image // 64` (`0..63 -> 0`, `64..127 -> 1`, `128..191 -> 2`, `192..255 -> 3`).
    - `histogram_python` flattens spatial axes via `image.reshape(-1, 3)` (`(H*W, 3)`) and loops in Python over ~393,216 pixels (`~150–300 ms`).
    - `histogram_numpy` loops in Python only over the `B**3 = 64` bins (`4 × 4 × 4`), while C-level NumPy handles all pixels per bin via `(binned[:, :, 0] == r) & (binned[:, :, 1] == g) & (binned[:, :, 2] == b)` (note bitwise `&` for elementwise boolean AND, because Python's `and` raises `ValueError: The truth value of an array with more than one element is ambiguous`).
-4. **Feature Matrix & Scale Normalisation ([`build_matrix`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L92-L100) & [`as_proportions`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L103-L119)):**
+4. **Feature Matrix & Scale Normalisation ([`build_matrix`](../week_08/W08/E01_photos.py#L92-L100) & [`as_proportions`](../week_08/W08/E01_photos.py#L103-L119)):**
    - Reshapes each `(4, 4, 4)` histogram into a 1-D vector of `64` features, stacking all `72` photos into `X` of shape `(72, 64)` (`dtype=float64`).
    - Raw pixel counts fail when comparing `kodim01_thumb` (`6,144` pixels) against `kodim01_full` (`393,216` pixels): `kodim01_thumb` is closer in raw Euclidean count space to *other thumbnails* of totally different scenes than to `kodim01_full`!
    - `as_proportions(X)` computes `X / X.sum(axis=1).reshape(-1, 1)`: `X.sum(axis=1)` has shape `(n,)` (total pixels per photo), `.reshape(-1, 1)` turns it into `(n, 1)`, and broadcasting divides every row by its own pixel count so every row sums to `1.0`.
-5. **Nearest-Neighbour Search ([`distances_to`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L122-L135) & [`most_similar`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L138-L149)):**
+5. **Nearest-Neighbour Search ([`distances_to`](../week_08/W08/E01_photos.py#L122-L135) & [`most_similar`](../week_08/W08/E01_photos.py#L138-L149)):**
    - `np.linalg.norm(X - x, axis=1)` subtracts query row `x` `(64,)` from all rows of `X` `(72, 64)` via broadcasting and takes the $L_2$ norm of each row → `(72,)`.
    - `d[i] = np.inf` masks out the query photo itself (whose distance to itself is `0.0`), and `np.argsort(d)[:k]` returns the indices of the `k` closest photos.
 
@@ -79,8 +79,8 @@ Even though `E01_photos.py` is given code, exercises `E06`, `E07`, and `E08` imp
 
 ## 4. `E02_vectorise.py` — Elementwise `ufunc` Vectorisation (`softplus`)
 
-- **File:** [E02_vectorise.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py)
-- **Function:** [`softplus`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py#L20-L42) (Helper given: [`plot`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py#L47-L60))
+- **File:** [E02_vectorise.py](../week_08/W08/E02_vectorise.py)
+- **Function:** [`softplus`](../week_08/W08/E02_vectorise.py#L20-L42) (Helper given: [`plot`](../week_08/W08/E02_vectorise.py#L47-L60))
 - **Difficulty Tier:** Warm-up
 
 ### Your Code
@@ -90,7 +90,7 @@ def softplus(x):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`softplus`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py#L20-L42) computes the smooth activation function $\ln(1 + e^x)$, mapping any real number in $(-\infty, \infty)$ strictly into $(0, \infty)$. Because `np.exp`, `+`, and `np.log` are NumPy universal functions (`ufunc`s), the exact same single expression works seamlessly on both a single scalar and an entire `ndarray` of any shape without a Python loop.
+- **2-Sentence Elevator Pitch:** [`softplus`](../week_08/W08/E02_vectorise.py#L20-L42) computes the smooth activation function $\ln(1 + e^x)$, mapping any real number in $(-\infty, \infty)$ strictly into $(0, \infty)$. Because `np.exp`, `+`, and `np.log` are NumPy universal functions (`ufunc`s), the exact same single expression works seamlessly on both a single scalar and an entire `ndarray` of any shape without a Python loop.
 - **Line-by-Line & Method Breakdown:**
   - `np.exp(x)`: Applies $e^{x_i}$ elementwise in compiled C.
   - `1 + ...`: Broadcasts the scalar `1` across the shape of `np.exp(x)` and adds elementwise.
@@ -100,7 +100,7 @@ def softplus(x):
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
   - If `x` is a Python `int` or `float` (e.g., `0` or `3.0`): `np.exp(0)` returns `np.float64(1.0)`, `1 + ...` gives `np.float64(2.0)`, and `np.log(...)` returns **`np.float64(0.6931471805599453)`** (a 0-D NumPy scalar, *not* a built-in Python `float` — notice line 30's doctest explicitly casts `float(softplus(0))`).
-  - If `x` is an `ndarray` of arbitrary shape `S` (e.g., `(200,)` in [`plot`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E02_vectorise.py#L49-L50) or `(2, 3, 4)`): every intermediate result and the returned array has exact shape **`S`** and `dtype=float64` (or `float32` if `x` was `float32`).
+  - If `x` is an `ndarray` of arbitrary shape `S` (e.g., `(200,)` in [`plot`](../week_08/W08/E02_vectorise.py#L49-L50) or `(2, 3, 4)`): every intermediate result and the returned array has exact shape **`S`** and `dtype=float64` (or `float32` if `x` was `float32`).
 - **Concrete Step-by-Step Trace:**
   - Input: `x = np.array([-2.0, 0.0, 2.0])` → shape `(3,)`, `dtype=float64`.
   - Step 1 (`np.exp(x)`): `array([0.13533528, 1.0, 7.3890561])` → shape `(3,)`, `dtype=float64`.
@@ -126,8 +126,8 @@ def softplus(x):
 
 ## 5. `E03_broadcast.py` — Broadcasting & Outer Products (`combine`, `times_table`)
 
-- **File:** [E03_broadcast.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py)
-- **Functions:** [`combine`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L22-L43), [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L46-L58), and [`# ANSWER`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L60-L66)
+- **File:** [E03_broadcast.py](../week_08/W08/E03_broadcast.py)
+- **Functions:** [`combine`](../week_08/W08/E03_broadcast.py#L22-L43), [`times_table`](../week_08/W08/E03_broadcast.py#L46-L58), and [`# ANSWER`](../week_08/W08/E03_broadcast.py#L60-L66)
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -149,7 +149,7 @@ def times_table(n):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`combine`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L22-L43) builds an `(n, m)` matrix $z_{i,j} = A_{i,j} + b_i + c_j + d$ in one vectorised expression by reshaping the row-offset vector `b` from `(n,)` into a column vector `(n, 1)` so it stretches horizontally across columns, while `c` `(m,)` naturally stretches vertically down rows. [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L46-L58) computes the outer product of `1..n` with itself by multiplying an `(n, 1)` column vector against an `(n,)` row vector to yield an `(n, n)` multiplication grid.
+- **2-Sentence Elevator Pitch:** [`combine`](../week_08/W08/E03_broadcast.py#L22-L43) builds an `(n, m)` matrix $z_{i,j} = A_{i,j} + b_i + c_j + d$ in one vectorised expression by reshaping the row-offset vector `b` from `(n,)` into a column vector `(n, 1)` so it stretches horizontally across columns, while `c` `(m,)` naturally stretches vertically down rows. [`times_table`](../week_08/W08/E03_broadcast.py#L46-L58) computes the outer product of `1..n` with itself by multiplying an `(n, 1)` column vector against an `(n,)` row vector to yield an `(n, n)` multiplication grid.
 - **Line-by-Line & Shape Breakdown:**
   - `b.reshape(-1, 1)`: `-1` tells NumPy *"infer this dimension automatically from `b.size`"* (`n // 1 = n`), producing a 2-D view of shape `(n, 1)` without copying `b`'s data (`b[:, None]` or `b[:, np.newaxis]` do the exact same thing).
   - `A + b.reshape(-1, 1)`: `(n, m)` + `(n, 1)` → axis 1 of `b` has length `1`, so NumPy sets its column stride to `0` and stretches `b[i]` across all `m` columns → `(n, m)`.
@@ -159,8 +159,8 @@ def times_table(n):
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
-  - [`combine`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L22-L43): `A` `(n, m)` `float64`, `b` `(n,)` → `b.reshape(-1, 1)` `(n, 1)`, `c` `(m,)`, `d` `float`/`int` → returns `ndarray` of shape **`(n, m)`** and `dtype=float64`.
-  - [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L46-L58): `n` (`int`, `n >= 1`) → `(n, 1)` `int64` × `(n,)` `int64` → returns `ndarray` of shape **`(n, n)`** and `dtype=int64`.
+  - [`combine`](../week_08/W08/E03_broadcast.py#L22-L43): `A` `(n, m)` `float64`, `b` `(n,)` → `b.reshape(-1, 1)` `(n, 1)`, `c` `(m,)`, `d` `float`/`int` → returns `ndarray` of shape **`(n, m)`** and `dtype=float64`.
+  - [`times_table`](../week_08/W08/E03_broadcast.py#L46-L58): `n` (`int`, `n >= 1`) → `(n, 1)` `int64` × `(n,)` `int64` → returns `ndarray` of shape **`(n, n)`** and `dtype=int64`.
 - **Concrete Step-by-Step Trace (`combine` Doctest 2):**
   - `A` = `[[1., 2., 3.], [4., 5., 6.]]` → shape `(2, 3)`.
   - `b` = `[0., 10.]` `(2,)` → `b.reshape(-1, 1)` = `[[0.], [10.]]` `(2, 1)`.
@@ -174,13 +174,13 @@ def times_table(n):
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:**
-  - [`combine`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L22-L43): `O(n * m)` (`.reshape(-1, 1)` is `O(1)`; each of the three `+` operations touches `n * m` elements in C).
-  - [`times_table`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L46-L58): `O(n^2)` (`O(n)` to create the 1-D vectors, dominated by `O(n^2)` to compute all `n * n` products).
+  - [`combine`](../week_08/W08/E03_broadcast.py#L22-L43): `O(n * m)` (`.reshape(-1, 1)` is `O(1)`; each of the three `+` operations touches `n * m` elements in C).
+  - [`times_table`](../week_08/W08/E03_broadcast.py#L46-L58): `O(n^2)` (`O(n)` to create the 1-D vectors, dominated by `O(n^2)` to compute all `n * n` products).
 - **Space Complexity:**
   - **Crucial Distinction ("Nothing is copied" vs Output Materialisation):** Broadcasting *itself* copies nothing — `b.reshape(-1, 1)` and the stretched `(n, m)` view of `b` or `c` use **`O(1)`** view metadata (stride `= 0` along the stretched axis). However, the **result** of `A + ...` and `col * row` IS a newly allocated `(n, m)` / `(n, n)` array in memory, so total output space is **`O(n * m)`** for `combine` and **`O(n^2)`** for `times_table`.
 - **Comparison with Official Solution (`times_table`) & Embedded `QUESTION`:**
   - The official solution writes `row = np.arange(1, n + 1); return row.reshape(-1, 1) * row`. Compared to `np.array(range(1, n+1))`, `np.arange` builds the `int64` buffer directly in C without iterating a Python `range` object or constructing the `1..n` array twice, and keeps `dtype=int64` even when `n = 0`. Asymptotically both are `O(n^2)` time and `O(n^2)` space.
-  - **Embedded `QUESTION` ([lines 60–66](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E03_broadcast.py#L60-L66)):** Your written explanation is spot-on: NumPy aligns shapes at the **trailing (right-hand) end** and left-pads shorter shapes with `1`s. Thus `c` `(m,)` becomes `(1, m)` (matching `A`'s `m` columns and stretching down `n` rows), whereas `b` `(n,)` would become `(1, n)` and collide with `m` on the column axis unless reshaped to `(n, 1)`.
+  - **Embedded `QUESTION` ([lines 60–66](../week_08/W08/E03_broadcast.py#L60-L66)):** Your written explanation is spot-on: NumPy aligns shapes at the **trailing (right-hand) end** and left-pads shorter shapes with `1`s. Thus `c` `(m,)` becomes `(1, m)` (matching `A`'s `m` columns and stretching down `n` rows), whereas `b` `(n,)` would become `(1, n)` and collide with `m` on the column axis unless reshaped to `(n, 1)`.
 
 ### Likely Interview Q&A
 - **Q: The module docstring says *"Nothing is copied: the stretching is a fiction Numpy maintains."* How does NumPy stretch `(n, 1)` to `(n, m)` without copying memory?**  
@@ -192,8 +192,8 @@ def times_table(n):
 
 ## 6. `E04_axis_masks.py` — Boolean Masks & Axis Reductions (`count_above`, `values_above`, `column_means`, `row_maxes`)
 
-- **File:** [E04_axis_masks.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py)
-- **Functions:** [`count_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L19-L28), [`values_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L31-L40), [`column_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L43-L52), [`row_maxes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L55-L64)
+- **File:** [E04_axis_masks.py](../week_08/W08/E04_axis_masks.py)
+- **Functions:** [`count_above`](../week_08/W08/E04_axis_masks.py#L19-L28), [`values_above`](../week_08/W08/E04_axis_masks.py#L31-L40), [`column_means`](../week_08/W08/E04_axis_masks.py#L43-L52), [`row_maxes`](../week_08/W08/E04_axis_masks.py#L55-L64)
 - **Difficulty Tier:** Warm-up / Moderate
 
 ### Your Code
@@ -215,7 +215,7 @@ def row_maxes(X):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`count_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L19-L28) and [`values_above`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L31-L40) build a boolean mask `x > t` of `True`/`False` entries, then either sum the `True`s (`True == 1, False == 0`) or index `x` with the mask to extract matching values. [`column_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L43-L52) and [`row_maxes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L55-L64) collapse a 2-D matrix along `axis=0` (down the rows, one mean per column) and `axis=1` (across the columns, one maximum per row).
+- **2-Sentence Elevator Pitch:** [`count_above`](../week_08/W08/E04_axis_masks.py#L19-L28) and [`values_above`](../week_08/W08/E04_axis_masks.py#L31-L40) build a boolean mask `x > t` of `True`/`False` entries, then either sum the `True`s (`True == 1, False == 0`) or index `x` with the mask to extract matching values. [`column_means`](../week_08/W08/E04_axis_masks.py#L43-L52) and [`row_maxes`](../week_08/W08/E04_axis_masks.py#L55-L64) collapse a 2-D matrix along `axis=0` (down the rows, one mean per column) and `axis=1` (across the columns, one maximum per row).
 - **Line-by-Line & Method Breakdown:**
   - `x > t`: Broadcasts threshold `t` against `x` to produce an `ndarray` of `dtype=bool` with the exact same shape as `x`.
   - `int(np.sum(x > t))`: `np.sum` treats `True` as `1` and `False` as `0` in an `int64` accumulator; `int(...)` converts the returned `np.int64` scalar into a plain Python `int`. (Alternative: `int(np.count_nonzero(x > t))`.)
@@ -228,10 +228,10 @@ def row_maxes(X):
 
 | Function | Input `X` / `x` Shape & Dtype | Intermediate Shape & Dtype | Return Type, Shape & Dtype |
 | :--- | :--- | :--- | :--- |
-| [`count_above(x, t)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L19-L28) | Any shape `S`, numeric `dtype` | `x > t`: shape `S`, `bool`; `np.sum`: `()` `int64` | Plain Python `int` |
-| [`values_above(x, t)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L31-L40) | Any shape `S`, `dtype=D` | `x > t`: shape `S`, `bool` | `ndarray`, **1-D shape `(k,)`**, `dtype=D` (always a **copy**!) |
-| [`column_means(X)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L43-L52) | `(n, m)`, `int64` or `float64` | — | `ndarray`, shape **`(m,)`**, `dtype=float64` |
-| [`row_maxes(X)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E04_axis_masks.py#L55-L64) | `(n, m)`, `dtype=D` | — | `ndarray`, shape **`(n,)`**, `dtype=D` |
+| [`count_above(x, t)`](../week_08/W08/E04_axis_masks.py#L19-L28) | Any shape `S`, numeric `dtype` | `x > t`: shape `S`, `bool`; `np.sum`: `()` `int64` | Plain Python `int` |
+| [`values_above(x, t)`](../week_08/W08/E04_axis_masks.py#L31-L40) | Any shape `S`, `dtype=D` | `x > t`: shape `S`, `bool` | `ndarray`, **1-D shape `(k,)`**, `dtype=D` (always a **copy**!) |
+| [`column_means(X)`](../week_08/W08/E04_axis_masks.py#L43-L52) | `(n, m)`, `int64` or `float64` | — | `ndarray`, shape **`(m,)`**, `dtype=float64` |
+| [`row_maxes(X)`](../week_08/W08/E04_axis_masks.py#L55-L64) | `(n, m)`, `dtype=D` | — | `ndarray`, shape **`(n,)`**, `dtype=D` |
 
 - **Concrete Step-by-Step Trace (`values_above` & `column_means`):**
   - `x = np.array([1, 5, 3, 9, 2])` (`(5,)`, `int64`), `t = 2`:
@@ -267,8 +267,8 @@ def row_maxes(X):
 
 ## 7. `E05_broadcastable.py` — Implementing NumPy's Broadcasting Rule (`is_broadcastable`)
 
-- **File:** [E05_broadcastable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E05_broadcastable.py)
-- **Function:** [`is_broadcastable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E05_broadcastable.py#L22-L42)
+- **File:** [E05_broadcastable.py](../week_08/W08/E05_broadcastable.py)
+- **Function:** [`is_broadcastable`](../week_08/W08/E05_broadcastable.py#L22-L42)
 - **Difficulty Tier:** **Hard (8–10 Mark Target)**
 
 ### Your Code
@@ -283,7 +283,7 @@ def is_broadcastable(X, Y):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`is_broadcastable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E05_broadcastable.py#L22-L42) checks whether two NumPy arrays `X` and `Y` have compatible shapes for elementwise broadcasting without ever touching their data values. It pairs their dimension lengths from right to left using `zip(reversed(X.shape), reversed(Y.shape))` and returns `False` the moment it finds an aligned pair `(n, m)` that are unequal and neither is `1`; otherwise it returns `True`.
+- **2-Sentence Elevator Pitch:** [`is_broadcastable`](../week_08/W08/E05_broadcastable.py#L22-L42) checks whether two NumPy arrays `X` and `Y` have compatible shapes for elementwise broadcasting without ever touching their data values. It pairs their dimension lengths from right to left using `zip(reversed(X.shape), reversed(Y.shape))` and returns `False` the moment it finds an aligned pair `(n, m)` that are unequal and neither is `1`; otherwise it returns `True`.
 - **Line-by-Line & Mathematical Equivalence Breakdown:**
   - `X.shape`, `Y.shape`: Tuples of non-negative `int`s (e.g., `(2, 3, 4)` and `(3, 1)`), stored in the `ndarray` C header.
   - `reversed(X.shape)`: Returns a lazy `tuple_reverseiterator` yielding dimensions from the trailing (rightmost) axis backwards (e.g., `4, 3, 2`).
@@ -327,8 +327,8 @@ def is_broadcastable(X, Y):
 
 ## 8. `E06_heatmap.py` — All-Pairs Distance Matrix (`distance_matrix`)
 
-- **File:** [E06_heatmap.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py)
-- **Function:** [`distance_matrix`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L31-L45) (Helpers given: [`plot_heatmap`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L50-L59), [`main`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L62-L73)) and [`# ANSWER`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L80)
+- **File:** [E06_heatmap.py](../week_08/W08/E06_heatmap.py)
+- **Function:** [`distance_matrix`](../week_08/W08/E06_heatmap.py#L31-L45) (Helpers given: [`plot_heatmap`](../week_08/W08/E06_heatmap.py#L50-L59), [`main`](../week_08/W08/E06_heatmap.py#L62-L73)) and [`# ANSWER`](../week_08/W08/E06_heatmap.py#L80)
 - **Difficulty Tier:** **Hard (8–10 Mark Target — Complexity & Memory Trade-off)**
 
 ### Your Code
@@ -342,10 +342,10 @@ def distance_matrix(X):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`distance_matrix`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L31-L45) computes the all-pairs Euclidean distance table `D` where `D[i, j]` is the $L_2$ distance between row `i` and row `j` of feature matrix `X`. Passing `(X, X)` to `scipy.spatial.distance.cdist` delegates the doubly nested pair loop to compiled C, returning a square, symmetric `(n, n)` matrix with `0.0` down the main diagonal.
+- **2-Sentence Elevator Pitch:** [`distance_matrix`](../week_08/W08/E06_heatmap.py#L31-L45) computes the all-pairs Euclidean distance table `D` where `D[i, j]` is the $L_2$ distance between row `i` and row `j` of feature matrix `X`. Passing `(X, X)` to `scipy.spatial.distance.cdist` delegates the doubly nested pair loop to compiled C, returning a square, symmetric `(n, n)` matrix with `0.0` down the main diagonal.
 - **Line-by-Line & Pipeline Breakdown:**
   - `cdist(XA, XB, metric='euclidean')`: Computes $D_{i,j} = \sqrt{\sum_{k=0}^{d-1} (XA_{i,k} - XB_{j,k})^2}$ for every row $i \in \{0, \dots, n_A - 1\}$ and row $j \in \{0, \dots, n_B - 1\}$.
-  - When `XA` and `XB` are both `X` of shape `(n, d)` (`(72, 64)` in [`main`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L67-L68), where `72` = 24 Kodak photos × 3 sizes and `64` = $4^3$ colour-bin proportions), `cdist(X, X)` produces shape `(72, 72)`.
+  - When `XA` and `XB` are both `X` of shape `(n, d)` (`(72, 64)` in [`main`](../week_08/W08/E06_heatmap.py#L67-L68), where `72` = 24 Kodak photos × 3 sizes and `64` = $4^3$ colour-bin proportions), `cdist(X, X)` produces shape `(72, 72)`.
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
@@ -365,11 +365,11 @@ def distance_matrix(X):
 - **Space Complexity (THE Star Analyse Comparison — `cdist` vs 3-D Broadcasting!):**
   - **`cdist(X, X)`:** **`O(n^2)`** space — allocates only the `(n, n)` output matrix (`72 × 72 × 8` bytes ≈ `41 KB`), accumulating each `d`-dimensional dot/difference inside CPU registers in C!
   - **Pure-NumPy 3-D Broadcasting (`np.linalg.norm(X[:, None, :] - X[None, :, :], axis=2)`):** Broadcasts `(n, 1, d) - (1, n, d)` into a full **`(n, n, d)`** intermediate tensor in RAM, costing **`O(n^2 * d)`** memory! If `n = 10,000` photos and `d = 64` bins, `cdist` needs `800 MB`, whereas 3-D broadcasting tries to allocate `51.2 GB` and crashes with `MemoryError`!
-- **Embedded `QUESTION` Deep Dive ([line 80](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E06_heatmap.py#L80)):**
+- **Embedded `QUESTION` Deep Dive ([line 80](../week_08/W08/E06_heatmap.py#L80)):**
   - Your `# ANSWER` rightly notes that entry `(i, i)` along the top-left to bottom-right diagonal compares each photo against itself.
   - **Two Extra Details to Mention Verbally in the Interview for Full Marks:**
     1. **Why it gets an extreme colour:** A photo's distance to itself is **exact `0.0`**, and since Euclidean distance is non-negative ($D_{i,j} \ge 0$, with $D_{i,j} > 0$ for distinct histograms), `0.0` sits at the absolute minimum end of `imshow`'s `viridis` colour scale (deep purple).
-    2. **The faint `3 × 3` squares along the diagonal:** Because `paths` is sorted alphabetically (`kodim01_full`, `kodim01_half`, `kodim01_thumb`, `kodim02_full`, ...), every block of 3 consecutive rows/columns is the *same* photograph at three resolutions (`full`, `half`, `thumb`). After [`as_proportions`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E01_photos.py#L103-L119) normalises pixel counts, those 3 versions have nearly identical colour distributions ($D_{i,j} \approx 0$), forming `24` tiny `3 × 3` dark blocks down the diagonal!
+    2. **The faint `3 × 3` squares along the diagonal:** Because `paths` is sorted alphabetically (`kodim01_full`, `kodim01_half`, `kodim01_thumb`, `kodim02_full`, ...), every block of 3 consecutive rows/columns is the *same* photograph at three resolutions (`full`, `half`, `thumb`). After [`as_proportions`](../week_08/W08/E01_photos.py#L103-L119) normalises pixel counts, those 3 versions have nearly identical colour distributions ($D_{i,j} \approx 0$), forming `24` tiny `3 × 3` dark blocks down the diagonal!
 
 ### Likely Interview Q&A
 - **Q: Could you write `distance_matrix(X)` in pure NumPy using broadcasting without `cdist`? Why is `cdist` better?**  
@@ -381,8 +381,8 @@ def distance_matrix(X):
 
 ## 9. `E07_brightness.py` — Image Reductions & Fancy Indexing (`brightness`, `darkest_first`)
 
-- **File:** [E07_brightness.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py)
-- **Functions:** [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33), [`darkest_first`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50) (Helper given: [`main`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L53-L64))
+- **File:** [E07_brightness.py](../week_08/W08/E07_brightness.py)
+- **Functions:** [`brightness`](../week_08/W08/E07_brightness.py#L24-L33), [`darkest_first`](../week_08/W08/E07_brightness.py#L36-L50) (Helper given: [`main`](../week_08/W08/E07_brightness.py#L53-L64))
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -399,7 +399,7 @@ def darkest_first(names, values):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33) collapses an entire `(H, W, 3)` `uint8` image across height, width, and all three RGB channels simultaneously via `image.mean()` (`axis=None`) and converts the NumPy scalar into a plain Python `float`. [`darkest_first`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50) finds the index permutation that sorts `values` ascending via `np.argsort(values)` and uses **fancy indexing** on `np.array(names)` to reorder the photo names from darkest to brightest.
+- **2-Sentence Elevator Pitch:** [`brightness`](../week_08/W08/E07_brightness.py#L24-L33) collapses an entire `(H, W, 3)` `uint8` image across height, width, and all three RGB channels simultaneously via `image.mean()` (`axis=None`) and converts the NumPy scalar into a plain Python `float`. [`darkest_first`](../week_08/W08/E07_brightness.py#L36-L50) finds the index permutation that sorts `values` ascending via `np.argsort(values)` and uses **fancy indexing** on `np.array(names)` to reorder the photo names from darkest to brightest.
 - **Line-by-Line & Method Breakdown:**
   - `image.mean()`: With no `axis` argument (`axis=None`), NumPy sums all $H \times W \times 3$ bytes into a `float64` accumulator (preventing `uint8` 0–255 wrap-around!) and divides by `image.size`, returning `np.float64`.
   - `float(...)`: Unboxes `np.float64` into a native Python `float` as required by the docstring (*"as an ordinary float"*).
@@ -408,8 +408,8 @@ def darkest_first(names, values):
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
-  - [`brightness(image)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33): `image` `(H, W, 3)` `uint8` → `image.mean()` `()` `np.float64` → `float(...)` → plain Python **`float`**.
-  - [`darkest_first(names, values)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50):
+  - [`brightness(image)`](../week_08/W08/E07_brightness.py#L24-L33): `image` `(H, W, 3)` `uint8` → `image.mean()` `()` `np.float64` → `float(...)` → plain Python **`float`**.
+  - [`darkest_first(names, values)`](../week_08/W08/E07_brightness.py#L36-L50):
     - `names`: `list[str]` of length `n` → `np.array(names)`: shape `(n,)`, `dtype='<Uk'` (where `k` is the length of the longest string in `names`, e.g., `'<U1'` for `["a", "b", "c"]` or `'<U12'` for `'kodim01_full'`).
     - `values`: `list[float]` or `ndarray` of length `n` → `np.argsort(values)`: shape `(n,)`, `dtype=int64`.
     - Return value: `ndarray` of shape **`(n,)`** and `dtype='<Uk'` (a **copy**).
@@ -427,11 +427,11 @@ def darkest_first(names, values):
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:**
-  - [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33): **`O(H * W)`** (specifically `3 * H * W` pixel-channel values summed in C).
-  - [`darkest_first`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50): **`O(n log n + n * L)`** where `n = len(values)` and `L` is the max string length (`O(n log n)` comparisons in `np.argsort` + `O(n * L)` to build and fancy-index the `<UL` string array).
+  - [`brightness`](../week_08/W08/E07_brightness.py#L24-L33): **`O(H * W)`** (specifically `3 * H * W` pixel-channel values summed in C).
+  - [`darkest_first`](../week_08/W08/E07_brightness.py#L36-L50): **`O(n log n + n * L)`** where `n = len(values)` and `L` is the max string length (`O(n log n)` comparisons in `np.argsort` + `O(n * L)` to build and fancy-index the `<UL` string array).
 - **Space Complexity:**
-  - [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33): **`O(1)`** auxiliary memory! `image.mean()` streams through the buffer without copying the image.
-  - [`darkest_first`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L36-L50): **`O(n * L)`** (allocates `np.array(names)` of `n * L * 4` bytes for UTF-32 `<U`, the `(n,)` `int64` index array from `argsort`, and the reordered `(n,)` `<U` copy).
+  - [`brightness`](../week_08/W08/E07_brightness.py#L24-L33): **`O(1)`** auxiliary memory! `image.mean()` streams through the buffer without copying the image.
+  - [`darkest_first`](../week_08/W08/E07_brightness.py#L36-L50): **`O(n * L)`** (allocates `np.array(names)` of `n * L * 4` bytes for UTF-32 `<U`, the `(n,)` `int64` index array from `argsort`, and the reordered `(n,)` `<U` copy).
 
 ### Likely Interview Q&A
 - **Q: Why couldn't you just write `return names[np.argsort(values)]` without `np.array(names)`?**  
@@ -443,8 +443,8 @@ def darkest_first(names, values):
 
 ## 10. `E08_grayscale.py` — Luminance Dot Product Along Last Axis (`to_gray`)
 
-- **File:** [E08_grayscale.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py)
-- **Function:** [`to_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L34-L51) (Constant: [`WEIGHTS`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L31); Helpers given: [`plot_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L56-L63), [`main`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L66-L77))
+- **File:** [E08_grayscale.py](../week_08/W08/E08_grayscale.py)
+- **Function:** [`to_gray`](../week_08/W08/E08_grayscale.py#L34-L51) (Constant: [`WEIGHTS`](../week_08/W08/E08_grayscale.py#L31); Helpers given: [`plot_gray`](../week_08/W08/E08_grayscale.py#L56-L63), [`main`](../week_08/W08/E08_grayscale.py#L66-L77))
 - **Difficulty Tier:** **Hard (8–10 Mark Target — N-D `@` Contraction & Dtype Promotion)**
 
 ### Your Code
@@ -457,12 +457,12 @@ def to_gray(image):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`to_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L34-L51) converts an `(H, W, 3)` RGB colour image into a 2-D `(H, W)` greyscale luminance array by taking the dot product of every pixel's `[R, G, B]` triple with the ITU-R BT.709 perceptual weights `[0.2126, 0.7152, 0.0722]` in one vectorised `@` (`matmul`) operation. Because human vision is far more sensitive to green than red or blue, green carries `71.52%` of the weight, red `21.26%`, and blue `7.22%` (summing to `1.0`).
+- **2-Sentence Elevator Pitch:** [`to_gray`](../week_08/W08/E08_grayscale.py#L34-L51) converts an `(H, W, 3)` RGB colour image into a 2-D `(H, W)` greyscale luminance array by taking the dot product of every pixel's `[R, G, B]` triple with the ITU-R BT.709 perceptual weights `[0.2126, 0.7152, 0.0722]` in one vectorised `@` (`matmul`) operation. Because human vision is far more sensitive to green than red or blue, green carries `71.52%` of the weight, red `21.26%`, and blue `7.22%` (summing to `1.0`).
 - **How `@` (`np.matmul`) Works on a 3-D Tensor and a 1-D Vector:**
   - For a single pixel `p = [r, g, b]` of shape `(3,)`, `p @ WEIGHTS` computes the inner product:
     $$\text{grey} = 0.2126\,r + 0.7152\,g + 0.0722\,b$$
   - When the left operand is **3-D** `(H, W, 3)` and the right operand is **1-D** `(3,)`, `np.matmul` (`@`) applies its general `gufunc` signature `(..., k), (k) -> (...)`: it treats the leading dimensions `(H, W)` as batch dimensions, contracts the **last axis** of `image` (size `3`) against the **only axis** of `WEIGHTS` (size `3`), and **drops the contracted axis**, returning shape `(H, W)`!
-  - Notice how [`brightness`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E07_brightness.py#L24-L33) (`E07`) weighted R, G, and B equally (`1/3` each) and collapsed *all* axes to a single scalar, whereas [`to_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L34-L51) uses perceptual weights and collapses *only* the channel axis (`axis=-1`), preserving spatial `(H, W)`.
+  - Notice how [`brightness`](../week_08/W08/E07_brightness.py#L24-L33) (`E07`) weighted R, G, and B equally (`1/3` each) and collapsed *all* axes to a single scalar, whereas [`to_gray`](../week_08/W08/E08_grayscale.py#L34-L51) uses perceptual weights and collapses *only* the channel axis (`axis=-1`), preserving spatial `(H, W)`.
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
@@ -480,7 +480,7 @@ def to_gray(image):
   - **An RGBA image with 4 channels `(H, W, 4)` (e.g., forgetting `[:, :, :3]` in `load`):** Raises **`ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0 ... (size 3 is different from 4)`**, because the last axis of `image` (`4`) must match `WEIGHTS.shape[0]` (`3`).
   - **What if `WEIGHTS` had shape `(3, 1)` instead of `(3,)`?** Then `(H, W, 3) @ (3, 1)` would return **3-D shape `(H, W, 1)`** instead of 2-D `(H, W)`! Because `WEIGHTS` is 1-D `(3,)`, `matmul` squeezes away the contracted dimension automatically.
   - **A single 1-D pixel `np.array([255, 0, 0], dtype=np.uint8)` (shape `(3,)`):** Still works! `(3,) @ (3,)` computes the vector inner product and returns 0-D scalar `np.float64(54.213)`.
-  - **Why `vmin=0, vmax=255` in [`plot_gray`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W08/W08/E08_grayscale.py#L59)?** Without `vmin=0, vmax=255`, `plt.imshow(..., cmap="gray")` auto-scales the darkest pixel in the photo to pure black (`0`) and the brightest pixel to pure white (`255`), so a uniform mid-grey image of all `128.0`s would be rendered completely black!
+  - **Why `vmin=0, vmax=255` in [`plot_gray`](../week_08/W08/E08_grayscale.py#L59)?** Without `vmin=0, vmax=255`, `plt.imshow(..., cmap="gray")` auto-scales the darkest pixel in the photo to pure black (`0`) and the brightest pixel to pure white (`255`), so a uniform mid-grey image of all `128.0`s would be rendered completely black!
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:** **`O(H * W * C)`** where `C = 3` (i.e., **`O(H * W)`** — 3 multiplications and 2 additions per pixel, executed in BLAS / compiled C).

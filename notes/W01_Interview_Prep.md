@@ -35,21 +35,21 @@
 
 | Exercise | Function(s) | Difficulty Tier | Time Complexity | Space Complexity |
 | :--- | :--- | :--- | :--- | :--- |
-| [E01_newton.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E01_newton.py) | [`newton_sqrt`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E01_newton.py#L16-L45) | Reference *(Modified!)* | `O(min(100, log x + log log(1/tol)))` | `O(1)` |
-| [E02_first_last.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E02_first_last.py) | [`first_last`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E02_first_last.py#L11-L26) | `Warm-up` | `O(1)` | `O(1)` |
-| [E03_slices.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py) | [`middle`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L11-L21), [`last_three`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L23-L33) | `Warm-up` | `middle`: `O(n)` · `last_three`: `O(1)` | `middle`: `O(n)` · `last_three`: `O(1)` |
-| [E04_count_vowels.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E04_count_vowels.py) | [`count_vowels`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E04_count_vowels.py#L11-L28) | `Warm-up` | `O(n)` | `O(1)` |
-| [E05_squares.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E05_squares.py) | [`squares`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E05_squares.py#L11-L26) | `Warm-up` | `O(n)` | `O(n)` *(output)* / `O(1)` *(aux)* |
-| [E06_cumsum.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E06_cumsum.py) | [`cumsum`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E06_cumsum.py#L11-L31) | `Warm-up` | `O(n)` | `O(n)` *(output)* / `O(1)` *(aux)* |
-| [E07_product.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E07_product.py) | [`product`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E07_product.py#L11-L30) | `Warm-up` | `O(n)` | `O(1)` |
-| [E08_palindrome.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E08_palindrome.py) | [`is_palindrome`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E08_palindrome.py#L11-L30) | `Warm-up` | `O(n)` | `O(n)` |
-| [E09_hailstones.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py) | [`hailstones`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L15-L38), [`longest_hailstone`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L44-L60) | `Moderate` | `O(L(n))` · `O(sum_{i=1}^{m-1} L(i))` | `O(L(n))` · `O(max_{i<m} L(i))` |
-| [E10_hailstones_iterate.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py) | [`hailstone_step`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py#L22-L34), [`reaches_one`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py#L37-L49) | `Moderate` | `O(1)` per helper (`O(L(n))` via `iterate`) | `O(1)` |
-| [E11_rotate.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E11_rotate.py) | [`rotate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E11_rotate.py#L11-L30) | `Moderate` | `O(n)` | `O(n)` |
-| [E12_caesar_shifts.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py) | [`all_shifts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py#L26-L45) | `Moderate` | `O(n)` *(specifically `26 * O(n)`)* | `O(n)` *(26 strings of len `n`)* |
-| [E13_caesar_crack.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py) | [`english_score`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L34-L51), [`crack`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L54-L74) | `Hard (8–10 Mark Target)` | `english_score`: `O(n)` · `crack`: `O(n)` | `english_score`: `O(1)` · `crack`: `O(n)` |
-| [E14_newton_cbrt.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py) | [`newton_cbrt`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py#L22-L49) | `Hard (8–10 Mark Target)` | `O(log |x| + log log(1/tol))` | `O(1)` |
-| [E15_gcd.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py) | [`gcd`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L22-L49) | `Hard (8–10 Mark Target)` | `O(log(min(a, b)))` | `O(1)` |
+| [E01_newton.py](../assignment_01/W01/E01_newton.py) | [`newton_sqrt`](../assignment_01/W01/E01_newton.py#L16-L45) | Reference *(Modified!)* | `O(min(100, log x + log log(1/tol)))` | `O(1)` |
+| [E02_first_last.py](../assignment_01/W01/E02_first_last.py) | [`first_last`](../assignment_01/W01/E02_first_last.py#L11-L26) | `Warm-up` | `O(1)` | `O(1)` |
+| [E03_slices.py](../assignment_01/W01/E03_slices.py) | [`middle`](../assignment_01/W01/E03_slices.py#L11-L21), [`last_three`](../assignment_01/W01/E03_slices.py#L23-L33) | `Warm-up` | `middle`: `O(n)` · `last_three`: `O(1)` | `middle`: `O(n)` · `last_three`: `O(1)` |
+| [E04_count_vowels.py](../assignment_01/W01/E04_count_vowels.py) | [`count_vowels`](../assignment_01/W01/E04_count_vowels.py#L11-L28) | `Warm-up` | `O(n)` | `O(1)` |
+| [E05_squares.py](../assignment_01/W01/E05_squares.py) | [`squares`](../assignment_01/W01/E05_squares.py#L11-L26) | `Warm-up` | `O(n)` | `O(n)` *(output)* / `O(1)` *(aux)* |
+| [E06_cumsum.py](../assignment_01/W01/E06_cumsum.py) | [`cumsum`](../assignment_01/W01/E06_cumsum.py#L11-L31) | `Warm-up` | `O(n)` | `O(n)` *(output)* / `O(1)` *(aux)* |
+| [E07_product.py](../assignment_01/W01/E07_product.py) | [`product`](../assignment_01/W01/E07_product.py#L11-L30) | `Warm-up` | `O(n)` | `O(1)` |
+| [E08_palindrome.py](../assignment_01/W01/E08_palindrome.py) | [`is_palindrome`](../assignment_01/W01/E08_palindrome.py#L11-L30) | `Warm-up` | `O(n)` | `O(n)` |
+| [E09_hailstones.py](../assignment_01/W01/E09_hailstones.py) | [`hailstones`](../assignment_01/W01/E09_hailstones.py#L15-L38), [`longest_hailstone`](../assignment_01/W01/E09_hailstones.py#L44-L60) | `Moderate` | `O(L(n))` · `O(sum_{i=1}^{m-1} L(i))` | `O(L(n))` · `O(max_{i<m} L(i))` |
+| [E10_hailstones_iterate.py](../assignment_01/W01/E10_hailstones_iterate.py) | [`hailstone_step`](../assignment_01/W01/E10_hailstones_iterate.py#L22-L34), [`reaches_one`](../assignment_01/W01/E10_hailstones_iterate.py#L37-L49) | `Moderate` | `O(1)` per helper (`O(L(n))` via `iterate`) | `O(1)` |
+| [E11_rotate.py](../assignment_01/W01/E11_rotate.py) | [`rotate`](../assignment_01/W01/E11_rotate.py#L11-L30) | `Moderate` | `O(n)` | `O(n)` |
+| [E12_caesar_shifts.py](../assignment_01/W01/E12_caesar_shifts.py) | [`all_shifts`](../assignment_01/W01/E12_caesar_shifts.py#L26-L45) | `Moderate` | `O(n)` *(specifically `26 * O(n)`)* | `O(n)` *(26 strings of len `n`)* |
+| [E13_caesar_crack.py](../assignment_01/W01/E13_caesar_crack.py) | [`english_score`](../assignment_01/W01/E13_caesar_crack.py#L34-L51), [`crack`](../assignment_01/W01/E13_caesar_crack.py#L54-L74) | `Hard (8–10 Mark Target)` | `english_score`: `O(n)` · `crack`: `O(n)` | `english_score`: `O(1)` · `crack`: `O(n)` |
+| [E14_newton_cbrt.py](../assignment_01/W01/E14_newton_cbrt.py) | [`newton_cbrt`](../assignment_01/W01/E14_newton_cbrt.py#L22-L49) | `Hard (8–10 Mark Target)` | `O(log |x| + log log(1/tol))` | `O(1)` |
+| [E15_gcd.py](../assignment_01/W01/E15_gcd.py) | [`gcd`](../assignment_01/W01/E15_gcd.py#L22-L49) | `Hard (8–10 Mark Target)` | `O(log(min(a, b)))` | `O(1)` |
 
 ---
 
@@ -57,19 +57,19 @@
 
 Know these specific spots in your submitted Week 1 code so you are **never caught off guard**:
 
-1. **Missing uppercase check in [`english_score`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L49) (`E13_caesar_crack.py`):** The docstring says *"Upper case counts too"*, and in `E04` you used `"AEIOUaeiou"`, **but** in `E13` you wrote `if char in "etaoin":`. Passing `"ATTACK AT DAWN"` returns `0` instead of `8`! Doctests passed only because all three doctest inputs were lowercase.
-2. **Implicit `None` return in [`done`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L44-L47) (`E15_gcd.py`):** You wrote `if (b == 0): return True` with no `else` branch. When `b != 0`, `done(x)` returns **`None`** (not `False`!). It works only because `None` is falsy in `if done(x):`.
-3. **Shadowing built-in `list` in [`all_shifts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py#L42) (`E12`) and [`crack`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L69) (`E13`):** Naming a local variable `list = []` hides Python's built-in `list()` constructor inside that function scope. Similarly, in `E05` local `squares = []` shadows the function name `squares`.
-4. **Rewritten [`newton_sqrt`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E01_newton.py#L33-L45) in `E01_newton.py`:** Unlike the lecture version (`if x < 0: raise ValueError(...)` + `while True:`), your `E01_newton.py` caps at `count < 100` with no negative guard: `newton_sqrt(-1)` raises `ZeroDivisionError`, and `newton_sqrt(-4)` silently returns `-0.9069...`.
+1. **Missing uppercase check in [`english_score`](../assignment_01/W01/E13_caesar_crack.py#L49) (`E13_caesar_crack.py`):** The docstring says *"Upper case counts too"*, and in `E04` you used `"AEIOUaeiou"`, **but** in `E13` you wrote `if char in "etaoin":`. Passing `"ATTACK AT DAWN"` returns `0` instead of `8`! Doctests passed only because all three doctest inputs were lowercase.
+2. **Implicit `None` return in [`done`](../assignment_01/W01/E15_gcd.py#L44-L47) (`E15_gcd.py`):** You wrote `if (b == 0): return True` with no `else` branch. When `b != 0`, `done(x)` returns **`None`** (not `False`!). It works only because `None` is falsy in `if done(x):`.
+3. **Shadowing built-in `list` in [`all_shifts`](../assignment_01/W01/E12_caesar_shifts.py#L42) (`E12`) and [`crack`](../assignment_01/W01/E13_caesar_crack.py#L69) (`E13`):** Naming a local variable `list = []` hides Python's built-in `list()` constructor inside that function scope. Similarly, in `E05` local `squares = []` shadows the function name `squares`.
+4. **Rewritten [`newton_sqrt`](../assignment_01/W01/E01_newton.py#L33-L45) in `E01_newton.py`:** Unlike the lecture version (`if x < 0: raise ValueError(...)` + `while True:`), your `E01_newton.py` caps at `count < 100` with no negative guard: `newton_sqrt(-1)` raises `ZeroDivisionError`, and `newton_sqrt(-4)` silently returns `-0.9069...`.
 5. **Redundant boolean expressions & minor typo:** `palindome = s[::-1]; if palindome == s: return True` in `E08` (typo `palindome`, redundant `if/return True/False`) and `return True if n == 1 else False` in `E10` (`return n == 1`).
 
 ---
 
 ## Reference Context — `E01_newton.py`
 
-- **File:** [E01_newton.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E01_newton.py)
-- **Function:** [`newton_sqrt(x, tol=1e-10)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E01_newton.py#L16-L45)
-- **Official Lecture Reference:** [W01_Solutions/E01_newton.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E01_newton.py)
+- **File:** [E01_newton.py](../assignment_01/W01/E01_newton.py)
+- **Function:** [`newton_sqrt(x, tol=1e-10)`](../assignment_01/W01/E01_newton.py#L16-L45)
+- **Official Lecture Reference:** [W01_Solutions/E01_newton.py](../week_01/W01_Solutions/E01_newton.py)
 
 ### Your Submitted Code
 ```python
@@ -107,8 +107,8 @@ def newton_sqrt(x, tol=1e-10):
 
 ## `E02_first_last.py` — Indexing & Returning a Tuple
 
-- **File:** [E02_first_last.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E02_first_last.py)
-- **Function:** [`first_last(L)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E02_first_last.py#L11-L26)
+- **File:** [E02_first_last.py](../assignment_01/W01/E02_first_last.py)
+- **Function:** [`first_last(L)`](../assignment_01/W01/E02_first_last.py#L11-L26)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -155,8 +155,8 @@ def first_last(L):
 
 ## `E03_slices.py` — Sequence Slicing
 
-- **File:** [E03_slices.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py)
-- **Functions:** [`middle(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L11-L21), [`last_three(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L23-L33)
+- **File:** [E03_slices.py](../assignment_01/W01/E03_slices.py)
+- **Functions:** [`middle(s)`](../assignment_01/W01/E03_slices.py#L11-L21), [`last_three(s)`](../assignment_01/W01/E03_slices.py#L23-L33)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -172,8 +172,8 @@ def last_three(s):
 - **2-Sentence Elevator Pitch:** "`middle` uses half-open slice notation `s[1:-1]` to return a new sequence starting at index `1` up to—but excluding—the last element at index `-1`. `last_three` uses `s[-3:]` to slice from three positions before the end through the end of the sequence, automatically clamping to index `0` if `s` has fewer than three items."
 - **Line-by-Line & Variable Breakdown:**
   - `s` (parameter): Named `s` for sequence/string; preserves exact sequence type (`str` returns `str`, `list` returns `list`, `tuple` returns `tuple`).
-  - `s[1:-1]` ([`middle`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L21)): Start index `1` skips `s[0]`; stop index `-1` (`len(s) - 1`) is **exclusive**, dropping the last item.
-  - `s[-3:]` ([`last_three`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L33)): Omitting `stop` means "slice all the way to `len(s)`" (note that `s[-3:-1]` would wrongly exclude the final element!).
+  - `s[1:-1]` ([`middle`](../assignment_01/W01/E03_slices.py#L21)): Start index `1` skips `s[0]`; stop index `-1` (`len(s) - 1`) is **exclusive**, dropping the last item.
+  - `s[-3:]` ([`last_three`](../assignment_01/W01/E03_slices.py#L33)): Omitting `stop` means "slice all the way to `len(s)`" (note that `s[-3:-1]` would wrongly exclude the final element!).
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
 - **Types:**
@@ -189,8 +189,8 @@ def last_three(s):
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time & Space Complexity (Crucial Contrast!):** Let `n = len(s)`.
-  - [`middle(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L11-L21): **`O(n)` time** and **`O(n)` space**. Slicing in Python is **not** a zero-copy view (unlike NumPy arrays or Go slices) — it allocates a new sequence and copies `max(0, n - 2)` references!
-  - [`last_three(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E03_slices.py#L23-L33): **`O(1)` time** and **`O(1)` space**! Even if `s` has 10 million elements, `s[-3:]` copies at most `3` elements (`min(3, n) <= 3`).
+  - [`middle(s)`](../assignment_01/W01/E03_slices.py#L11-L21): **`O(n)` time** and **`O(n)` space**. Slicing in Python is **not** a zero-copy view (unlike NumPy arrays or Go slices) — it allocates a new sequence and copies `max(0, n - 2)` references!
+  - [`last_three(s)`](../assignment_01/W01/E03_slices.py#L23-L33): **`O(1)` time** and **`O(1)` space**! Even if `s` has 10 million elements, `s[-3:]` copies at most `3` elements (`min(3, n) <= 3`).
 - **Alternative Comparison:** If you needed a zero-copy view of a huge buffer of bytes, `memoryview(b)[1:-1]` is `O(1)` time and space; for general iterables without slicing, `itertools.islice` streams lazily, though `s[1:-1]` is optimal when a materialized sequence is required.
 
 ### Likely Interview Q&A
@@ -203,8 +203,8 @@ def last_three(s):
 
 ## `E04_count_vowels.py` — Looping Over a String
 
-- **File:** [E04_count_vowels.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E04_count_vowels.py)
-- **Function:** [`count_vowels(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E04_count_vowels.py#L11-L28)
+- **File:** [E04_count_vowels.py](../assignment_01/W01/E04_count_vowels.py)
+- **Function:** [`count_vowels(s)`](../assignment_01/W01/E04_count_vowels.py#L11-L28)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -248,7 +248,7 @@ def count_vowels(s):
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:** **`O(n)`** where `n = len(s)`. Loop runs `n` times; each `char in vowels` checks at most 10 characters, which is bounded by constant `10 = O(1)`.
 - **Space Complexity:** **`O(1)`** auxiliary space!
-  - **Why your code beats the official solution on space:** [W01_Solutions/E04_count_vowels.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E04_count_vowels.py#L24) wrote `for c in s.lower():`, which allocates a brand-new `n`-character string in **`O(n)`** auxiliary memory! Checking `"AEIOUaeiou"` avoids copying `s` altogether.
+  - **Why your code beats the official solution on space:** [W01_Solutions/E04_count_vowels.py](../week_01/W01_Solutions/E04_count_vowels.py#L24) wrote `for c in s.lower():`, which allocates a brand-new `n`-character string in **`O(n)`** auxiliary memory! Checking `"AEIOUaeiou"` avoids copying `s` altogether.
 - **Alternative / Data Structure Comparison:**
   - **`set` vs `str` for `vowels`:** Using `VOWELS = set("AEIOUaeiou")` makes membership `O(1)` via hashing instead of linear scan `O(|vowels|)`. For 10 characters, C-level string search (`memchr`) is actually slightly faster than hashing, *but* if the target set grew to `k = 10,000` items, `str`/`list` membership would degrade to `O(n * k)` whereas `set` stays `O(n)`.
   - **Generator expression:** `sum(1 for char in s if char in "AEIOUaeiou")` — concise one-liner, same `O(n)` time and `O(1)` space.
@@ -263,8 +263,8 @@ def count_vowels(s):
 
 ## `E05_squares.py` — Building a List with `append`
 
-- **File:** [E05_squares.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E05_squares.py)
-- **Function:** [`squares(n)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E05_squares.py#L11-L26)
+- **File:** [E05_squares.py](../assignment_01/W01/E05_squares.py)
+- **Function:** [`squares(n)`](../assignment_01/W01/E05_squares.py#L11-L26)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -315,8 +315,8 @@ def squares(n):
 
 ## `E06_cumsum.py` — The Accumulator Pattern
 
-- **File:** [E06_cumsum.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E06_cumsum.py)
-- **Function:** [`cumsum(L)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E06_cumsum.py#L11-L31)
+- **File:** [E06_cumsum.py](../assignment_01/W01/E06_cumsum.py)
+- **Function:** [`cumsum(L)`](../assignment_01/W01/E06_cumsum.py#L11-L31)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -353,7 +353,7 @@ def cumsum(L):
   *Crucial observation on Step 2:* Even though `0` is falsy, `[0]` is a **non-empty list** (`len([0]) == 1`), so `bool([0])` is `True` and `not result` is `False`!
 - **"What If the Caller Passed...?" (Edge Cases):**
   - **Empty list `[]` or empty tuple `()`:** Loop runs 0 times; returns `[]`.
-  - **Strings `cumsum(["a", "b", "c"])` (Cool bonus vs Official Solution!):** The [official solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E06_cumsum.py#L25-L29) initialized `total = 0; total += x`, which **crashes** with `TypeError: unsupported operand type(s) for +=: 'int' and 'str'` on `["a", "b", "c"]`! Your `if not result:` version avoids hardcoding `0` and cleanly returns `['a', 'ab', 'abc']` (though note string `+` across `n` strings would be `O(n^2)`).
+  - **Strings `cumsum(["a", "b", "c"])` (Cool bonus vs Official Solution!):** The [official solution](../week_01/W01_Solutions/E06_cumsum.py#L25-L29) initialized `total = 0; total += x`, which **crashes** with `TypeError: unsupported operand type(s) for +=: 'int' and 'str'` on `["a", "b", "c"]`! Your `if not result:` version avoids hardcoding `0` and cleanly returns `['a', 'ab', 'abc']` (though note string `+` across `n` strings would be `O(n^2)`).
   - **A generator `cumsum(x for x in [1, 2, 3])`:** Works cleanly and returns `[1, 3, 6]`.
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
@@ -374,8 +374,8 @@ def cumsum(L):
 
 ## `E07_product.py` — Multiplicative Accumulator
 
-- **File:** [E07_product.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E07_product.py)
-- **Function:** [`product(L)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E07_product.py#L11-L30)
+- **File:** [E07_product.py](../assignment_01/W01/E07_product.py)
+- **Function:** [`product(L)`](../assignment_01/W01/E07_product.py#L11-L30)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -424,8 +424,8 @@ def product(L):
 
 ## `E08_palindrome.py` — Slicing with a Negative Step
 
-- **File:** [E08_palindrome.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E08_palindrome.py)
-- **Function:** [`is_palindrome(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E08_palindrome.py#L11-L30)
+- **File:** [E08_palindrome.py](../assignment_01/W01/E08_palindrome.py)
+- **Function:** [`is_palindrome(s)`](../assignment_01/W01/E08_palindrome.py#L11-L30)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -443,7 +443,7 @@ def is_palindrome(s):
   - `palindome = s[::-1]` (line 27): Omitting `start` and `stop` with step `-1` tells Python to traverse from the end (`len(s) - 1`) backwards down to index `0`, producing a reversed copy.
     - **Quirk 1 (Typo & Meaning):** `palindome` is missing an `'r'`, and semantically holds the *reversed* sequence (`reversed_s` or `rev`), whether or not `s` is actually a palindrome.
   - `if palindome == s: return True` / `return False` (lines 28–30):
-    - **Quirk 2 (Boolean Redundancy):** Since `palindome == s` already evaluates to a `bool` (`True` or `False`), the `if` statement is redundant — `return s == s[::-1]` ([official solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E08_palindrome.py#L27)) does the exact same work in one line.
+    - **Quirk 2 (Boolean Redundancy):** Since `palindome == s` already evaluates to a `bool` (`True` or `False`), the `if` statement is redundant — `return s == s[::-1]` ([official solution](../week_01/W01_Solutions/E08_palindrome.py#L27)) does the exact same work in one line.
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
 - **Types:**
@@ -487,8 +487,8 @@ def is_palindrome(s):
 
 ## `E09_hailstones.py` — Collatz Sequences & Composition
 
-- **File:** [E09_hailstones.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py)
-- **Functions:** [`hailstones(n)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L15-L38), [`longest_hailstone(limit)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L44-L60)
+- **File:** [E09_hailstones.py](../assignment_01/W01/E09_hailstones.py)
+- **Functions:** [`hailstones(n)`](../assignment_01/W01/E09_hailstones.py#L15-L38), [`longest_hailstone(limit)`](../assignment_01/W01/E09_hailstones.py#L44-L60)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -519,11 +519,11 @@ def longest_hailstone(limit):
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
 - **2-Sentence Elevator Pitch:** "`hailstones` generates the Collatz trajectory from `n` down to `1` by repeatedly halving even numbers with integer division `//` and mapping odd numbers to `3 * n + 1`, appending each term to `result`. `longest_hailstone` composes `hailstones` across every starting integer `1 <= i < limit`, tracking the best `(starting_n, sequence_length)` pair seen so far."
 - **Line-by-Line & Variable Breakdown:**
-  - **In [`hailstones`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L15-L38):**
+  - **In [`hailstones`](../assignment_01/W01/E09_hailstones.py#L15-L38):**
     - `result = []; result.append(n)` (lines 29–30): Seeds the list with the starting value `n` *before* the loop so `hailstones(1)` returns `[1]`. (Equivalent to `result = [n]`.)
     - `while n > 1:` (line 31): Continues stepping until `n` reaches `1` (an indefinite `while` loop is required because we cannot predict how many steps `n` will take ahead of time!).
     - `n = n // 2` (line 33): **Crucial operator:** `//` performs **integer floor division**, keeping `n` an `int`. Using `/` would turn `n` into a `float` (`5.0`), breaking exact integer output and losing precision for integers $> 2^{53}$!
-  - **In [`longest_hailstone`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E09_hailstones.py#L44-L60):**
+  - **In [`longest_hailstone`](../assignment_01/W01/E09_hailstones.py#L44-L60):**
     - `result = (0, 0)` (line 54): Best-so-far tuple `(best_n, best_length)` initialized to sentinel `(0, 0)` so any real length `>= 1` beats `0`.
     - `for i in range(1, limit):` (line 55): Tests all positive integers strictly less than `limit` (`1` through `limit - 1`).
     - `ret = len(hailstones(i))` (line 56): Computes the length of `i`'s trajectory (`seq_len` would be a slightly more descriptive name than `ret`).
@@ -543,7 +543,7 @@ def longest_hailstone(limit):
   | `4` | `[4, 2, 1]` | `3` | `3 > 8` (`False`) | `(3, 8)` |
   Returns `(3, 8)`.
 - **"What If the Caller Passed...?" (Edge Cases):**
-  - **`hailstones(0)` or `hailstones(-5)` (Your `while n > 1:` SAVES YOU from an infinite loop!):** Look at [W01_Solutions/E09_hailstones.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E09_hailstones.py#L26): the official solution wrote `while n != 1:`, which **hangs in an infinite loop** on `0` (`0 -> 0 -> 0...`) and negative numbers! Your `while n > 1:` immediately skips the loop and returns `[0]` or `[-5]`.
+  - **`hailstones(0)` or `hailstones(-5)` (Your `while n > 1:` SAVES YOU from an infinite loop!):** Look at [W01_Solutions/E09_hailstones.py](../week_01/W01_Solutions/E09_hailstones.py#L26): the official solution wrote `while n != 1:`, which **hangs in an infinite loop** on `0` (`0 -> 0 -> 0...`) and negative numbers! Your `while n > 1:` immediately skips the loop and returns `[0]` or `[-5]`.
   - **`longest_hailstone(1)` or `longest_hailstone(0)`:** `range(1, 1)` is empty, returning `(0, 0)` (whereas the official solution initialized `(1, 1)` and wrongly returned `(1, 1)` even though `1` is not `< 1`!).
   - **Ties in sequence length (e.g. `12` and `13` both have length `10`):** Because you used strict `>` (`if ret > result[1]:`), a tie does **not** overwrite `result`, so the **smallest** `i` achieving the maximum length wins (`>=` would pick the largest `i`).
 
@@ -568,8 +568,8 @@ def longest_hailstone(limit):
 
 ## `E10_hailstones_iterate.py` — Higher-Order Iteration
 
-- **File:** [E10_hailstones_iterate.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py)
-- **Functions:** [`iterate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py#L13-L19) *(Given)*, [`hailstone_step(n)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py#L22-L34), [`reaches_one(n)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E10_hailstones_iterate.py#L37-L49)
+- **File:** [E10_hailstones_iterate.py](../assignment_01/W01/E10_hailstones_iterate.py)
+- **Functions:** [`iterate`](../assignment_01/W01/E10_hailstones_iterate.py#L13-L19) *(Given)*, [`hailstone_step(n)`](../assignment_01/W01/E10_hailstones_iterate.py#L22-L34), [`reaches_one(n)`](../assignment_01/W01/E10_hailstones_iterate.py#L37-L49)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -630,8 +630,8 @@ def reaches_one(n):
 
 ## `E11_rotate.py` — Modular Rotation with Slicing
 
-- **File:** [E11_rotate.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E11_rotate.py)
-- **Function:** [`rotate(s, k)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E11_rotate.py#L11-L30)
+- **File:** [E11_rotate.py](../assignment_01/W01/E11_rotate.py)
+- **Function:** [`rotate(s, k)`](../assignment_01/W01/E11_rotate.py#L11-L30)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -678,8 +678,8 @@ def rotate(s, k):
 
 ## `E12_caesar_shifts.py` — Brute-Force Caesar Decoding
 
-- **File:** [E12_caesar_shifts.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py)
-- **Functions:** [`caesar(s, k)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py#L14-L23) *(Given)*, [`all_shifts(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E12_caesar_shifts.py#L26-L45)
+- **File:** [E12_caesar_shifts.py](../assignment_01/W01/E12_caesar_shifts.py)
+- **Functions:** [`caesar(s, k)`](../assignment_01/W01/E12_caesar_shifts.py#L14-L23) *(Given)*, [`all_shifts(s)`](../assignment_01/W01/E12_caesar_shifts.py#L26-L45)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -742,8 +742,8 @@ def all_shifts(s):
 
 ## `E13_caesar_crack.py` — Automated Cipher Cracking
 
-- **File:** [E13_caesar_crack.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py)
-- **Functions:** [`caesar`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L17-L26) *(Given)*, [`all_shifts`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L29-L31) *(Given)*, [`english_score(text)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L34-L51), [`crack(s)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E13_caesar_crack.py#L54-L74)
+- **File:** [E13_caesar_crack.py](../assignment_01/W01/E13_caesar_crack.py)
+- **Functions:** [`caesar`](../assignment_01/W01/E13_caesar_crack.py#L17-L26) *(Given)*, [`all_shifts`](../assignment_01/W01/E13_caesar_crack.py#L29-L31) *(Given)*, [`english_score(text)`](../assignment_01/W01/E13_caesar_crack.py#L34-L51), [`crack(s)`](../assignment_01/W01/E13_caesar_crack.py#L54-L74)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -791,7 +791,7 @@ def crack(s):
   - **Tie-breaking quirk on `crack("a")` (Subtle difference from Official Solution!):**
     - `all_shifts("a")` produces all 26 lowercase letters `'a'`, `'z'`, `'y'`, ..., `'b'`.
     - Six candidates (`'e'`, `'t'`, `'a'`, `'o'`, `'i'`, `'n'`) tie with `english_score == 1`!
-    - How does `max([(1, 'a'), ..., (1, 't'), ...])` break ties? Python compares tuples **lexicographically**: when element `[0]` (`1 == 1`) ties, it compares element `[1]` (`str`) alphabetically! Since `'t'` > `'o'` > `'n'` > `'i'` > `'e'` > `'a'`, your `max(score)[1]` returns **`'t'`**! (By contrast, the [official solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_01/W01_Solutions/W01_Solutions/E13_caesar_crack.py#L73) used `if score > best_score:`, keeping the **first** shift `k = 0`, returning `'a'`!)
+    - How does `max([(1, 'a'), ..., (1, 't'), ...])` break ties? Python compares tuples **lexicographically**: when element `[0]` (`1 == 1`) ties, it compares element `[1]` (`str`) alphabetically! Since `'t'` > `'o'` > `'n'` > `'i'` > `'e'` > `'a'`, your `max(score)[1]` returns **`'t'`**! (By contrast, the [official solution](../week_01/W01_Solutions/E13_caesar_crack.py#L73) used `if score > best_score:`, keeping the **first** shift `k = 0`, returning `'a'`!)
   - **Empty string `crack("")`:** All 26 entries in `score` are `(0, '')`; `max(score)[1]` returns `''`.
 
 ### Pillar 3 — Analyse (Complexity, Trade-offs & `# ANSWER`)
@@ -819,8 +819,8 @@ def crack(s):
 
 ## `E14_newton_cbrt.py` — Cube Roots via `iterate` & Closures
 
-- **File:** [E14_newton_cbrt.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py)
-- **Functions:** [`iterate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py#L13-L19) *(Given)*, [`newton_cbrt(x, tol=1e-10)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py#L22-L49), [`transform(g)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py#L43-L44), [`done(g)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E14_newton_cbrt.py#L46-L47)
+- **File:** [E14_newton_cbrt.py](../assignment_01/W01/E14_newton_cbrt.py)
+- **Functions:** [`iterate`](../assignment_01/W01/E14_newton_cbrt.py#L13-L19) *(Given)*, [`newton_cbrt(x, tol=1e-10)`](../assignment_01/W01/E14_newton_cbrt.py#L22-L49), [`transform(g)`](../assignment_01/W01/E14_newton_cbrt.py#L43-L44), [`done(g)`](../assignment_01/W01/E14_newton_cbrt.py#L46-L47)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -886,8 +886,8 @@ def newton_cbrt(x, tol=1e-10):
 
 ## `E15_gcd.py` — Euclid's Algorithm via Tuple-State Iteration
 
-- **File:** [E15_gcd.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py)
-- **Functions:** [`iterate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L13-L19) *(Given)*, [`gcd(a, b)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L22-L49), [`transform(x)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L40-L42), [`done(x)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W01/E15_gcd.py#L44-L47)
+- **File:** [E15_gcd.py](../assignment_01/W01/E15_gcd.py)
+- **Functions:** [`iterate`](../assignment_01/W01/E15_gcd.py#L13-L19) *(Given)*, [`gcd(a, b)`](../assignment_01/W01/E15_gcd.py#L22-L49), [`transform(x)`](../assignment_01/W01/E15_gcd.py#L40-L42), [`done(x)`](../assignment_01/W01/E15_gcd.py#L44-L47)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code

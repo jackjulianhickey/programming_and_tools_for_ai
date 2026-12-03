@@ -3,7 +3,7 @@
 ← Back to [Master Interview Playbook](./README.md)
 
 **Module:** CT5148 — Programming and Tools for AI  
-**Source Directory:** [`assignment_01/W04/`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04)  
+**Source Directory:** [`assignment_01/W04/`](../assignment_01/W04)  
 **Core Week 04 Themes:** Linear-scan association lists (`PairListDict`) vs separate-chaining hash tables (`SimpleDict`), `hash(key) % capacity`, mutability & the hash invariant, Pigeonhole Principle & SipHash string randomization, dynamic resizing (`_grow` at load factor `0.75`), Python's special/dunder methods (`__getitem__`, `__setitem__`, `__delitem__`, `__contains__`, `__iter__`, `__len__`, `__repr__`), Python's `in` fallback protocol, and rigorous micro-benchmarking.
 
 > **Why Week 04 Matters for 8–10 Marks:** Week 04 combines **data structures & complexity analysis** (`O(1)` average vs `O(n)` worst-case, amortized resizing, separate chaining vs open addressing tombstones) with **Python's object data model** (how syntax like `d[k]`, `del d[k]`, and `k in d` dispatches to `__dunder__` methods). `E04`, `E05`, and especially `E06` are prime 8–10 mark interview targets!
@@ -29,58 +29,58 @@
 
 | Exercise File | Functions / Methods | Difficulty Tier | Time Complexity | Space Complexity |
 | :--- | :--- | :--- | :--- | :--- |
-| [E01_SimpleDict.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py) | [`PairListDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L24-L76) (`[k]`, `[k]=v`, `in`) | Reference (Given) | `O(n)` (`__len__` is `O(1)`) | `O(n)` total (`0` wasted slots) |
-| [E01_SimpleDict.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py) | [`SimpleDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L79-L268) (`[k]`, `[k]=v`) | Reference (Given) | `O(1)` avg/amortized, `O(n)` worst; `k in d` is **`O(C + n)`** without `__contains__`! | `O(C + n)` (`O(n)` once filled) |
-| [E02_bucket_index.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E02_bucket_index.py) | [`bucket_index`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E02_bucket_index.py#L11-L39) | Warm-up | `O(1)` (or `O(len(key))` first hash) | `O(1)` |
-| [E03_is_hashable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py) | [`is_hashable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py#L15-L52) | Warm-up / Moderate | `O(1)` primitive / `O(size)` tuple | `O(1)` (or `O(depth)` C stack on nested tuple) |
-| [E04_string_collision.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py) | [`find_collision`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py#L25-L66) | Hard (8–10 Mark Target) | `O(min(m, C))` avg (Pigeonhole cap!), `O(m)` worst | `O(min(m, C))` (`bucket` dict) |
-| [E05_delitem.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py) | [`SimpleDict.__delitem__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L75-L125) | Hard (8–10 Mark Target) | `O(1)` average, `O(n)` worst-case | `O(1)` auxiliary |
-| [E06_fast_contains.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py) | [`SimpleDict.__contains__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L100-L150) | Hard (8–10 Mark Target) | `O(1)` average, `O(n)` worst-case | `O(1)` auxiliary |
+| [E01_SimpleDict.py](../assignment_01/W04/E01_SimpleDict.py) | [`PairListDict`](../assignment_01/W04/E01_SimpleDict.py#L24-L76) (`[k]`, `[k]=v`, `in`) | Reference (Given) | `O(n)` (`__len__` is `O(1)`) | `O(n)` total (`0` wasted slots) |
+| [E01_SimpleDict.py](../assignment_01/W04/E01_SimpleDict.py) | [`SimpleDict`](../assignment_01/W04/E01_SimpleDict.py#L79-L268) (`[k]`, `[k]=v`) | Reference (Given) | `O(1)` avg/amortized, `O(n)` worst; `k in d` is **`O(C + n)`** without `__contains__`! | `O(C + n)` (`O(n)` once filled) |
+| [E02_bucket_index.py](../assignment_01/W04/E02_bucket_index.py) | [`bucket_index`](../assignment_01/W04/E02_bucket_index.py#L11-L39) | Warm-up | `O(1)` (or `O(len(key))` first hash) | `O(1)` |
+| [E03_is_hashable.py](../assignment_01/W04/E03_is_hashable.py) | [`is_hashable`](../assignment_01/W04/E03_is_hashable.py#L15-L52) | Warm-up / Moderate | `O(1)` primitive / `O(size)` tuple | `O(1)` (or `O(depth)` C stack on nested tuple) |
+| [E04_string_collision.py](../assignment_01/W04/E04_string_collision.py) | [`find_collision`](../assignment_01/W04/E04_string_collision.py#L25-L66) | Hard (8–10 Mark Target) | `O(min(m, C))` avg (Pigeonhole cap!), `O(m)` worst | `O(min(m, C))` (`bucket` dict) |
+| [E05_delitem.py](../assignment_01/W04/E05_delitem.py) | [`SimpleDict.__delitem__`](../assignment_01/W04/E05_delitem.py#L75-L125) | Hard (8–10 Mark Target) | `O(1)` average, `O(n)` worst-case | `O(1)` auxiliary |
+| [E06_fast_contains.py](../assignment_01/W04/E06_fast_contains.py) | [`SimpleDict.__contains__`](../assignment_01/W04/E06_fast_contains.py#L100-L150) | Hard (8–10 Mark Target) | `O(1)` average, `O(n)` worst-case | `O(1)` auxiliary |
 
 ---
 
 ## Reference Context — `E01_SimpleDict.py` (Given Code)
 
-**File:** [E01_SimpleDict.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py)
+**File:** [E01_SimpleDict.py](../assignment_01/W04/E01_SimpleDict.py)
 
-Every exercise in Week 04 builds on or benchmarks [`PairListDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L24-L76) and [`SimpleDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L79-L268). Make sure you can explain these 5 foundational mechanisms without hesitation:
+Every exercise in Week 04 builds on or benchmarks [`PairListDict`](../assignment_01/W04/E01_SimpleDict.py#L24-L76) and [`SimpleDict`](../assignment_01/W04/E01_SimpleDict.py#L79-L268). Make sure you can explain these 5 foundational mechanisms without hesitation:
 
 ### 1. Python's Data Model (Dunder Method Dispatch Table)
 | Python Syntax | Method Python Calls | Return / Error Contract |
 | :--- | :--- | :--- |
-| `d = SimpleDict()` | [`__init__(self, capacity=8)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L134-L137) | Initializes `self.capacity`, `self.n = 0`, `self.buckets` (`None`) |
-| `d[k] = v` | [`__setitem__(self, key, value)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L168-L177) | Overwrites existing key or appends & increments `self.n` (`None`) |
-| `d[k]` | [`__getitem__(self, key)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L179-L183) | Returns `v`, or raises `KeyError(key)` |
-| `del d[k]` *(E05)* | [`__delitem__(self, key)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L75-L125) | Removes pair & decrements `self.n`, or raises `KeyError(key)` |
-| `k in d` *(E06)* | [`__contains__(self, key)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L100-L150) *(fallback: `__iter__`!)* | Returns `bool` (`True` / `False`) |
-| `len(d)` | [`__len__(self)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L190-L200) | Returns `int` (`self.n` in `O(1)`) |
-| `for k in d:` | [`__iter__(self)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L202-L215) | Returns iterator/generator yielding keys |
-| `repr(d)` / REPL | [`__repr__(self)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L229-L240) | Returns `str`, using `{k!r}: {v!r}` so strings show quotes |
+| `d = SimpleDict()` | [`__init__(self, capacity=8)`](../assignment_01/W04/E01_SimpleDict.py#L134-L137) | Initializes `self.capacity`, `self.n = 0`, `self.buckets` (`None`) |
+| `d[k] = v` | [`__setitem__(self, key, value)`](../assignment_01/W04/E01_SimpleDict.py#L168-L177) | Overwrites existing key or appends & increments `self.n` (`None`) |
+| `d[k]` | [`__getitem__(self, key)`](../assignment_01/W04/E01_SimpleDict.py#L179-L183) | Returns `v`, or raises `KeyError(key)` |
+| `del d[k]` *(E05)* | [`__delitem__(self, key)`](../assignment_01/W04/E05_delitem.py#L75-L125) | Removes pair & decrements `self.n`, or raises `KeyError(key)` |
+| `k in d` *(E06)* | [`__contains__(self, key)`](../assignment_01/W04/E06_fast_contains.py#L100-L150) *(fallback: `__iter__`!)* | Returns `bool` (`True` / `False`) |
+| `len(d)` | [`__len__(self)`](../assignment_01/W04/E01_SimpleDict.py#L190-L200) | Returns `int` (`self.n` in `O(1)`) |
+| `for k in d:` | [`__iter__(self)`](../assignment_01/W04/E01_SimpleDict.py#L202-L215) | Returns iterator/generator yielding keys |
+| `repr(d)` / REPL | [`__repr__(self)`](../assignment_01/W04/E01_SimpleDict.py#L229-L240) | Returns `str`, using `{k!r}: {v!r}` so strings show quotes |
 
 ### 2. `PairListDict` vs `SimpleDict` Architecture
-- **[`PairListDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L24-L76):** Stores a single flat list `self.pairs = [(k1, v1), (k2, v2), ...]`. Zero wasted empty slots, preserves insertion order, and doesn't even require keys to be hashable — **but** `__getitem__`, `__setitem__` (must check for existing key before appending!), and `in` all scan linearly in **`O(n)`** time.
-- **[`SimpleDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L79-L268) (Separate Chaining):** Allocates `self.buckets = [[] for _ in range(capacity)]` — a list of `capacity` independent bucket lists.
-  - **Classic Python Trap:** Why `[[] for _ in range(capacity)]` on [Line 137](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L137) instead of `[[]] * capacity`? Because `[[]] * capacity` creates `capacity` references to the **exact same inner list**, so appending to bucket `0` would appear in **every** bucket!
+- **[`PairListDict`](../assignment_01/W04/E01_SimpleDict.py#L24-L76):** Stores a single flat list `self.pairs = [(k1, v1), (k2, v2), ...]`. Zero wasted empty slots, preserves insertion order, and doesn't even require keys to be hashable — **but** `__getitem__`, `__setitem__` (must check for existing key before appending!), and `in` all scan linearly in **`O(n)`** time.
+- **[`SimpleDict`](../assignment_01/W04/E01_SimpleDict.py#L79-L268) (Separate Chaining):** Allocates `self.buckets = [[] for _ in range(capacity)]` — a list of `capacity` independent bucket lists.
+  - **Classic Python Trap:** Why `[[] for _ in range(capacity)]` on [Line 137](../assignment_01/W04/E01_SimpleDict.py#L137) instead of `[[]] * capacity`? Because `[[]] * capacity` creates `capacity` references to the **exact same inner list**, so appending to bucket `0` would appear in **every** bucket!
 
-### 3. Load Factor (`0.75`) & Why [`_grow()`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L242-L267) Must Re-hash Everything
-- Whenever `self.n > 0.75 * self.capacity` (e.g., inserting the 7th item when `capacity = 8`, since `7 > 6.0`), [`_grow()`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L242-L267) doubles `self.capacity *= 2` (dropping load factor $\alpha = \frac{n}{\text{capacity}}$ to $\approx 0.375$), allocates fresh empty buckets, resets `self.n = 0`, and re-inserts every `(k, v)` pair via `self[k] = v`.
+### 3. Load Factor (`0.75`) & Why [`_grow()`](../assignment_01/W04/E01_SimpleDict.py#L242-L267) Must Re-hash Everything
+- Whenever `self.n > 0.75 * self.capacity` (e.g., inserting the 7th item when `capacity = 8`, since `7 > 6.0`), [`_grow()`](../assignment_01/W04/E01_SimpleDict.py#L242-L267) doubles `self.capacity *= 2` (dropping load factor $\alpha = \frac{n}{\text{capacity}}$ to $\approx 0.375$), allocates fresh empty buckets, resets `self.n = 0`, and re-inserts every `(k, v)` pair via `self[k] = v`.
 - **Why can't `_grow()` just copy the old buckets across?** Because a key's bucket is `hash(key) % self.capacity`! When `capacity` doubles from `8` to `16`, `11 % 8 == 3` moves to `11 % 16 == 11`.
 - **Why is `__setitem__` still `O(1)` *amortized* if `_grow()` takes `O(n)`?** Because capacity doubles geometrically (`8, 16, 32, 64, ...`), so across `n` insertions total re-insertion work is $8 + 16 + 32 + \dots + n < 2n = O(n)$, which averages out to **`O(1)` per insertion**!
 
-### 4. The Missing `__contains__` Trap ([Lines 185–188](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L185-L188))
-When you evaluate `key in d` and a class does **not** define `__contains__`, Python does **not** raise `TypeError` — instead, Python falls back to [`__iter__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L202-L215), pulling keys out one by one and testing `k == key`! That turns `SimpleDict`'s `in` operator back into an **`O(capacity + n)`** linear scan until you implement `__contains__` in `E06`.
+### 4. The Missing `__contains__` Trap ([Lines 185–188](../assignment_01/W04/E01_SimpleDict.py#L185-L188))
+When you evaluate `key in d` and a class does **not** define `__contains__`, Python does **not** raise `TypeError` — instead, Python falls back to [`__iter__`](../assignment_01/W04/E01_SimpleDict.py#L202-L215), pulling keys out one by one and testing `k == key`! That turns `SimpleDict`'s `in` operator back into an **`O(capacity + n)`** linear scan until you implement `__contains__` in `E06`.
 
-### 5. Benchmarking Rules in [`time_lookups`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L281-L320)
-1. **Warm up first & discard** ([L331–332](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L331-L332)): Eliminates cold CPU frequency scaling, cold caches, and CPython 3.11+ adaptive bytecode specialization artifacts.
+### 5. Benchmarking Rules in [`time_lookups`](../assignment_01/W04/E01_SimpleDict.py#L281-L320)
+1. **Warm up first & discard** ([L331–332](../assignment_01/W04/E01_SimpleDict.py#L331-L332)): Eliminates cold CPU frequency scaling, cold caches, and CPython 3.11+ adaptive bytecode specialization artifacts.
 2. **Spread probes evenly** (`keys[i * n // PROBE]`): Taking the first 200 keys would let `PairListDict` find all of them in indices `0..199`, falsely making `PairListDict` look `O(1)`!
-3. **Keep the minimum (`best`), not the average** ([L315–316](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E01_SimpleDict.py#L315-L316)): OS interrupts and background processes can only **add** delay (one-sided positive noise), never make code run faster than hardware allows — so `min` is the least noisy estimate.
+3. **Keep the minimum (`best`), not the average** ([L315–316](../assignment_01/W04/E01_SimpleDict.py#L315-L316)): OS interrupts and background processes can only **add** delay (one-sided positive noise), never make code run faster than hardware allows — so `min` is the least noisy estimate.
 
 ---
 
 ## `E02_bucket_index.py` — `bucket_index`
 
-- **File:** [E02_bucket_index.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E02_bucket_index.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E02_bucket_index.py))
-- **Symbol:** [`bucket_index`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E02_bucket_index.py#L11-L39)
+- **File:** [E02_bucket_index.py](../assignment_01/W04/E02_bucket_index.py) (Compare: [Official Solution](../week_04/W04_Solutions/E02_bucket_index.py))
+- **Symbol:** [`bucket_index`](../assignment_01/W04/E02_bucket_index.py#L11-L39)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -127,8 +127,8 @@ def bucket_index(key, capacity):
 
 ## `E03_is_hashable.py` — `is_hashable`
 
-- **File:** [E03_is_hashable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E03_is_hashable.py))
-- **Symbol:** [`is_hashable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py#L15-L52)
+- **File:** [E03_is_hashable.py](../assignment_01/W04/E03_is_hashable.py) (Compare: [Official Solution](../week_04/W04_Solutions/E03_is_hashable.py))
+- **Symbol:** [`is_hashable`](../assignment_01/W04/E03_is_hashable.py#L15-L52)
 - **Difficulty Tier:** `Warm-up / Moderate`
 
 ### Your Submitted Code
@@ -150,7 +150,7 @@ def is_hashable(x):
 - **Line-by-Line & Variable Breakdown:**
   - `try: hash(x)` (Lines 48–49): Actually invokes `x.__hash__()` (which for container types like `tuple` or `frozenset` recursively hashes every element inside `x`!).
   - `return True` (Line 50): Reached only if `hash(x)` returned an `int` without raising.
-  - **`except:` (Line 51 — Self-Critique Ready!):** Look closely! Your submitted code used a **bare `except:`**, whereas the docstring and [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E03_is_hashable.py#L51) specify **`except TypeError:`**. Be ready to proactively say: *"In production I should write `except TypeError:` rather than a bare `except:`, because bare `except:` catches `BaseException` — including `KeyboardInterrupt`, `SystemExit`, or unrelated bugs inside a custom `__hash__` method!"*
+  - **`except:` (Line 51 — Self-Critique Ready!):** Look closely! Your submitted code used a **bare `except:`**, whereas the docstring and [Official Solution](../week_04/W04_Solutions/E03_is_hashable.py#L51) specify **`except TypeError:`**. Be ready to proactively say: *"In production I should write `except TypeError:` rather than a bare `except:`, because bare `except:` catches `BaseException` — including `KeyboardInterrupt`, `SystemExit`, or unrelated bugs inside a custom `__hash__` method!"*
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
 - **Types:**
@@ -176,7 +176,7 @@ def is_hashable(x):
 - **Complexity:**
   - For flat primitives (`int`, `float`, `None`, cached `str`): **Time `O(1)`**, **Space `O(1)`**.
   - For a nested `tuple` or `frozenset` containing `m` total items at nesting depth `d`: **Time `O(m)`** (must verify/combine every inner element's hash!), **Space `O(d)`** on the C call stack.
-- **Embedded File Question (`# ANSWER` on [Lines 55–56](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py#L55-L56)):**
+- **Embedded File Question (`# ANSWER` on [Lines 55–56](../assignment_01/W04/E03_is_hashable.py#L55-L56)):**
   - *Question:* Why is a tuple hashable when it holds numbers, but not when it holds a list?
   - *Your written answer:* *"The reason is it holds an object that is mutable and so the values of the list can change and are mutable. We cannot hash mutable objects as they may change next time and we would have an invalid hash unless we update the hash everytime the mutable object changes."*
   - **CRITICAL INTERVIEW SHARPENING:** Notice the end of your comment said *"unless we update the hash everytime the mutable object changes"*. **Even if Python updated the hash whenever the list changed, dictionary lookup would STILL break!** Explain why using buckets:
@@ -195,8 +195,8 @@ def is_hashable(x):
 
 ## `E04_string_collision.py` — `find_collision`
 
-- **File:** [E04_string_collision.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E04_string_collision.py))
-- **Symbols:** [`bucket_index`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py#L21-L22) *(given)*, [`find_collision`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py#L25-L66)
+- **File:** [E04_string_collision.py](../assignment_01/W04/E04_string_collision.py) (Compare: [Official Solution](../week_04/W04_Solutions/E04_string_collision.py))
+- **Symbols:** [`bucket_index`](../assignment_01/W04/E04_string_collision.py#L21-L22) *(given)*, [`find_collision`](../assignment_01/W04/E04_string_collision.py#L25-L66)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -273,8 +273,8 @@ def find_collision(words, capacity):
 
 ## `E05_delitem.py` — `SimpleDict.__delitem__`
 
-- **File:** [E05_delitem.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py) (Compare: [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E05_delitem.py))
-- **Class / Symbol:** [`SimpleDict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L23-L125), [`SimpleDict.__delitem__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L75-L125)
+- **File:** [E05_delitem.py](../assignment_01/W04/E05_delitem.py) (Compare: [Official Solution](../week_04/W04_Solutions/E05_delitem.py))
+- **Class / Symbol:** [`SimpleDict`](../assignment_01/W04/E05_delitem.py#L23-L125), [`SimpleDict.__delitem__`](../assignment_01/W04/E05_delitem.py#L75-L125)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -288,7 +288,7 @@ def find_collision(words, capacity):
                 return
         raise KeyError(key)
 ```
-*(Matches the [Official Solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_04/W04_Solutions/E05_delitem.py#L119-L125) line-for-line!)*
+*(Matches the [Official Solution](../week_04/W04_Solutions/E05_delitem.py#L119-L125) line-for-line!)*
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
 - **2-Sentence Elevator Pitch:** *"This implements Python's `del d[key]` operator by hashing `key` to jump straight to its single candidate bucket, scanning that bucket with `enumerate` to find the `(k, v)` pair where `k == key`, deleting index `i` from the bucket list, decrementing `self.n`, and returning — or raising `KeyError(key)` if the bucket doesn't contain `key`."*
@@ -329,7 +329,7 @@ def find_collision(words, capacity):
   - **Average case:** `self._bucket(key)` is `O(1)`, and because `_grow()` caps the load factor $\alpha \le 0.75$, the expected bucket length is $< 1$, so scanning `bucket` and shifting elements in `del bucket[i]` takes **`O(1)`** time!
   - **Worst case:** If all `n` keys hash/collide into the **same** bucket, `bucket` has length `n`, so scanning and shifting `del bucket[i]` takes **`O(n)`** time.
   - **Auxiliary Space:** **`O(1)`**.
-- **Separate Chaining vs Open Addressing Deletion ([Lines 128–135](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L128-L135) — PRIME 10/10 QUESTION!):**
+- **Separate Chaining vs Open Addressing Deletion ([Lines 128–135](../assignment_01/W04/E05_delitem.py#L128-L135) — PRIME 10/10 QUESTION!):**
   - *Why is `del` so easy in `SimpleDict` (`del bucket[i]`), yet notoriously tricky in CPython's real `dict`?*
   - **`SimpleDict` uses Separate Chaining:** Each bucket is an isolated list. Deleting `(3, 'three')` from `buckets[3]` shifts `(11, 'eleven')` forward inside `buckets[3]`, so `11` is still right there in `buckets[3]`!
   - **Real CPython `dict` uses Open Addressing:** All pairs live directly in one flat table array; when `11` collides with `3` at slot `3`, `11` probes forward into e.g. slot `4`. If `del d[3]` simply reset slot `3` to `EMPTY`, a future lookup `d[11]` would hit `EMPTY` at slot `3` and **stop probing early**, falsely claiming `11` isn't in the dict! Therefore, open-addressed hash tables must overwrite deleted slots with a **tombstone / dummy sentinel** ("keep probing past me, an item used to live here"), and periodically rebuild the table to clear accumulated tombstones!
@@ -348,8 +348,8 @@ def find_collision(words, capacity):
 
 ## `E06_fast_contains.py` — `SimpleDict.__contains__` & The 3 Benchmark Questions
 
-- **File:** [E06_fast_contains.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py) *(Capstone Extension Exercise — no official solution file released)*
-- **Class / Symbols:** [`SimpleDict.__contains__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L100-L150), [`time_in`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L156-L168), [`row`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L184-L201), [`# ANSWER`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L218-L235)
+- **File:** [E06_fast_contains.py](../assignment_01/W04/E06_fast_contains.py) *(Capstone Extension Exercise — no official solution file released)*
+- **Class / Symbols:** [`SimpleDict.__contains__`](../assignment_01/W04/E06_fast_contains.py#L100-L150), [`time_in`](../assignment_01/W04/E06_fast_contains.py#L156-L168), [`row`](../assignment_01/W04/E06_fast_contains.py#L184-L201), [`# ANSWER`](../assignment_01/W04/E06_fast_contains.py#L218-L235)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)` (**Highest-probability 8–10 mark discussion in Week 04!**)
 
 ### Your Submitted Code
@@ -404,7 +404,7 @@ def find_collision(words, capacity):
     ```
   - **Why your direct bucket loop is BETTER:** In Python, `try` is nearly free when no exception occurs, **but raising, instantiating, and catching `KeyError` when a key is absent is relatively expensive**! With your loop, an absent key simply finishes a 0–1 item loop and executes `return False` (`0.28` µs — actually *faster* than a present key at `0.29` µs!). With `try / except KeyError`, absent keys would be noticeably slower than present keys due to exception-handling overhead.
 
-### Deep Dive on Your Embedded Benchmark Table & 3 Questions ([Lines 218–235](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L218-L235))
+### Deep Dive on Your Embedded Benchmark Table & 3 Questions ([Lines 218–235](../assignment_01/W04/E06_fast_contains.py#L218-L235))
 
 Here is the exact table from your file:
 ```text
@@ -426,7 +426,7 @@ Now review the 3 questions — **especially Question 2, where your written comme
    - **10/10 Verbal Answer:** Because `E01`'s `SimpleDict` lacks `__contains__`, `k in d` ignores hashing completely and falls back to `__iter__`! Both classes do an `O(n)` generator scan, **but** `PairListDict.__iter__` iterates one contiguous flat list of `8,000` tuples (`O(n)`), whereas `SimpleDict.__iter__` runs a nested loop over **`16,384` separate heap-allocated bucket lists** (`O(capacity + n)`), more than half of which are empty, paying extra loop, pointer-chasing, and cache-miss overhead!
 
 2. **Question 2 (CRITICAL — SHARPEN YOUR WRITTEN ANSWER!):** *Why does an absent key cost about **twice** what a present one costs for the first two columns (`14.3` vs `7.6`, `234.1` vs `125.3`), but the **same** (`0.28` vs `0.29`) for the third?*
-   - **Watch out in your comment ([L229–230](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L229-L230)):** You wrote *"For the first two it must look through every item to conclude if the item is present or absent."* Wait — if it looked through *every* item when **present** too, present and absent would take the **same** time, not a `1 : 2` ratio!
+   - **Watch out in your comment ([L229–230](../assignment_01/W04/E06_fast_contains.py#L229-L230)):** You wrote *"For the first two it must look through every item to conclude if the item is present or absent."* Wait — if it looked through *every* item when **present** too, present and absent would take the **same** time, not a `1 : 2` ratio!
    - **10/10 Verbal Answer (Give the `n / 2` vs `n` math!):**
      - **First two columns (`__iter__` linear scan):** When a key is **present** (and our `100` probes are spread uniformly from start to end of the dictionary), Python's `in` operator **stops early (short-circuits)** as soon as it hits `k == key` — so on average it checks **`n / 2`** keys (half the dictionary)! When a key is **absent**, it can *never* stop early — it must scan **all `n` keys** (`100%` of the dictionary) to be sure it isn't there. Scanning `n` items takes **twice as long (`2x`)** as scanning `n / 2` items!
      - **Third column (`+ __contains__`):** Both present and absent compute `hash(key) % capacity` once and check **only one bucket**. At `n = 8000` and `capacity = 16384`, average bucket length is $\frac{8000}{16384} \approx 0.49$ items — so whether the key is present or absent, Python hashes once and inspects at most ~`0–1` tuple (`O(1)`), costing `~0.28–0.29` µs either way!
@@ -448,10 +448,10 @@ Now review the 3 questions — **especially Question 2, where your written comme
 
 Review these 5 points right before your interview so nothing catches you off guard:
 
-1. **[`E03_is_hashable.py` L51](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py#L51) (Bare `except:`):** You wrote `except:` instead of `except TypeError:`. Acknowledge immediately if asked that `except TypeError:` is cleaner so `KeyboardInterrupt` / `SystemExit` aren't caught.
-2. **[`E03_is_hashable.py` L55–L56](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E03_is_hashable.py#L55-L56) (Why mutable hashes break dicts):** Don't say *"unless we update the hash every time it changes"* — explain that *even if* the hash updated on mutation, the key would now hash to a **different bucket** while sitting stored in its **old bucket**, making it unfindable!
-3. **[`E04_string_collision.py` L60–L65](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E04_string_collision.py#L60-L65) (Duplicate words & `try/except`):**
+1. **[`E03_is_hashable.py` L51](../assignment_01/W04/E03_is_hashable.py#L51) (Bare `except:`):** You wrote `except:` instead of `except TypeError:`. Acknowledge immediately if asked that `except TypeError:` is cleaner so `KeyboardInterrupt` / `SystemExit` aren't caught.
+2. **[`E03_is_hashable.py` L55–L56](../assignment_01/W04/E03_is_hashable.py#L55-L56) (Why mutable hashes break dicts):** Don't say *"unless we update the hash every time it changes"* — explain that *even if* the hash updated on mutation, the key would now hash to a **different bucket** while sitting stored in its **old bucket**, making it unfindable!
+3. **[`E04_string_collision.py` L60–L65](../assignment_01/W04/E04_string_collision.py#L60-L65) (Duplicate words & `try/except`):**
    - Passing duplicate words `["cat", "cat"]` returns `("cat", "cat")` instead of two *different* words (fix: `elif bucket[idx] != word:`).
    - Your `try ... except: return None` swallows `ZeroDivisionError` (`capacity = 0`) and `TypeError` (unhashable element in `words`), returning `None`.
-4. **[`E05_delitem.py` L122–L124](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E05_delitem.py#L122-L124) (`del` during loop & Open Addressing):** Remember `del bucket[i]` inside `for i, ... in enumerate(bucket)` is *only* safe because `return` executes immediately, and be ready to contrast separate-chaining list deletion with open-addressing **tombstones**!
-5. **[`E06_fast_contains.py` L229–L230](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W04/E06_fast_contains.py#L229-L230) (Benchmark Question 2 — `n / 2` vs `n`):** Your written comment didn't explain *why* absent is **2x** slower than present in columns 1 & 2. In the live interview, state clearly: **present keys short-circuit halfway through on average (`n / 2` checks), whereas absent keys must scan all `n` keys (`2 * (n / 2)` = 2x time)!**
+4. **[`E05_delitem.py` L122–L124](../assignment_01/W04/E05_delitem.py#L122-L124) (`del` during loop & Open Addressing):** Remember `del bucket[i]` inside `for i, ... in enumerate(bucket)` is *only* safe because `return` executes immediately, and be ready to contrast separate-chaining list deletion with open-addressing **tombstones**!
+5. **[`E06_fast_contains.py` L229–L230](../assignment_01/W04/E06_fast_contains.py#L229-L230) (Benchmark Question 2 — `n / 2` vs `n`):** Your written comment didn't explain *why* absent is **2x** slower than present in columns 1 & 2. In the live interview, state clearly: **present keys short-circuit halfway through on average (`n / 2` checks), whereas absent keys must scan all `n` keys (`2 * (n / 2)` = 2x time)!**
