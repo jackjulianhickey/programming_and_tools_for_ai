@@ -27,15 +27,15 @@
 
 | File | Function(s) | Difficulty Tier | Input → Return Type & Shape | Time Complexity | Aux Space Complexity |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [E01_penguins.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py) | [`clean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L153-L193), [`KNN`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L214-L269), [`build`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L272-L287), [`protocol`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L292-L328), [`best_cell`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L665-L677) | Reference (Given) | `(344, 7)` CSV → `96` cells × `30` CV splits = `2880` rows | `fit`: `O(n log n)`; `predict`: `O(q * n * d + q * n log n)` | `O(q * n)` |
-| [E02_select.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py) | [`column_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L25-L33), [`heavier_than`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L35-L50) | Warm-up | `DataFrame` `(n, c)` → `list` `(n,)` / `DataFrame` `(m, c)` | `O(n)` / `O(n + m * c)` | `O(n)` / `O(n + m * c)` |
-| [E03_summary.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py) | [`column_range`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L21-L31), [`column_mean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L34-L42), [`spread`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L45-L57) | Warm-up ⚠️ *(See Gotchas!)* | `DataFrame` `(n, c)` → `tuple` / `np.float64` / **`str` (!)** | `O(n)` | `O(1)` |
-| [E04_groups.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py) | [`group_sizes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L24-L33), [`group_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L36-L46) | Moderate | `DataFrame` `(n, c)` → `dict[key, int]` / `dict[key, float]` | `O(n + g log g)` (`g` groups) | `O(n)` |
-| [E05_missing.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py) | [`count_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L29-L38), [`drop_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L41-L49), [`fill_with_median`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L52-L72) | **Moderate / Hard** ⚠️ *(`# ANSWER`)* | `DataFrame` `(n, c)` → `dict[str, int]` / `DataFrame` `(m, c)` / `DataFrame` `(n, c)` | `O(n * c)` / `O(n + m * c)` / `O(n * c + n log n)` | `O(n * c)` |
-| [E06_pivot.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py) | [`wide`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L25-L39), [`best_by`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L42-L50) | Moderate | `DataFrame` `(n, c)` → `DataFrame` `(r, k)` / group key (`str`) | `O(n + r * k)` / `O(n + g log g)` | `O(n + r * k)` / `O(g)` |
-| [E07_dummies.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py) | [`encode`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L26-L52), [`n_new_columns`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L55-L65) | Moderate | `DataFrame` `(n, c)` → `DataFrame` `(n, c - 1 + u)` / `int` | `O(n * (c + u))` / `O(n)` | `O(n * (c + u))` / `O(u)` |
-| [E08_estimator.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py) | [`train`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L33-L46), [`label_for`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L49-L69), [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L73-L86) | **Hard (8–10 Mark Target)** ⚠️ | `(n, d), (n,), int` → `KNN` / `str` / `float` (`np.float64`) | `O(n log n)` / `O(n * d + n log n)` / `O(q * n * d + q * n log n)` | `O(n * d)` / `O(n)` / `O(q * n)` |
-| [E09_paper.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py) | Research Workflow & [`# ANSWER`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py#L79) | **Hard (8–10 Mark Target)** ⚠️ | `SEED = 26257770` → LaTeX Tables, Figure & PDF | — | — |
+| [E01_penguins.py](../week_09/W09/E01_penguins.py) | [`clean`](../week_09/W09/E01_penguins.py#L153-L193), [`KNN`](../week_09/W09/E01_penguins.py#L214-L269), [`build`](../week_09/W09/E01_penguins.py#L272-L287), [`protocol`](../week_09/W09/E01_penguins.py#L292-L328), [`best_cell`](../week_09/W09/E01_penguins.py#L665-L677) | Reference (Given) | `(344, 7)` CSV → `96` cells × `30` CV splits = `2880` rows | `fit`: `O(n log n)`; `predict`: `O(q * n * d + q * n log n)` | `O(q * n)` |
+| [E02_select.py](../week_09/W09/E02_select.py) | [`column_list`](../week_09/W09/E02_select.py#L25-L33), [`heavier_than`](../week_09/W09/E02_select.py#L35-L50) | Warm-up | `DataFrame` `(n, c)` → `list` `(n,)` / `DataFrame` `(m, c)` | `O(n)` / `O(n + m * c)` | `O(n)` / `O(n + m * c)` |
+| [E03_summary.py](../week_09/W09/E03_summary.py) | [`column_range`](../week_09/W09/E03_summary.py#L21-L31), [`column_mean`](../week_09/W09/E03_summary.py#L34-L42), [`spread`](../week_09/W09/E03_summary.py#L45-L57) | Warm-up ⚠️ *(See Gotchas!)* | `DataFrame` `(n, c)` → `tuple` / `np.float64` / **`str` (!)** | `O(n)` | `O(1)` |
+| [E04_groups.py](../week_09/W09/E04_groups.py) | [`group_sizes`](../week_09/W09/E04_groups.py#L24-L33), [`group_means`](../week_09/W09/E04_groups.py#L36-L46) | Moderate | `DataFrame` `(n, c)` → `dict[key, int]` / `dict[key, float]` | `O(n + g log g)` (`g` groups) | `O(n)` |
+| [E05_missing.py](../week_09/W09/E05_missing.py) | [`count_missing`](../week_09/W09/E05_missing.py#L29-L38), [`drop_missing`](../week_09/W09/E05_missing.py#L41-L49), [`fill_with_median`](../week_09/W09/E05_missing.py#L52-L72) | **Moderate / Hard** ⚠️ *(`# ANSWER`)* | `DataFrame` `(n, c)` → `dict[str, int]` / `DataFrame` `(m, c)` / `DataFrame` `(n, c)` | `O(n * c)` / `O(n + m * c)` / `O(n * c + n log n)` | `O(n * c)` |
+| [E06_pivot.py](../week_09/W09/E06_pivot.py) | [`wide`](../week_09/W09/E06_pivot.py#L25-L39), [`best_by`](../week_09/W09/E06_pivot.py#L42-L50) | Moderate | `DataFrame` `(n, c)` → `DataFrame` `(r, k)` / group key (`str`) | `O(n + r * k)` / `O(n + g log g)` | `O(n + r * k)` / `O(g)` |
+| [E07_dummies.py](../week_09/W09/E07_dummies.py) | [`encode`](../week_09/W09/E07_dummies.py#L26-L52), [`n_new_columns`](../week_09/W09/E07_dummies.py#L55-L65) | Moderate | `DataFrame` `(n, c)` → `DataFrame` `(n, c - 1 + u)` / `int` | `O(n * (c + u))` / `O(n)` | `O(n * (c + u))` / `O(u)` |
+| [E08_estimator.py](../week_09/W09/E08_estimator.py) | [`train`](../week_09/W09/E08_estimator.py#L33-L46), [`label_for`](../week_09/W09/E08_estimator.py#L49-L69), [`accuracy`](../week_09/W09/E08_estimator.py#L73-L86) | **Hard (8–10 Mark Target)** ⚠️ | `(n, d), (n,), int` → `KNN` / `str` / `float` (`np.float64`) | `O(n log n)` / `O(n * d + n log n)` / `O(q * n * d + q * n log n)` | `O(n * d)` / `O(n)` / `O(q * n)` |
+| [E09_paper.py](../week_09/W09/E09_paper.py) | Research Workflow & [`# ANSWER`](../week_09/W09/E09_paper.py#L79) | **Hard (8–10 Mark Target)** ⚠️ | `SEED = 26257770` → LaTeX Tables, Figure & PDF | — | — |
 
 ---
 
@@ -44,43 +44,43 @@
 > [!CAUTION]
 > **Review These Items Before Building Your Final `submission_26257770.zip` (and Know Them Cold for the Interview!):**
 >
-> 1. **[`spread`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L45-L57) in [E03_summary.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py) returns a `str` (`"4.57"`), NOT a `float` (`4.57`)!**  
+> 1. **[`spread`](../week_09/W09/E03_summary.py#L45-L57) in [E03_summary.py](../week_09/W09/E03_summary.py) returns a `str` (`"4.57"`), NOT a `float` (`4.57`)!**  
 >    Line 57 writes `return (f"{df[name].std():.2f}")`. It *only* passes the doctest because the doctest calls `print(spread(...))`, where `print("4.57")` and `print(4.57)` print identical characters! Any hidden grading test checking `spread(df, col) == 4.57` or `isinstance(..., float)` will fail (`'4.57' == 4.57` is `False`). Fix: `return round(float(df[name].std()), 2)` (or `round(df[name].std(), 2)`).
-> 2. **[`column_mean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L34-L42) in [E03_summary.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py) omits `round(..., 2)`!**  
+> 2. **[`column_mean`](../week_09/W09/E03_summary.py#L34-L42) in [E03_summary.py](../week_09/W09/E03_summary.py) omits `round(..., 2)`!**  
 >    Line 42 writes `return df[name].mean()`. It passes the 5-row doctest only because `20700 / 5 = 4140.0` and `222.0 / 5 = 44.4` terminate in 1 decimal place. On a 3-row hidden test (`[1.0, 1.0, 2.0]`), it returns `1.3333333333333333` instead of `1.33`! Fix: `return round(float(df[name].mean()), 2)`.
-> 3. **[`column_range`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L21-L31) in [E03_summary.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py) calls `.max().max()` and `.min().min()` twice on a 1-D `Series`!**  
+> 3. **[`column_range`](../week_09/W09/E03_summary.py#L21-L31) in [E03_summary.py](../week_09/W09/E03_summary.py) calls `.max().max()` and `.min().min()` twice on a 1-D `Series`!**  
 >    `df[name].max()` is *already* a scalar (`np.float64`). The second `.max()` only avoids crashing because `np.float64` inherits a no-op `.max()` method — if passed a string column (`"species"`), `'Gentoo'.max()` crashes with `AttributeError`! Fix: `return df[name].min(), df[name].max()`.
-> 4. **[`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L73-L86) in [E08_estimator.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py) omits `float(...)` around `model.score(X, y)`!**  
+> 4. **[`accuracy`](../week_09/W09/E08_estimator.py#L73-L86) in [E08_estimator.py](../week_09/W09/E08_estimator.py) omits `float(...)` around `model.score(X, y)`!**  
 >    Line 89's hint explicitly notes: `# accuracy is model.score with a float() round it.` Depending on the `scikit-learn` + `numpy` 2.x version, `model.score(X, y)` can return `np.float64(1.0)`, which prints as `np.float64(1.0)` in doctests instead of `1.0` and fails `type(res) is float`. Fix: `return float(model.score(X, y))`.
-> 5. **Unfilled `# ANSWER:` placeholders in [E05_missing.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L75) and [E09_paper.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py#L79):**  
+> 5. **Unfilled `# ANSWER:` placeholders in [E05_missing.py](../week_09/W09/E05_missing.py#L75) and [E09_paper.py](../week_09/W09/E09_paper.py#L79):**  
 >    Both files still end with `# ANSWER: (the QUESTION is at the top of this file)`. Ready-to-use answers grounded in your code and your `SEED = 26257770` results are in Sections 7 and 11 below.
 > 6. **Paper PDF Filename, Prose `"25 splits"` Typo & `selfcheck.py` `SEED` Interaction:**
->    - In `W09/W09/`, your exported PDF is named [PTAI_Penguins_Jack_Hickey.pdf](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/PTAI_Penguins_Jack_Hickey.pdf), whereas [E09_paper.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py#L48-L49) Step 7 asks to save it as `paper.pdf` (though [selfcheck.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/selfcheck.py#L364-L377) `--zip` only zips `.py` files, check if Blackboard/Canvas asks for `paper.pdf` separately!).
->    - In [PTAI_Penguins_Jack_Hickey.pdf](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/PTAI_Penguins_Jack_Hickey.pdf), the template prose still says *"repeated **five** times, giving **25** train/test splits"* (Section 2, Table 1/2 captions, Figure 1 caption), whereas [`SPLITS, REPEATS = 5, 6`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L113) (and Figure 1's y-axis!) actually ran **6 repeats = 30 splits**!
->    - In [E01_penguins.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L110), `SEED = 26257770` is rightly set to your student ID, which causes `selfcheck.py` to report 2 doctest failures on `E01_penguins.py` (`score_cell` expects `0.919` from `SEED = 0`, and `load_checkpoint` expects `seed was 1, now 0`). That is completely normal because `E01_penguins.py`'s doctests hardcoded `SEED = 0`!
+>    - In `W09/W09/`, your exported PDF is named [PTAI_Penguins_Jack_Hickey.pdf](../week_09/W09/paper.pdf), whereas [E09_paper.py](../week_09/W09/E09_paper.py#L48-L49) Step 7 asks to save it as `paper.pdf` (though [selfcheck.py](../week_09/selfcheck.py#L364-L377) `--zip` only zips `.py` files, check if Blackboard/Canvas asks for `paper.pdf` separately!).
+>    - In [PTAI_Penguins_Jack_Hickey.pdf](../week_09/W09/paper.pdf), the template prose still says *"repeated **five** times, giving **25** train/test splits"* (Section 2, Table 1/2 captions, Figure 1 caption), whereas [`SPLITS, REPEATS = 5, 6`](../week_09/W09/E01_penguins.py#L113) (and Figure 1's y-axis!) actually ran **6 repeats = 30 splits**!
+>    - In [E01_penguins.py](../week_09/W09/E01_penguins.py#L110), `SEED = 26257770` is rightly set to your student ID, which causes `selfcheck.py` to report 2 doctest failures on `E01_penguins.py` (`score_cell` expects `0.919` from `SEED = 0`, and `load_checkpoint` expects `seed was 1, now 0`). That is completely normal because `E01_penguins.py`'s doctests hardcoded `SEED = 0`!
 
 ---
 
 ## 3. Reference Context: `E01_penguins.py` (Given Code — Full Experiment & `KNN` Class)
 
-**File:** [E01_penguins.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py)
+**File:** [E01_penguins.py](../week_09/W09/E01_penguins.py)
 
 Every exercise in Week 9 (`E02`–`E09`) is one isolated building block of `E01_penguins.py`. Understanding how `E01_penguins.py` fits together gives you superpowers in the interview.
 
 ### Five Pillars of the Experiment Architecture
-1. **Data Cleaning ([`load_raw`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L134-L150) & [`clean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L153-L193)):**
+1. **Data Cleaning ([`load_raw`](../week_09/W09/E01_penguins.py#L134-L150) & [`clean`](../week_09/W09/E01_penguins.py#L153-L193)):**
    - Reads `344` Palmer penguins across `7` columns (`species`, `island`, `bill_length_mm`, `bill_depth_mm`, `flipper_length_mm`, `body_mass_g`, `sex`).
-   - `11` penguins have `sex = NaN` (including the `2` penguins missing physical measurements). [`clean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L187) drops unlabelled rows (`raw.dropna(subset=[TARGET])`), leaving **`333` complete penguins** (`0` missing values remaining!).
+   - `11` penguins have `sex = NaN` (including the `2` penguins missing physical measurements). [`clean`](../week_09/W09/E01_penguins.py#L187) drops unlabelled rows (`raw.dropna(subset=[TARGET])`), leaving **`333` complete penguins** (`0` missing values remaining!).
    - When `use_categoricals=False`: `X` has `4` columns (the physical measurements). When `use_categoricals=True`: `pd.get_dummies(..., dtype=float)` expands `species` (3 values) and `island` (3 values) into `6` binary `0.0/1.0` columns, giving `X` **`10` columns**.
-2. **Preventing Data Leakage ([`protocol`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L292-L328) & [`build`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L272-L287)):**
+2. **Preventing Data Leakage ([`protocol`](../week_09/W09/E01_penguins.py#L292-L328) & [`build`](../week_09/W09/E01_penguins.py#L272-L287)):**
    - **Row-index split:** `protocol(y)` splits integer row indices `np.arange(333)` (`test_size=0.2, stratify=y, random_state=SEED`) into **`266` development rows** and **`67` held-out test rows** (touched *once* at line 779!). Splitting row indices guarantees both `cats=False` and `cats=True` tables are evaluated on the **exact same penguins**.
    - **Why `StandardScaler()` lives inside `make_pipeline(StandardScaler(), model)`:** Standardisation ($z = \frac{x - \mu}{\sigma}$) must learn $\mu$ and $\sigma$ from the **training fold only** (`~213` rows) and apply those training parameters to transform the validation fold (`~53` rows). Scaling the entire `333`-row table beforehand would leak validation/test means and standard deviations into training!
-3. **Custom `KNN` Estimator ([`KNN`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L214-L269)):**
-   - Follows all 4 scikit-learn conventions: (1) [`__init__`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L247-L249) stores `self.k = k` and `self.metric = metric` verbatim without mutating/validating them (required by `sklearn.base.clone()` inside `cross_val_score`!); (2) learned attributes [`X_`, `y_`, `classes_`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L253-L255) end with a trailing underscore `_`; (3) [`fit`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L251-L256) returns `self`; (4) inherits `get_params`/`set_params` from `BaseEstimator` and `score` (mean accuracy) from `ClassifierMixin`.
-   - [`predict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L258-L269) computes `distances = cdist(X, self.X_, metric=self.metric)` (`(n_query, n_train)`), takes `nearest = np.argsort(distances, axis=1)[:, :self.k]` (`(n_query, k)`), and takes a majority vote per row via `Counter(self.y_[row]).most_common(1)[0][0]`.
-4. **Full Factorial Design ([`planned_cells`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L379-L397)):**
+3. **Custom `KNN` Estimator ([`KNN`](../week_09/W09/E01_penguins.py#L214-L269)):**
+   - Follows all 4 scikit-learn conventions: (1) [`__init__`](../week_09/W09/E01_penguins.py#L247-L249) stores `self.k = k` and `self.metric = metric` verbatim without mutating/validating them (required by `sklearn.base.clone()` inside `cross_val_score`!); (2) learned attributes [`X_`, `y_`, `classes_`](../week_09/W09/E01_penguins.py#L253-L255) end with a trailing underscore `_`; (3) [`fit`](../week_09/W09/E01_penguins.py#L251-L256) returns `self`; (4) inherits `get_params`/`set_params` from `BaseEstimator` and `score` (mean accuracy) from `ClassifierMixin`.
+   - [`predict`](../week_09/W09/E01_penguins.py#L258-L269) computes `distances = cdist(X, self.X_, metric=self.metric)` (`(n_query, n_train)`), takes `nearest = np.argsort(distances, axis=1)[:, :self.k]` (`(n_query, k)`), and takes a majority vote per row via `Counter(self.y_[row]).most_common(1)[0][0]`.
+4. **Full Factorial Design ([`planned_cells`](../week_09/W09/E01_penguins.py#L379-L397)):**
    - `2` feature sets (`cats`: off/on) × `2` normalisations (`norm`: off/on) × `3` metrics (`euclidean`, `manhattan`/`cityblock`, `chebyshev`) × `7` odd neighbour counts (`KS = [1, 3, 5, 9, 15, 25, 45]`) = **`84` KNN cells** + `3` reference models (`Dummy`, `DecisionTree`, `RandomForest`) × `4` `(cats, norm)` settings (`12` cells) = **`96` cells** × `30` splits (`5` folds × `6` repeats) = **`2,880` rows** in `results.csv`.
-5. **Baselines & Sanity Checks ([`reference_models`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L356-L376)):**
+5. **Baselines & Sanity Checks ([`reference_models`](../week_09/W09/E01_penguins.py#L356-L376)):**
    - `DummyClassifier(strategy="most_frequent")` scores **`0.504`** (since sex is roughly 50/50 Male/Female).
    - `DecisionTreeClassifier` and `RandomForestClassifier` split one feature at a time against a threshold, which is invariant to monotonic linear rescaling ($x > \theta \iff \frac{x - \mu}{\sigma} > \frac{\theta - \mu}{\sigma}$ for $\sigma > 0$), confirming in Table 1 that normalisation barely changes tree accuracy (differing only in the 3rd decimal place due to floating-point tie-breaking on midpoint thresholds).
 
@@ -88,8 +88,8 @@ Every exercise in Week 9 (`E02`–`E09`) is one isolated building block of `E01_
 
 ## 4. `E02_select.py` — Column Extraction & Row Filtering (`column_list`, `heavier_than`)
 
-- **File:** [E02_select.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py)
-- **Functions:** [`column_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L25-L33), [`heavier_than`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L35-L50)
+- **File:** [E02_select.py](../week_09/W09/E02_select.py)
+- **Functions:** [`column_list`](../week_09/W09/E02_select.py#L25-L33), [`heavier_than`](../week_09/W09/E02_select.py#L35-L50)
 - **Difficulty Tier:** Warm-up
 
 ### Your Code
@@ -102,7 +102,7 @@ def heavier_than(df, grams):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`column_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L25-L33) selects a single named column from `df` as a 1-D `pd.Series` and converts its values into a native Python `list` via `.tolist()`. [`heavier_than`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L35-L50) builds a boolean `pd.Series` mask `df["mass_g"] > grams` and uses boolean row indexing `df[...]` to return a filtered `DataFrame` containing only matching penguins with all columns intact.
+- **2-Sentence Elevator Pitch:** [`column_list`](../week_09/W09/E02_select.py#L25-L33) selects a single named column from `df` as a 1-D `pd.Series` and converts its values into a native Python `list` via `.tolist()`. [`heavier_than`](../week_09/W09/E02_select.py#L35-L50) builds a boolean `pd.Series` mask `df["mass_g"] > grams` and uses boolean row indexing `df[...]` to return a filtered `DataFrame` containing only matching penguins with all columns intact.
 - **Line-by-Line & Method Breakdown:**
   - `df[name]`: Indexing a `DataFrame` with a single string key returns a 1-D `pd.Series` sharing `df`'s row index. (Contrast: `df[[name]]` with a list of strings returns a 1-column 2-D `DataFrame`!)
   - `.tolist()`: Converts the underlying NumPy/Extension array directly to a Python `list` of native Python objects (`str`, `float`, `int`), unboxing `np.float64` into Python `float`.
@@ -111,8 +111,8 @@ def heavier_than(df, grams):
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Shapes:**
-  - [`column_list(df, name)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L25-L33): `df` `(n, c)` `DataFrame` → `df[name]` `(n,)` `Series` → returns Python `list` of length `n` (`list[str]` or `list[float]`).
-  - [`heavier_than(df, grams)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L35-L50): `df` `(n, c)` `DataFrame` → `df["mass_g"] > grams` `(n,)` `Series[bool]` → returns `pd.DataFrame` of shape `(m, c)` (`0 <= m <= n`), preserving original column names, column `dtype`s, and **original row index labels** (e.g., index `[2, 3]` for `grams = 4000`, *not* `[0, 1]`).
+  - [`column_list(df, name)`](../week_09/W09/E02_select.py#L25-L33): `df` `(n, c)` `DataFrame` → `df[name]` `(n,)` `Series` → returns Python `list` of length `n` (`list[str]` or `list[float]`).
+  - [`heavier_than(df, grams)`](../week_09/W09/E02_select.py#L35-L50): `df` `(n, c)` `DataFrame` → `df["mass_g"] > grams` `(n,)` `Series[bool]` → returns `pd.DataFrame` of shape `(m, c)` (`0 <= m <= n`), preserving original column names, column `dtype`s, and **original row index labels** (e.g., index `[2, 3]` for `grams = 4000`, *not* `[0, 1]`).
 - **Concrete Step-by-Step Trace (`heavier_than(PENGUINS, 4000)`):**
   - `PENGUINS["mass_g"]`: `[3750.0, 3250.0, 4500.0, 5700.0, 3500.0]` (index `0..4`).
   - `PENGUINS["mass_g"] > 4000`: `Series([False, False, True, True, False])`.
@@ -125,8 +125,8 @@ def heavier_than(df, grams):
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:**
-  - [`column_list`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L25-L33): `O(n)` (`O(1)` dictionary column lookup + `O(n)` list allocation/unboxing).
-  - [`heavier_than`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E02_select.py#L35-L50): `O(n + m * c)` where `n` is row count, `m` is matching rows, and `c` is column count (`O(n)` C comparison + `O(m * c)` copying matching rows across `c` columns).
+  - [`column_list`](../week_09/W09/E02_select.py#L25-L33): `O(n)` (`O(1)` dictionary column lookup + `O(n)` list allocation/unboxing).
+  - [`heavier_than`](../week_09/W09/E02_select.py#L35-L50): `O(n + m * c)` where `n` is row count, `m` is matching rows, and `c` is column count (`O(n)` C comparison + `O(m * c)` copying matching rows across `c` columns).
 - **Space Complexity:** `O(n)` for `column_list`; `O(n + m * c)` for `heavier_than` (`n`-byte boolean mask + new `(m, c)` `DataFrame`).
 
 ### Likely Interview Q&A
@@ -139,8 +139,8 @@ def heavier_than(df, grams):
 
 ## 5. `E03_summary.py` — Column Reductions & Bessel's Correction (`column_range`, `column_mean`, `spread`)
 
-- **File:** [E03_summary.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py)
-- **Functions:** [`column_range`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L21-L31), [`column_mean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L34-L42), [`spread`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L45-L57)
+- **File:** [E03_summary.py](../week_09/W09/E03_summary.py)
+- **Functions:** [`column_range`](../week_09/W09/E03_summary.py#L21-L31), [`column_mean`](../week_09/W09/E03_summary.py#L34-L42), [`spread`](../week_09/W09/E03_summary.py#L45-L57)
 - **Difficulty Tier:** Warm-up (Conceptually) / **High-Priority Interview & Grading Watchlist!**
 
 ### Your Code (Current vs Recommended Clean Version)
@@ -177,13 +177,13 @@ def spread(df, name):
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
 - **Types & Values on `PENGUINS` (Tracing Your Exact Current Code vs Official):**
-  - [`column_range(PENGUINS, "mass_g")`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L21-L31):
+  - [`column_range(PENGUINS, "mass_g")`](../week_09/W09/E03_summary.py#L21-L31):
     - `df["mass_g"]` → `Series` `(5,)`, `float64`.
     - `df["mass_g"].max()` → `np.float64(5700.0)` → `.max()` → `np.float64(5700.0)`.
     - Returns **`tuple[np.float64, np.float64]`**: `(np.float64(3250.0), np.float64(5700.0))`.
-  - [`column_mean(PENGUINS, "bill_mm")`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L34-L42):
+  - [`column_mean(PENGUINS, "bill_mm")`](../week_09/W09/E03_summary.py#L34-L42):
     - `(39.1 + 40.3 + 46.1 + 50.0 + 46.5) / 5 = 222.0 / 5` → returns **`np.float64(44.4)`**.
-  - [`spread(PENGUINS, "bill_mm")`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E03_summary.py#L45-L57):
+  - [`spread(PENGUINS, "bill_mm")`](../week_09/W09/E03_summary.py#L45-L57):
     - `df["bill_mm"].std()` → `np.float64(4.571651780264984)`.
     - Current code returns **`'4.57'`** (type **`str`**!). With `round(df[name].std(), 2)`, returns `np.float64(4.57)` (or Python `float` `4.57` if `round(float(...), 2)`).
 - **"What If the Caller Passed...?" (Edge Cases):**
@@ -205,8 +205,8 @@ def spread(df, name):
 
 ## 6. `E04_groups.py` — Split–Apply–Combine with `groupby` (`group_sizes`, `group_means`)
 
-- **File:** [E04_groups.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py)
-- **Functions:** [`group_sizes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L24-L33), [`group_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L36-L46)
+- **File:** [E04_groups.py](../week_09/W09/E04_groups.py)
+- **Functions:** [`group_sizes`](../week_09/W09/E04_groups.py#L24-L33), [`group_means`](../week_09/W09/E04_groups.py#L36-L46)
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -223,8 +223,8 @@ def group_means(df, by, column):
 - **2-Sentence Elevator Pitch:** Both functions apply pandas' **split–apply–combine** pattern: `df.groupby(by)` partitions rows by unique values of `by`, `.size()` or `[column].mean().round(1)` summarises each group into a `pd.Series` indexed by group name, and `.to_dict()` converts that `Series` into an ordinary Python `dict`.
 - **Line-by-Line & Method Breakdown:**
   - `df.groupby(by)`: Lazily constructs a `DataFrameGroupBy` object (no numbers computed yet!). By default, `sort=True` (sorts group keys alphabetically) and `dropna=True` (ignores rows where `df[by]` itself is `NaN`).
-  - `.size()` (in [`group_sizes`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L33)): Counts total rows in each group (including rows that have `NaN`s in other columns!), returning a `pd.Series` of `int64` indexed by unique `by` values.
-  - `[column].mean()` (in [`group_means`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E04_groups.py#L46)): Selecting `[column]` **before** `.mean()` creates a `SeriesGroupBy` so pandas *only* averages that single numeric column! (If you wrote `df.groupby(by).mean()[column]` instead, pandas 2.0+ would try to average `"island"` too and crash with **`TypeError: agg function failed [how->mean,dtype->object]`** because `numeric_only=False` is now default!)
+  - `.size()` (in [`group_sizes`](../week_09/W09/E04_groups.py#L33)): Counts total rows in each group (including rows that have `NaN`s in other columns!), returning a `pd.Series` of `int64` indexed by unique `by` values.
+  - `[column].mean()` (in [`group_means`](../week_09/W09/E04_groups.py#L46)): Selecting `[column]` **before** `.mean()` creates a `SeriesGroupBy` so pandas *only* averages that single numeric column! (If you wrote `df.groupby(by).mean()[column]` instead, pandas 2.0+ would try to average `"island"` too and crash with **`TypeError: agg function failed [how->mean,dtype->object]`** because `numeric_only=False` is now default!)
   - `.round(1).to_dict()`: Rounds each group mean to 1 decimal place and returns `{group_label: value}`.
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
@@ -233,9 +233,9 @@ def group_means(df, by, column):
   - `.size()` → `pd.Series({'Adelie': 2, 'Chinstrap': 1, 'Gentoo': 2}, dtype=int64)` → `.to_dict()` → Python `dict[str, int]`: `{'Adelie': 2, 'Chinstrap': 1, 'Gentoo': 2}`.
   - `["mass_g"].mean()` → `pd.Series({'Adelie': 3500.0, 'Chinstrap': 3500.0, 'Gentoo': 5100.0}, dtype=float64)` → `.round(1).to_dict()` → Python `dict[str, float]`.
 - **"What If the Caller Passed...?" (Edge Cases):**
-  - **`NaN` inside `df[by]` (the grouping column):** Because `groupby(..., dropna=True)` is the default, rows whose `species` is `NaN` are silently omitted from the dict! (Notice [`resume`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L529) in `E01_penguins.py` explicitly passes `dropna=False` so no checkpoint rows can hide!)
+  - **`NaN` inside `df[by]` (the grouping column):** Because `groupby(..., dropna=True)` is the default, rows whose `species` is `NaN` are silently omitted from the dict! (Notice [`resume`](../week_09/W09/E01_penguins.py#L529) in `E01_penguins.py` explicitly passes `dropna=False` so no checkpoint rows can hide!)
   - **`NaN` inside `df[column]` (the value column):** `group_sizes` still counts that row (because `.size()` counts rows), whereas `group_means` skips the `NaN` when averaging (`skipna=True`), or puts `nan` in the dict if *all* rows in that group have `NaN` in `column`.
-  - **Grouping by a list of columns (`by=["species", "island"]`):** Works out of the box! `Series` gets a `MultiIndex`, and `.to_dict()` produces tuple keys like `{('Adelie', 'Biscoe'): 1, ('Adelie', 'Dream'): 1, ...}` (just like [`resume`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L530) does!).
+  - **Grouping by a list of columns (`by=["species", "island"]`):** Works out of the box! `Series` gets a `MultiIndex`, and `.to_dict()` produces tuple keys like `{('Adelie', 'Biscoe'): 1, ('Adelie', 'Dream'): 1, ...}` (just like [`resume`](../week_09/W09/E01_penguins.py#L530) does!).
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:** **`O(n + g log g)`** where `n` is the number of rows and `g <= n` is the number of distinct groups (`O(n)` hash-based factorisation of `df[by]` + `O(g log g)` sorting the `g` group keys because `sort=True` by default + `O(n)` single pass summing/counting per group). Passing `sort=False` makes `groupby` pure expected `O(n)`, since a Python `dict` doesn't care about key order for `==`!
@@ -254,8 +254,8 @@ def group_means(df, by, column):
 
 ## 7. `E05_missing.py` — Missing Values: `NaN`, Dropping vs Imputing (`count_missing`, `drop_missing`, `fill_with_median`)
 
-- **File:** [E05_missing.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py)
-- **Functions:** [`count_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L29-L38), [`drop_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L41-L49), [`fill_with_median`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L52-L72), and [`# ANSWER`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L75)
+- **File:** [E05_missing.py](../week_09/W09/E05_missing.py)
+- **Functions:** [`count_missing`](../week_09/W09/E05_missing.py#L29-L38), [`drop_missing`](../week_09/W09/E05_missing.py#L41-L49), [`fill_with_median`](../week_09/W09/E05_missing.py#L52-L72), and [`# ANSWER`](../week_09/W09/E05_missing.py#L75)
 - **Difficulty Tier:** **Moderate / Hard (Core ML Methodology + Copy Semantics)**
 
 ### Your Code
@@ -291,30 +291,30 @@ def fill_with_median(df, column):
 > ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`count_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L29-L38) maps every cell to `True`/`False` via `df.isna()`, sums down each column (`axis=0` default), and returns a `{col: missing_count}` dict. [`drop_missing`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L41-L49) removes rows missing a specific column using `df.dropna(subset=[column])` (ideal for missing labels), while [`fill_with_median`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L52-L72) clones `df` via `.copy()` and replaces `NaN`s in `column` with the median of its observed values (ideal for missing numeric features without mutating the caller's `DataFrame`).
+- **2-Sentence Elevator Pitch:** [`count_missing`](../week_09/W09/E05_missing.py#L29-L38) maps every cell to `True`/`False` via `df.isna()`, sums down each column (`axis=0` default), and returns a `{col: missing_count}` dict. [`drop_missing`](../week_09/W09/E05_missing.py#L41-L49) removes rows missing a specific column using `df.dropna(subset=[column])` (ideal for missing labels), while [`fill_with_median`](../week_09/W09/E05_missing.py#L52-L72) clones `df` via `.copy()` and replaces `NaN`s in `column` with the median of its observed values (ideal for missing numeric features without mutating the caller's `DataFrame`).
 - **Line-by-Line & Concept Breakdown:**
   - **Why `df == np.nan` NEVER works (IEEE-754):** `NaN` ("Not a Number") represents indeterminate operations (`0.0 / 0.0`, `inf - inf`). Under IEEE-754, **`NaN == NaN` is `False`** (in fact, `x != x` is `True` if and only if `x` is `NaN`!). Therefore `df[col] == np.nan` yields all `False`; you *must* use `.isna()` (or its exact alias `.isnull()`).
   - **Why `subset=[column]` in `dropna`:** Plain `df.dropna()` drops any row with a `NaN` in *any* column! In `PENGUINS`, row `1` has `bill_mm = NaN` but a valid `mass_g = 3250.0`. `drop_missing(PENGUINS, "mass_g")` keeps row `1` (returning 3 rows), whereas `df.dropna()` would drop row `1` too (returning only 2 rows).
   - **Why `df_copy = df.copy()`:** In Python, `df` is passed by object-reference. Assigning `df[column] = ...` directly mutates the caller's `PENGUINS` table in place, breaking any subsequent call (`count_missing(PENGUINS)["mass_g"]` in Doctest 3 would become `0` instead of `2`!). `df.copy()` (`deep=True` by default) duplicates the column buffers and index so `df` stays untouched.
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
-- **Step-by-Step Trace on [`PENGUINS`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L22-L26) (shape `(5, 3)`):**
+- **Step-by-Step Trace on [`PENGUINS`](../week_09/W09/E05_missing.py#L22-L26) (shape `(5, 3)`):**
   - Note how Python `None` in `"bill_mm": [39.1, None, 46.1, 50.0, 46.5]` is automatically coerced to IEEE-754 `np.nan` (`float64`) when pandas builds a numeric column! (And if an integer column has `None`, classic pandas upcasts the whole column from `int64` to `float64` because standard `int64` has no `NaN` bit pattern!)
-  - [`count_missing(PENGUINS)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L29-L38):
+  - [`count_missing(PENGUINS)`](../week_09/W09/E05_missing.py#L29-L38):
     1. `df.isna()` → `(5, 3)` `DataFrame` of `bool`.
     2. `.sum()` (`axis=0` default) → `(3,)` `Series` of `int64`: `species: 0, bill_mm: 1, mass_g: 2`.
     3. `.to_dict()` → `{'species': 0, 'bill_mm': 1, 'mass_g': 2}` (`dict[str, int]`).
-  - [`fill_with_median(PENGUINS, "bill_mm")`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L52-L72):
+  - [`fill_with_median(PENGUINS, "bill_mm")`](../week_09/W09/E05_missing.py#L52-L72):
     1. Non-missing values of `bill_mm` ($k = 4$, even count): sorted `[39.1, 46.1, 46.5, 50.0]`.
     2. `median`: average of the two middle values $(46.1 + 46.5) / 2 = \mathbf{46.3}$.
     3. `.fillna(46.3)` replaces index `1`'s `NaN` → `[39.1, 46.3, 46.1, 50.0, 46.5]`.
-  - [`fill_with_median(PENGUINS, "mass_g")`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E05_missing.py#L52-L72):
+  - [`fill_with_median(PENGUINS, "mass_g")`](../week_09/W09/E05_missing.py#L52-L72):
     1. Non-missing values of `mass_g` ($k = 3$, odd count): sorted `[3250.0, 3750.0, 5700.0]`.
     2. `median`: middle value = **`3750.0`** (notice how the mean would be pulled up by `5700.0` to `4233.33`, whereas the median resists the heavy Gentoo outlier!).
 - **"What If the Caller Passed...?" (Edge Cases):**
   - **Entire column is `NaN`:** `df_copy[column].median()` returns `np.nan`, and `fillna(np.nan)` leaves all entries as `NaN` without raising an error.
   - **String column into `fill_with_median(PENGUINS, "species")`:** `df_copy["species"].median()` raises `TypeError: Cannot convert [...] to numeric` (categorical columns must be imputed with `.mode()[0]` or a `"Missing"` category instead).
-  - **Data Leakage Warning in ML (High-Mark Interview Connection!):** If you used `fill_with_median` on an entire dataset *before* `train_test_split` or cross-validation, the test set values would influence `median` (data leakage!). Just like `StandardScaler()` in [`build`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L272-L287), median imputation in an ML experiment belongs inside a `Pipeline` (`SimpleImputer(strategy="median")`) so the median is learned solely on each training fold.
+  - **Data Leakage Warning in ML (High-Mark Interview Connection!):** If you used `fill_with_median` on an entire dataset *before* `train_test_split` or cross-validation, the test set values would influence `median` (data leakage!). Just like `StandardScaler()` in [`build`](../week_09/W09/E01_penguins.py#L272-L287), median imputation in an ML experiment belongs inside a `Pipeline` (`SimpleImputer(strategy="median")`) so the median is learned solely on each training fold.
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time Complexity:**
@@ -333,8 +333,8 @@ def fill_with_median(df, column):
 
 ## 8. `E06_pivot.py` — Long-to-Wide Reshaping & Group Argmax (`wide`, `best_by`)
 
-- **File:** [E06_pivot.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py)
-- **Functions:** [`wide`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L25-L39), [`best_by`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L42-L50)
+- **File:** [E06_pivot.py](../week_09/W09/E06_pivot.py)
+- **Functions:** [`wide`](../week_09/W09/E06_pivot.py#L25-L39), [`best_by`](../week_09/W09/E06_pivot.py#L42-L50)
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -348,24 +348,24 @@ def best_by(df, group, column):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`wide`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L25-L39) reshapes a "long" (tidy) experimental log into a human-readable 2-D summary table using `df.pivot_table`, placing `index` labels down the rows, `columns` labels across the top, and mean `values` inside the cells. [`best_by`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L42-L50) groups `df` by `group`, averages `column`, and calls `.idxmax()` to return the **group label** (not the numerical score!) that achieved the highest mean.
+- **2-Sentence Elevator Pitch:** [`wide`](../week_09/W09/E06_pivot.py#L25-L39) reshapes a "long" (tidy) experimental log into a human-readable 2-D summary table using `df.pivot_table`, placing `index` labels down the rows, `columns` labels across the top, and mean `values` inside the cells. [`best_by`](../week_09/W09/E06_pivot.py#L42-L50) groups `df` by `group`, averages `column`, and calls `.idxmax()` to return the **group label** (not the numerical score!) that achieved the highest mean.
 - **Line-by-Line & Lecture Connection:**
-  - `wide` mirrors [`table_references`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L582) and [`table_factorial`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L595) in `E01_penguins.py`.
-  - `best_by` mirrors [`best_cell`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L665-L677) in `E01_penguins.py` (`knn.groupby(["cats", "norm", "metric", "k"])["accuracy"].mean().idxmax()`).
+  - `wide` mirrors [`table_references`](../week_09/W09/E01_penguins.py#L582) and [`table_factorial`](../week_09/W09/E01_penguins.py#L595) in `E01_penguins.py`.
+  - `best_by` mirrors [`best_cell`](../week_09/W09/E01_penguins.py#L665-L677) in `E01_penguins.py` (`knn.groupby(["cats", "norm", "metric", "k"])["accuracy"].mean().idxmax()`).
   - **`.max()` vs `.argmax()` vs `.idxmax()` on a `Series`:**
     - `.max()` → returns the maximum **value** (`0.825`).
     - `.argmax()` → returns the integer **0-based position** (`0`).
     - `.idxmax()` → returns the **index label** (`'euclidean'`), which is the winning group's name!
 
 ### Pillar 2 — Trace (Shapes, Dtypes, Return Types & Caller Edge Cases)
-- **Step-by-Step Trace on [`RUNS`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E06_pivot.py#L18-L22) (shape `(4, 3)`):**
+- **Step-by-Step Trace on [`RUNS`](../week_09/W09/E06_pivot.py#L18-L22) (shape `(4, 3)`):**
   - `wide(RUNS, "setting", "metric", "accuracy")`:
     - Unique `"setting"` values (sorted): `['norm off', 'norm on']` → `index` (2 rows).
     - Unique `"metric"` values (sorted): `['euclidean', 'manhattan']` → `columns` (2 columns).
     - Returns a `(2, 2)` `pd.DataFrame` (`float64`). Notice swapping `index` and `columns` (`wide(RUNS, "metric", "setting", "accuracy")`) returns the exact transpose `.T`!
   - `best_by(RUNS, "metric", "accuracy")`:
     - `RUNS.groupby("metric")["accuracy"].mean()` → `Series({'euclidean': 0.825, 'manhattan': 0.780})`.
-    - `.idxmax()` → `'euclidean'` (type `str`, or a `tuple` if `group` is a list of column names as in [`best_cell`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L676)!).
+    - `.idxmax()` → `'euclidean'` (type `str`, or a `tuple` if `group` is a list of column names as in [`best_cell`](../week_09/W09/E01_penguins.py#L676)!).
 - **"What If the Caller Passed...?" (Edge Cases):**
   - **Duplicate `(index, columns)` pairs (e.g., 30 CV splits per setting in `results.csv`!):** **`pivot_table` vs `pivot`!** `df.pivot(...)` crashes with `ValueError: Index contains duplicate entries, cannot reshape`, whereas `df.pivot_table(...)` uses `aggfunc="mean"` by default and cleanly averages all 30 splits per cell!
   - **Missing `(index, columns)` combination (sparse grid):** `pivot_table` fills unobserved cells with `NaN` (unless `fill_value=...` is passed).
@@ -377,7 +377,7 @@ def best_by(df, group, column):
   - `wide`: `O(n + r * k + r log r + k log k)` where `n` is input rows, `r` is unique `index` levels, and `k` is unique `columns` levels.
   - `best_by`: `O(n + g log g)` for `n` rows and `g` groups (`O(g)` scan for `idxmax`).
 - **Space Complexity:** `O(n + r * k)` for `wide` (output table is `r × k`); `O(n)` grouping codes + `O(g)` reduced `Series` for `best_by`.
-- **Why Store Experiment Logs Long (`results.csv`) Instead of Wide?** Long ("tidy") format lets you append 30 rows per cell incrementally (`mode="a"`) for crash recovery ([`run_cells`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L434)), store arbitrary metadata (`seed`, `splits`, `repeats`, `split`), and compute *both* means (`pivot_table`) and error bars (`std` over splits) on demand — once collapsed into a wide table of means, the per-split variance is lost forever!
+- **Why Store Experiment Logs Long (`results.csv`) Instead of Wide?** Long ("tidy") format lets you append 30 rows per cell incrementally (`mode="a"`) for crash recovery ([`run_cells`](../week_09/W09/E01_penguins.py#L434)), store arbitrary metadata (`seed`, `splits`, `repeats`, `split`), and compute *both* means (`pivot_table`) and error bars (`std` over splits) on demand — once collapsed into a wide table of means, the per-split variance is lost forever!
 
 ### Likely Interview Q&A
 - **Q: Why did `wide` use `df.pivot_table(...)` instead of `df.pivot(...)`?**  
@@ -389,8 +389,8 @@ def best_by(df, group, column):
 
 ## 9. `E07_dummies.py` — One-Hot Encoding Categorical Features (`encode`, `n_new_columns`)
 
-- **File:** [E07_dummies.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py)
-- **Functions:** [`encode`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L26-L52), [`n_new_columns`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L55-L65)
+- **File:** [E07_dummies.py](../week_09/W09/E07_dummies.py)
+- **Functions:** [`encode`](../week_09/W09/E07_dummies.py#L26-L52), [`n_new_columns`](../week_09/W09/E07_dummies.py#L55-L65)
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -404,7 +404,7 @@ def n_new_columns(df, column):
 ```
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`encode`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L26-L52) performs **one-hot encoding** on a single text column using `pd.get_dummies(df, columns=[column], dtype=int)`, removing `column` and appending one `0`/`1` integer indicator column (`"{column}_{value}"`) per distinct category while leaving all other columns untouched. [`n_new_columns`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E07_dummies.py#L55-L65) computes the net change in table width: `u` distinct categories arrive and `1` original column leaves, so width changes by `df[column].nunique() - 1`.
+- **2-Sentence Elevator Pitch:** [`encode`](../week_09/W09/E07_dummies.py#L26-L52) performs **one-hot encoding** on a single text column using `pd.get_dummies(df, columns=[column], dtype=int)`, removing `column` and appending one `0`/`1` integer indicator column (`"{column}_{value}"`) per distinct category while leaving all other columns untouched. [`n_new_columns`](../week_09/W09/E07_dummies.py#L55-L65) computes the net change in table width: `u` distinct categories arrive and `1` original column leaves, so width changes by `df[column].nunique() - 1`.
 - **Line-by-Line & Method Breakdown:**
   - `columns=[column]`: Crucial! Without `columns=[column]`, `pd.get_dummies(df)` encodes **every** `object`/`string`/`category` column in `df` (so calling `pd.get_dummies(PENGUINS)` would encode *both* `"species"` and `"island"` at once!).
   - `dtype=int`: Since pandas 2.0, `pd.get_dummies` defaults to `dtype=bool` (`True`/`False`). Passing `dtype=int` produces clean `0`/`1` `int64` columns (and `E01_penguins.py` passes `dtype=float` so `X` is uniformly `float64` for `cdist`).
@@ -418,7 +418,7 @@ def n_new_columns(df, column):
 - **"What If the Caller Passed...?" (Edge Cases):**
   - **`NaN` in `df[column]`:** Both `pd.get_dummies` (`dummy_na=False` default) and `df[column].nunique()` (`dropna=True` default) ignore `NaN`! A row with `species = NaN` receives `[0, 0, 0]` across all dummy columns, and no `species_nan` column is added — so `encode(df, col).shape[1] - df.shape[1] == n_new_columns(df, col)` **still holds**!
   - **Column with only 1 unique value (`u = 1`):** `n_new_columns` returns `1 - 1 = 0` (1 column removed, 1 column added → net change `0`). If `df` is empty (`0` rows, `u = 0`), `pd.get_dummies` drops `column` and adds `0` columns → net change `-1`, and `0 - 1 = -1` still matches!
-  - **Train/Test Column Mismatch Trap in Production ML (9–10 Mark Insight!):** Suppose the training fold has `'Adelie'`, `'Chinstrap'`, `'Gentoo'`, while a small test batch only contains `'Adelie'` and `'Gentoo'` (or contains an unseen species `'Emperor'`). Calling `pd.get_dummies` separately on `X_test` would produce **fewer (or different) columns** than `X_train`, crashing `model.predict(X_test)`! In `E01_penguins.py`, [`clean`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L191) avoids this because one-hot encoding is purely deterministic per row (no statistics leaked across rows, since the 3 penguin species and 3 islands in the study are fixed ahead of time); in general production pipelines, `sklearn.preprocessing.OneHotEncoder(handle_unknown="ignore")` remembers the exact training categories during `fit`.
+  - **Train/Test Column Mismatch Trap in Production ML (9–10 Mark Insight!):** Suppose the training fold has `'Adelie'`, `'Chinstrap'`, `'Gentoo'`, while a small test batch only contains `'Adelie'` and `'Gentoo'` (or contains an unseen species `'Emperor'`). Calling `pd.get_dummies` separately on `X_test` would produce **fewer (or different) columns** than `X_train`, crashing `model.predict(X_test)`! In `E01_penguins.py`, [`clean`](../week_09/W09/E01_penguins.py#L191) avoids this because one-hot encoding is purely deterministic per row (no statistics leaked across rows, since the 3 penguin species and 3 islands in the study are fixed ahead of time); in general production pipelines, `sklearn.preprocessing.OneHotEncoder(handle_unknown="ignore")` remembers the exact training categories during `fit`.
 
 ### Pillar 3 — Analyse (Complexity & Design Trade-offs)
 - **Time & Space Complexity:**
@@ -438,8 +438,8 @@ def n_new_columns(df, column):
 
 ## 10. `E08_estimator.py` — The scikit-learn Estimator Contract (`train`, `label_for`, `accuracy`)
 
-- **File:** [E08_estimator.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py) (imports [`KNN`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L214-L269) from [E01_penguins.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py))
-- **Functions:** [`train`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L33-L46), [`label_for`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L49-L69), [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L73-L86)
+- **File:** [E08_estimator.py](../week_09/W09/E08_estimator.py) (imports [`KNN`](../week_09/W09/E01_penguins.py#L214-L269) from [E01_penguins.py](../week_09/W09/E01_penguins.py))
+- **Functions:** [`train`](../week_09/W09/E08_estimator.py#L33-L46), [`label_for`](../week_09/W09/E08_estimator.py#L49-L69), [`accuracy`](../week_09/W09/E08_estimator.py#L73-L86)
 - **Difficulty Tier:** **Hard (8–10 Mark Target — Estimator API, 2-D Shapes & Lazy Learning Complexity)**
 
 ### Your Code
@@ -460,11 +460,11 @@ def accuracy(model, X, y):
 ```
 
 > [!WARNING]
-> **Return-Type Watch on [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L73-L86) (Line 86):**  
-> The docstring specifies *"as a plain float"* and line 89's hint says `# accuracy is model.score with a float() round it.` Depending on the `scikit-learn` / `numpy` 2.x version, `ClassifierMixin.score(X, y)` can return a `np.float64` scalar (whose `repr` in NumPy 2.x is `'np.float64(1.0)'` rather than `'1.0'`). Wrapping `return float(model.score(X, y))` guarantees a plain Python `float` in every environment! (Also note in [`train`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L44-L46): since `KNN.fit(X, y)` returns `self`, `return KNN(k=k).fit(X, y)` does the exact same thing in one line.)
+> **Return-Type Watch on [`accuracy`](../week_09/W09/E08_estimator.py#L73-L86) (Line 86):**  
+> The docstring specifies *"as a plain float"* and line 89's hint says `# accuracy is model.score with a float() round it.` Depending on the `scikit-learn` / `numpy` 2.x version, `ClassifierMixin.score(X, y)` can return a `np.float64` scalar (whose `repr` in NumPy 2.x is `'np.float64(1.0)'` rather than `'1.0'`). Wrapping `return float(model.score(X, y))` guarantees a plain Python `float` in every environment! (Also note in [`train`](../week_09/W09/E08_estimator.py#L44-L46): since `KNN.fit(X, y)` returns `self`, `return KNN(k=k).fit(X, y)` does the exact same thing in one line.)
 
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
-- **2-Sentence Elevator Pitch:** [`train`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L33-L46) instantiates `KNN(k=k)` and fits it on training table `X` and labels `y` (which for lazy-learning k-NN simply stores `X_`, `y_`, and `classes_`). [`label_for`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L49-L69) wraps a single 1-D feature vector `row` into a 1-row 2-D batch `[row]` for `model.predict`, unpacking and casting the single predicted label to a Python `str`, while [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E08_estimator.py#L73-L86) delegates to `ClassifierMixin.score(X, y)` to compute the fraction of rows where `model.predict(X) == y`.
+- **2-Sentence Elevator Pitch:** [`train`](../week_09/W09/E08_estimator.py#L33-L46) instantiates `KNN(k=k)` and fits it on training table `X` and labels `y` (which for lazy-learning k-NN simply stores `X_`, `y_`, and `classes_`). [`label_for`](../week_09/W09/E08_estimator.py#L49-L69) wraps a single 1-D feature vector `row` into a 1-row 2-D batch `[row]` for `model.predict`, unpacking and casting the single predicted label to a Python `str`, while [`accuracy`](../week_09/W09/E08_estimator.py#L73-L86) delegates to `ClassifierMixin.score(X, y)` to compute the fraction of rows where `model.predict(X) == y`.
 - **Deep Walkthrough of What Happens Inside `KNN` (`E01_penguins.py` lines 247–269):**
   1. `KNN(k=k)` sets hyperparameter `self.k = k` and `self.metric = "euclidean"`. Before `.fit(...)`, `hasattr(model, "X_")` is `False`.
   2. `model.fit(X, y)` stores `self.X_ = np.asarray(X, dtype=float)` (`(n_train, d)`), `self.y_ = np.asarray(y)` (`(n_train,)`), `self.classes_ = np.unique(y)`, and `return self`.
@@ -508,12 +508,12 @@ def accuracy(model, X, y):
 
 ## 11. `E09_paper.py` — Reproducible Research & Your `SEED = 26257770` Findings
 
-- **File:** [E09_paper.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py) (Data & Paper: [E01_penguins.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L110), [table1.csv](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/table1.csv), [table2.csv](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/table2.csv), [PTAI_Penguins_Jack_Hickey.pdf](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/PTAI_Penguins_Jack_Hickey.pdf))
+- **File:** [E09_paper.py](../week_09/W09/E09_paper.py) (Data & Paper: [E01_penguins.py](../week_09/W09/E01_penguins.py#L110), [table1.csv](../week_09/W09/table1.csv), [table2.csv](../week_09/W09/table2.csv), [PTAI_Penguins_Jack_Hickey.pdf](../week_09/W09/paper.pdf))
 - **Difficulty Tier:** **Hard (8–10 Mark Target — Experimental Methodology, Variance & Model Selection)**
 
 ### Exact Quantitative Comparison: Lecture (`SEED = 0`) vs Your Run (`SEED = 26257770`)
 
-You updated [`SEED = 26257770`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L110) in `E01_penguins.py` and ran the full 96-cell × 30-split grid (`2,880` evaluations in `results.csv`). Here is the exact side-by-side comparison between the lecture (`W09_Solutions/`, `SEED = 0`) and your run (`W09/W09/`, `SEED = 26257770`):
+You updated [`SEED = 26257770`](../week_09/W09/E01_penguins.py#L110) in `E01_penguins.py` and ran the full 96-cell × 30-split grid (`2,880` evaluations in `results.csv`). Here is the exact side-by-side comparison between the lecture (`W09_Solutions/`, `SEED = 0`) and your run (`W09/W09/`, `SEED = 26257770`):
 
 | Quantity | Lecture (`SEED = 0`) | Your Run (`SEED = 26257770`) | Why It Moved (or Stayed Fixed) |
 | :--- | :--- | :--- | :--- |
@@ -526,7 +526,7 @@ You updated [`SEED = 26257770`](file:///Users/jackhickey/Documents/university/Se
 | **Pooled `k` Peak (across all settings)** | `k = 9` (`0.8252`) / `k = 5` (`0.8249`) | `k = 9` (`0.8341`) | Within `cats off, norm on`, Chebyshev peaks at `k = 5` (`0.910`). |
 
 > [!IMPORTANT]
-> **Unfilled `# ANSWER:` on Line 79 of [E09_paper.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E09_paper.py#L79) + Two Final Paper Checks!**
+> **Unfilled `# ANSWER:` on Line 79 of [E09_paper.py](../week_09/W09/E09_paper.py#L79) + Two Final Paper Checks!**
 > 1. **Ready-to-use `# ANSWER:` for `W09/W09/E09_paper.py` line 79:**
 >    ```python
 >    # ANSWER: Yes -- with SEED = 26257770, the best cross-validated cell changed
@@ -540,15 +540,15 @@ You updated [`SEED = 26257770`](file:///Users/jackhickey/Documents/university/Se
 >    # CV splits on the 266 development penguins; on so few birds, random fold
 >    # composition shifts cell means by ~0.01, easily swapping tied metrics.
 >    ```
-> 2. **Overleaf Prose `"25 splits"` Check:** In [PTAI_Penguins_Jack_Hickey.pdf](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/PTAI_Penguins_Jack_Hickey.pdf), Section 2 and the captions of Table 1, Table 2, and Figure 1 still say *"repeated **five** times, giving **25** train/test splits"*, whereas `SPLITS, REPEATS = 5, 6` in `E01_penguins.py` (and Figure 1's y-axis label `5-fold CV, 6 repeats`!) actually ran **six repeats = 30 splits**. Also check Table 2's caption (*"accuracy peaks around $k = 5$"* — still true for `cats off, norm on` Chebyshev `0.910` and Euclidean `0.906`, while Manhattan peaks at $k = 9$ with `0.909`).
+> 2. **Overleaf Prose `"25 splits"` Check:** In [PTAI_Penguins_Jack_Hickey.pdf](../week_09/W09/paper.pdf), Section 2 and the captions of Table 1, Table 2, and Figure 1 still say *"repeated **five** times, giving **25** train/test splits"*, whereas `SPLITS, REPEATS = 5, 6` in `E01_penguins.py` (and Figure 1's y-axis label `5-fold CV, 6 repeats`!) actually ran **six repeats = 30 splits**. Also check Table 2's caption (*"accuracy peaks around $k = 5$"* — still true for `cats off, norm on` Chebyshev `0.910` and Euclidean `0.906`, while Manhattan peaks at $k = 9$ with `0.909`).
 > 3. **PDF Filename Check:** `E09_paper.py` Step 7 says *"save it beside this file as `paper.pdf`"*, whereas your file is currently named `PTAI_Penguins_Jack_Hickey.pdf`. Saving a copy as `W09/W09/paper.pdf` ensures both names exist!
 
 ### Pillar 1 & 3 — Deep Methodological Analysis (High-Scoring Interview Topics)
 - **Why Checkpoint Invalidation (`load_checkpoint` & `resume`) Exists:**
-  - [`load_checkpoint`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L442-L483) checks that `results.csv`'s recorded `seed`, `splits`, and `repeats` match the current module constants; when you changed `SEED` from `0` to `26257770`, it printed `results.csv: seed was 0, now 26257770. Starting again.`, deleted the stale CSV, and re-ran all 96 cells cleanly so two seeds could never be mixed in one table.
-  - [`resume`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L486-L548) checks that every completed cell has all `SPLITS * REPEATS = 30` rows, dropping any partially written cell from a mid-run crash so `mode="a"` never duplicates rows.
+  - [`load_checkpoint`](../week_09/W09/E01_penguins.py#L442-L483) checks that `results.csv`'s recorded `seed`, `splits`, and `repeats` match the current module constants; when you changed `SEED` from `0` to `26257770`, it printed `results.csv: seed was 0, now 26257770. Starting again.`, deleted the stale CSV, and re-ran all 96 cells cleanly so two seeds could never be mixed in one table.
+  - [`resume`](../week_09/W09/E01_penguins.py#L486-L548) checks that every completed cell has all `SPLITS * REPEATS = 30` rows, dropping any partially written cell from a mid-run crash so `mode="a"` never duplicates rows.
 - **Why the Held-Out Test Score Is Usually Slightly *Lower* Than the Best CV Score ("Winner's Curse" / Selection Bias):**
-  - Look at [`main`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W09/W09/E01_penguins.py#L767-L780): we picked the maximum of **84** noisy cross-validation averages (`best_cell(df)`). Whenever several cells have nearly identical true accuracy (e.g., Euclidean, Manhattan, and Chebyshev around `k = 5..9`), choosing the `max` picks whichever cell got **luckiest** on the development splits! Evaluating that single chosen winner once on the untouched `67`-penguin test set gives an unbiased estimate free of selection optimism.
+  - Look at [`main`](../week_09/W09/E01_penguins.py#L767-L780): we picked the maximum of **84** noisy cross-validation averages (`best_cell(df)`). Whenever several cells have nearly identical true accuracy (e.g., Euclidean, Manhattan, and Chebyshev around `k = 5..9`), choosing the `max` picks whichever cell got **luckiest** on the development splits! Evaluating that single chosen winner once on the untouched `67`-penguin test set gives an unbiased estimate free of selection optimism.
 
 ### Likely Interview Q&A
 - **Q: Why did changing `SEED` from `0` to `26257770` change the winning metric from Euclidean to Chebyshev, yet leave the Dummy Classifier at `0.504`?**  

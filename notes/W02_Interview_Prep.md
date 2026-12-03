@@ -29,55 +29,55 @@
 
 | Exercise | Function(s) | Difficulty Tier | Time Complexity | Space Complexity |
 | :--- | :--- | :--- | :--- | :--- |
-| [E01_oracle.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py) & [oracle_keys.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/oracle_keys.py) | [`predict_ngram`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L73-L97), [`update`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L100-L112), [`save`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L117-L121), [`load`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L124-L140), [`play`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L149-L163) | Reference *(Given)* | `O(K)` per keypress (`O(u log u)` `save`) | `O(K * min(n, 2^K))` |
-| [E02_get_or.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E02_get_or.py) | [`get_or`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E02_get_or.py#L11-L35) | `Warm-up` | `O(1)` average | `O(1)` |
-| [E03_invert_dict.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E03_invert_dict.py) | [`invert_dict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E03_invert_dict.py#L14-L35) | `Warm-up` | `O(n)` average | `O(n)` |
-| [E04_merge.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E04_merge.py) | [`merge`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E04_merge.py#L11-L38) | `Warm-up` | `O(n + m)` average | `O(n + m)` |
-| [E05_tally.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py) | [`tally`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py#L13-L28), [`tally_counter`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py#L31-L51) | `Warm-up` | `O(n)` average | `O(u)` |
-| [E06_group_by.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E06_group_by.py) | [`group_by_first_letter`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E06_group_by.py#L13-L30) | `Moderate` | `O(n)` average *(assuming short words)* | `O(n)` |
-| [E07_key_stats.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py) | [`longest_run`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L17-L51), [`switch_rate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L54-L85) | `Moderate` | `O(n)` | `O(1)` |
-| [E08_save_history.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py) | [`history_path`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L26-L37), [`save_history`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L40-L54), [`load_histories`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L57-L81), [`total_keys`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L84-L96) | `Moderate` | `O(1)` · `O(m)` · `O(N + S)` · `O(N + S)` | `O(1)` · `O(m)` · `O(N + S)` · `O(N + S)` |
-| [E09_ngram_sweep.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py) | [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L40-L83), [`sweep`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L86-L95) | `Hard (8–10 Mark Target)` | `O(n^2 + n * k)` *(conceptual `+=`)* / `O(n * k)` *(CPython)* | `O(n + k * min(n, 2^k))` |
+| [E01_oracle.py](../assignment_01/W02/E01_oracle.py) & [oracle_keys.py](../assignment_01/W02/oracle_keys.py) | [`predict_ngram`](../assignment_01/W02/E01_oracle.py#L73-L97), [`update`](../assignment_01/W02/E01_oracle.py#L100-L112), [`save`](../assignment_01/W02/E01_oracle.py#L117-L121), [`load`](../assignment_01/W02/E01_oracle.py#L124-L140), [`play`](../assignment_01/W02/E01_oracle.py#L149-L163) | Reference *(Given)* | `O(K)` per keypress (`O(u log u)` `save`) | `O(K * min(n, 2^K))` |
+| [E02_get_or.py](../assignment_01/W02/E02_get_or.py) | [`get_or`](../assignment_01/W02/E02_get_or.py#L11-L35) | `Warm-up` | `O(1)` average | `O(1)` |
+| [E03_invert_dict.py](../assignment_01/W02/E03_invert_dict.py) | [`invert_dict`](../assignment_01/W02/E03_invert_dict.py#L14-L35) | `Warm-up` | `O(n)` average | `O(n)` |
+| [E04_merge.py](../assignment_01/W02/E04_merge.py) | [`merge`](../assignment_01/W02/E04_merge.py#L11-L38) | `Warm-up` | `O(n + m)` average | `O(n + m)` |
+| [E05_tally.py](../assignment_01/W02/E05_tally.py) | [`tally`](../assignment_01/W02/E05_tally.py#L13-L28), [`tally_counter`](../assignment_01/W02/E05_tally.py#L31-L51) | `Warm-up` | `O(n)` average | `O(u)` |
+| [E06_group_by.py](../assignment_01/W02/E06_group_by.py) | [`group_by_first_letter`](../assignment_01/W02/E06_group_by.py#L13-L30) | `Moderate` | `O(n)` average *(assuming short words)* | `O(n)` |
+| [E07_key_stats.py](../assignment_01/W02/E07_key_stats.py) | [`longest_run`](../assignment_01/W02/E07_key_stats.py#L17-L51), [`switch_rate`](../assignment_01/W02/E07_key_stats.py#L54-L85) | `Moderate` | `O(n)` | `O(1)` |
+| [E08_save_history.py](../assignment_01/W02/E08_save_history.py) | [`history_path`](../assignment_01/W02/E08_save_history.py#L26-L37), [`save_history`](../assignment_01/W02/E08_save_history.py#L40-L54), [`load_histories`](../assignment_01/W02/E08_save_history.py#L57-L81), [`total_keys`](../assignment_01/W02/E08_save_history.py#L84-L96) | `Moderate` | `O(1)` · `O(m)` · `O(N + S)` · `O(N + S)` | `O(1)` · `O(m)` · `O(N + S)` · `O(N + S)` |
+| [E09_ngram_sweep.py](../assignment_01/W02/E09_ngram_sweep.py) | [`accuracy`](../assignment_01/W02/E09_ngram_sweep.py#L40-L83), [`sweep`](../assignment_01/W02/E09_ngram_sweep.py#L86-L95) | `Hard (8–10 Mark Target)` | `O(n^2 + n * k)` *(conceptual `+=`)* / `O(n * k)` *(CPython)* | `O(n + k * min(n, 2^k))` |
 
 ---
 
 ## Watchlist Before You Walk In (Your Code's Quirk Audit)
 
-1. **`tmp_his += char` inside the loop in [`accuracy`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L82) (`E09_ngram_sweep.py`):** Strings in Python are immutable! Appending to `tmp_his` `n` times conceptually costs `O(n^2)` time and `O(n)` space (even though CPython often optimizes refcount-1 `+=` in place). Know how to eliminate `tmp_his` completely using `enumerate(history)` and slicing `history[max(0, i - k):i]`! *(Note: your scratch file [short_prog.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/short_prog.py) is still in `assignment_01/W02/`, where you tested `his += str(i); s += his`!)*
-2. **Shadowing built-in `dict` in [`sweep`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L92) (`E09_ngram_sweep.py`):** `dict = {}` shadows Python's built-in `dict` type inside `sweep`. Mention proactively that you'd rename it `results` or write `{k: accuracy(history, k) for k in ks}`.
-3. **The `k = 0` Slicing Trap (`history[-0:]`) in [`E09_ngram_sweep.py`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L30):** In Python, `-0 == 0`, so `history[-0:]` is `history[0:]` (the **entire** string, NOT `""`!). Calling `accuracy("dddd", 0)` returns `0.0` because every step has a unique full-history context!
-4. **Unbound class call `Path.exists(p)` in [`load_histories`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L76) (`E08_save_history.py`):** Works because `p` is passed as `self` to `Path.exists`, though idiomatic Python writes `p.exists()`. Also in [`total_keys`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L96), loop variable `sessions` represents a *single* session string.
-5. **Empty-word `IndexError` in [`group_by_first_letter`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E06_group_by.py#L29) (`E06_group_by.py`):** Passing `[""]` triggers `IndexError` at `word[0]`.
-6. **Float vs Percentage in [`E07_key_stats.py`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L88) `# ANSWER`:** You wrote `50%`; in the interview say **`0.5`** (since `switch_rate` returns a float in `[0.0, 1.0]`, i.e. 50%).
+1. **`tmp_his += char` inside the loop in [`accuracy`](../assignment_01/W02/E09_ngram_sweep.py#L82) (`E09_ngram_sweep.py`):** Strings in Python are immutable! Appending to `tmp_his` `n` times conceptually costs `O(n^2)` time and `O(n)` space (even though CPython often optimizes refcount-1 `+=` in place). Know how to eliminate `tmp_his` completely using `enumerate(history)` and slicing `history[max(0, i - k):i]`! *(Note: your scratch file [short_prog.py](../assignment_01/W02/short_prog.py) is still in `assignment_01/W02/`, where you tested `his += str(i); s += his`!)*
+2. **Shadowing built-in `dict` in [`sweep`](../assignment_01/W02/E09_ngram_sweep.py#L92) (`E09_ngram_sweep.py`):** `dict = {}` shadows Python's built-in `dict` type inside `sweep`. Mention proactively that you'd rename it `results` or write `{k: accuracy(history, k) for k in ks}`.
+3. **The `k = 0` Slicing Trap (`history[-0:]`) in [`E09_ngram_sweep.py`](../assignment_01/W02/E09_ngram_sweep.py#L30):** In Python, `-0 == 0`, so `history[-0:]` is `history[0:]` (the **entire** string, NOT `""`!). Calling `accuracy("dddd", 0)` returns `0.0` because every step has a unique full-history context!
+4. **Unbound class call `Path.exists(p)` in [`load_histories`](../assignment_01/W02/E08_save_history.py#L76) (`E08_save_history.py`):** Works because `p` is passed as `self` to `Path.exists`, though idiomatic Python writes `p.exists()`. Also in [`total_keys`](../assignment_01/W02/E08_save_history.py#L96), loop variable `sessions` represents a *single* session string.
+5. **Empty-word `IndexError` in [`group_by_first_letter`](../assignment_01/W02/E06_group_by.py#L29) (`E06_group_by.py`):** Passing `[""]` triggers `IndexError` at `word[0]`.
+6. **Float vs Percentage in [`E07_key_stats.py`](../assignment_01/W02/E07_key_stats.py#L88) `# ANSWER`:** You wrote `50%`; in the interview say **`0.5`** (since `switch_rate` returns a float in `[0.0, 1.0]`, i.e. 50%).
 
 ---
 
 ## Reference Context — `E01_oracle.py` & `oracle_keys.py`
 
-- **Files:** [E01_oracle.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py) & [oracle_keys.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/oracle_keys.py) *(plus scratch file [short_prog.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/short_prog.py))*
+- **Files:** [E01_oracle.py](../assignment_01/W02/E01_oracle.py) & [oracle_keys.py](../assignment_01/W02/oracle_keys.py) *(plus scratch file [short_prog.py](../assignment_01/W02/short_prog.py))*
 
 ### Architecture You Must Understand (Powers `E07`, `E08`, and `E09`)
-1. **Aaronson's Oracle & N-gram Structure ([`predict_ngram`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L73-L97), [`update`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L100-L112)):**
+1. **Aaronson's Oracle & N-gram Structure ([`predict_ngram`](../assignment_01/W02/E01_oracle.py#L73-L97), [`update`](../assignment_01/W02/E01_oracle.py#L100-L112)):**
    - The player types `"f"` or `"d"` trying to be unpredictable.
    - An **N-gram** of length $N = K + 1$ consists of a **context** of length $K$ (`context = history[-K:]`, default `K = 4` for 5-grams) concatenated with the **next key** (`"f"` or `"d"`).
    - `counts` is a `collections.Counter` mapping strings like `"fdfdf"` $\to 7$ and `"fdfdd"` $\to 2$. Because `Counter` returns `0` for unseen keys without raising `KeyError`, `predict_ngram` simply compares `counts[context + "f"]` vs `counts[context + "d"]` (breaking ties with `random.choice("fd")`).
    - *Warm-up detail:* When `len(history) < K` (the first `K` keypresses), `history[-K:]` clamps cleanly to all of `history`, so `counts` temporarily records shorter 1-grams through `K`-grams (`"f"`, `"fd"`, `"fdf"`, `"fdfd"`)!
-2. **Uniform Model Interface & Polymorphic [`play`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L149-L163):**
-   - [`predict_no_information`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L43-L49), [`predict_no_3_repeats`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L52-L70), and [`predict_ngram`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L73-L97) all accept `(counts, history)`, stored in the dispatch dictionary [`MODELS`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L211-L213) so `play(predict, counts)` can call any strategy without `if/elif` branching.
+2. **Uniform Model Interface & Polymorphic [`play`](../assignment_01/W02/E01_oracle.py#L149-L163):**
+   - [`predict_no_information`](../assignment_01/W02/E01_oracle.py#L43-L49), [`predict_no_3_repeats`](../assignment_01/W02/E01_oracle.py#L52-L70), and [`predict_ngram`](../assignment_01/W02/E01_oracle.py#L73-L97) all accept `(counts, history)`, stored in the dispatch dictionary [`MODELS`](../assignment_01/W02/E01_oracle.py#L211-L213) so `play(predict, counts)` can call any strategy without `if/elif` branching.
    - **Honest Online Loop Order:** `guess = predict(...)` $\to$ `key = read_key()` $\to$ score `guess == key` $\to$ `update(counts, history, key)` $\to$ `history = history + key`. Predicting *before* updating prevents data leakage!
-3. **Model Persistence ([`save`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L117-L121) / [`load`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E01_oracle.py#L124-L140)) vs Raw Data Persistence (`E08`):**
+3. **Model Persistence ([`save`](../assignment_01/W02/E01_oracle.py#L117-L121) / [`load`](../assignment_01/W02/E01_oracle.py#L124-L140)) vs Raw Data Persistence (`E08`):**
    - `E01` serializes `counts` as plain-text space-separated lines `"{ngram} {count}\n"` (sorted alphabetically).
    - **Key insight for `E08` & `E09`:** From saved `counts` (a 5-gram model), you **cannot** reconstruct the original keypress sequence or test 3-grams or 8-grams! Saving the **raw data** (`history` in `E08`) is strictly more informative because any model for any `k` can be re-trained from it (`E09`).
-4. **How [`read_key`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/oracle_keys.py#L13-L40) Works (`oracle_keys.py`):**
+4. **How [`read_key`](../assignment_01/W02/oracle_keys.py#L13-L40) Works (`oracle_keys.py`):**
    - Switches Unix terminals into `cbreak` mode (`tty.setcbreak`) inside a `try ... finally` block so a single keypress is read immediately (`sys.stdin.read(1)`) without waiting for Enter, while guaranteeing `termios.tcsetattr` restores normal terminal mode even on `Ctrl-C`.
-   - *Note on [short_prog.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/short_prog.py):* If the interviewer asks what `short_prog.py` is, it's your 10-line scratch test printing `"112123123412345123456"` while experimenting with `his += ...` for `E09`.
+   - *Note on [short_prog.py](../assignment_01/W02/short_prog.py):* If the interviewer asks what `short_prog.py` is, it's your 10-line scratch test printing `"112123123412345123456"` while experimenting with `his += ...` for `E09`.
 
 ---
 
 ## `E02_get_or.py` — Safe Dictionary Lookup
 
-- **File:** [E02_get_or.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E02_get_or.py)
-- **Function:** [`get_or(d, key, default)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E02_get_or.py#L11-L35)
+- **File:** [E02_get_or.py](../assignment_01/W02/E02_get_or.py)
+- **Function:** [`get_or(d, key, default)`](../assignment_01/W02/E02_get_or.py#L11-L35)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -128,8 +128,8 @@ def get_or(d, key, default):
 
 ## `E03_invert_dict.py` — Dict Comprehensions & Key Uniqueness
 
-- **File:** [E03_invert_dict.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E03_invert_dict.py)
-- **Function:** [`invert_dict(d)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E03_invert_dict.py#L14-L35)
+- **File:** [E03_invert_dict.py](../assignment_01/W02/E03_invert_dict.py)
+- **Function:** [`invert_dict(d)`](../assignment_01/W02/E03_invert_dict.py#L14-L35)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -190,8 +190,8 @@ def invert_dict(d):
 
 ## `E04_merge.py` — Non-Mutating Dictionary Merge
 
-- **File:** [E04_merge.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E04_merge.py)
-- **Function:** [`merge(d1, d2)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E04_merge.py#L11-L38)
+- **File:** [E04_merge.py](../assignment_01/W02/E04_merge.py)
+- **Function:** [`merge(d1, d2)`](../assignment_01/W02/E04_merge.py#L11-L38)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -247,8 +247,8 @@ def merge(d1, d2):
 
 ## `E05_tally.py` — Counting by Hand vs `Counter`
 
-- **File:** [E05_tally.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py)
-- **Functions:** [`tally(xs)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py#L13-L28), [`tally_counter(xs)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E05_tally.py#L31-L51)
+- **File:** [E05_tally.py](../assignment_01/W02/E05_tally.py)
+- **Functions:** [`tally(xs)`](../assignment_01/W02/E05_tally.py#L13-L28), [`tally_counter(xs)`](../assignment_01/W02/E05_tally.py#L31-L51)
 - **Difficulty Tier:** `Warm-up`
 
 ### Your Submitted Code
@@ -269,7 +269,7 @@ def tally_counter(xs):
 - **2-Sentence Elevator Pitch:** "`tally` counts item frequencies in a single pass over `xs` using a plain dictionary and `counts.get(item, 0) + 1` to safely initialize unseen items from `0` to `1`. `tally_counter` delegates the exact same job to `collections.Counter(xs)`, returning a specialized `dict` subclass tailored for multiset counting."
 - **Line-by-Line & Variable Breakdown:**
   - `counts = {}` (line 25): Plain `dict` accumulator mapping `item -> frequency`.
-  - `counts[item] = counts.get(item, 0) + 1` (line 27): Directly applies the `get_or` pattern from `E02`! Avoids the 4-line `if item in counts: ... else: ...` boilerplate in the [official solution](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/week_02/W02_Solutions/E05_tally.py#L27-L30).
+  - `counts[item] = counts.get(item, 0) + 1` (line 27): Directly applies the `get_or` pattern from `E02`! Avoids the 4-line `if item in counts: ... else: ...` boilerplate in the [official solution](../week_02/W02_Solutions/E05_tally.py#L27-L30).
   - `return Counter(xs)` (line 51): `Counter` iterates `xs` in C (`_count_elements`) and populates counts automatically.
 
 ### Pillar 2 — Trace (Types, Step-by-Step Execution & Caller Edge Cases)
@@ -307,8 +307,8 @@ def tally_counter(xs):
 
 ## `E06_group_by.py` — Grouping with `defaultdict`
 
-- **File:** [E06_group_by.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E06_group_by.py)
-- **Function:** [`group_by_first_letter(words)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E06_group_by.py#L13-L30)
+- **File:** [E06_group_by.py](../assignment_01/W02/E06_group_by.py)
+- **Function:** [`group_by_first_letter(words)`](../assignment_01/W02/E06_group_by.py#L13-L30)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -363,8 +363,8 @@ def group_by_first_letter(words):
 
 ## `E07_key_stats.py` — Measuring Non-Randomness
 
-- **File:** [E07_key_stats.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py)
-- **Functions:** [`longest_run(history)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L17-L51), [`switch_rate(history)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L54-L85)
+- **File:** [E07_key_stats.py](../assignment_01/W02/E07_key_stats.py)
+- **Functions:** [`longest_run(history)`](../assignment_01/W02/E07_key_stats.py#L17-L51), [`switch_rate(history)`](../assignment_01/W02/E07_key_stats.py#L54-L85)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -404,11 +404,11 @@ def switch_rate(history):
 ### Pillar 1 — Explain (Walkthrough & Variable Roles)
 - **2-Sentence Elevator Pitch:** "`longest_run` scans adjacent pairs `(history[i - 1], history[i])` in a single pass, extending a `current` streak counter when consecutive characters match, resetting to `1` when they differ, and tracking the maximum streak `longest`. `switch_rate` scans those same `len(history) - 1` adjacent transitions, counting how often consecutive keys differ and dividing by `len(history) - 1`."
 - **Line-by-Line & Variable Breakdown:**
-  - **In [`longest_run`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L17-L51):**
+  - **In [`longest_run`](../assignment_01/W02/E07_key_stats.py#L17-L51):**
     - `if not history: return 0` (lines 38–39): Handles `""` up front so we can safely initialize `longest = 1` and `current = 1` (since `history[0]` by itself already forms a run of length `1`).
     - `for i in range(1, len(history)):` (line 43): Starts at index `1` so `history[i - 1]` is always `>= 0` (never wraps around to `history[-1]`!).
     - `if current > longest: longest = current` (lines 48–49): **Crucial placement!** Checked on *every* iteration (outside the `else`), NOT just when a run ends — otherwise a run extending to the end of the string (like `"fdffff"` or `"fffff"`) would never update `longest`!
-  - **In [`switch_rate`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E07_key_stats.py#L54-L85):**
+  - **In [`switch_rate`](../assignment_01/W02/E07_key_stats.py#L54-L85):**
     - `if not history or (len(history) == 1): return 0.0` (lines 77–78): Equivalent to `if len(history) < 2: return 0.0`. Prevents both `ZeroDivisionError` when `len == 1` (`0 / 0`) and negative `-0.0` (`0 / -1`) when `len == 0`!
     - `switches / (len(history) - 1)` (line 85): Fencepost principle — `n` characters have `n - 1` adjacent pairs/transitions. `/` produces a `float` in `[0.0, 1.0]`.
 
@@ -450,8 +450,8 @@ def switch_rate(history):
 
 ## `E08_save_history.py` — Persistent Session Storage with `pathlib`
 
-- **File:** [E08_save_history.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py)
-- **Functions:** [`history_path(student_id)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L26-L37), [`save_history(history, student_id)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L40-L54), [`load_histories(student_id)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L57-L81), [`total_keys(student_id)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E08_save_history.py#L84-L96)
+- **File:** [E08_save_history.py](../assignment_01/W02/E08_save_history.py)
+- **Functions:** [`history_path(student_id)`](../assignment_01/W02/E08_save_history.py#L26-L37), [`save_history(history, student_id)`](../assignment_01/W02/E08_save_history.py#L40-L54), [`load_histories(student_id)`](../assignment_01/W02/E08_save_history.py#L57-L81), [`total_keys(student_id)`](../assignment_01/W02/E08_save_history.py#L84-L96)
 - **Difficulty Tier:** `Moderate`
 
 ### Your Submitted Code
@@ -529,8 +529,8 @@ def total_keys(student_id):
 
 ## `E09_ngram_sweep.py` — Offline N-Gram Hyperparameter Sweep
 
-- **File:** [E09_ngram_sweep.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py)
-- **Functions:** [`predict`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L29-L33) *(Given)*, [`update`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L36-L37) *(Given)*, [`accuracy(history, k)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L40-L83), [`sweep(history, ks=range(1, 9))`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L86-L95)
+- **File:** [E09_ngram_sweep.py](../assignment_01/W02/E09_ngram_sweep.py)
+- **Functions:** [`predict`](../assignment_01/W02/E09_ngram_sweep.py#L29-L33) *(Given)*, [`update`](../assignment_01/W02/E09_ngram_sweep.py#L36-L37) *(Given)*, [`accuracy(history, k)`](../assignment_01/W02/E09_ngram_sweep.py#L40-L83), [`sweep(history, ks=range(1, 9))`](../assignment_01/W02/E09_ngram_sweep.py#L86-L95)
 - **Difficulty Tier:** `Hard (8–10 Mark Target)`
 
 ### Your Submitted Code
@@ -581,7 +581,7 @@ def sweep(history, ks=range(1, 9)):
   - **`predict` & `update` (Given, lines 29–37):** Two critical changes from `E01_oracle.py`:
     1. `k` is passed explicitly as a parameter instead of reading a module global `K`, allowing multiple `k` values in one run.
     2. Ties (`counts[... + "d"] == counts[... + "f"]`) deterministically return `"f"` instead of `random.choice("fd")` so experiments are **100% reproducible** (same `history` + `k` always yields the exact same float).
-  - **In [`accuracy(history, k)`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L40-L83):**
+  - **In [`accuracy(history, k)`](../assignment_01/W02/E09_ngram_sweep.py#L40-L83):**
     - `if not history: return 0.0` (lines 71–72): Prevents `0 / 0` `ZeroDivisionError` on `""`.
     - `counts = Counter()` (line 74): Fresh, empty model so every `k` starts from zero prior knowledge.
     - `tmp_his = ""` (line 75): Prefix of `history` seen *so far* before the current keypress `char`.
@@ -590,7 +590,7 @@ def sweep(history, ks=range(1, 9)):
       2. `update(counts, tmp_his, char, k)` (line 79): Safe before `if key == char:` ONLY because `key` was already computed on line 78, AND safe because `tmp_his` has **not yet** had `char` appended!
       3. `if key == char: correct += 1` (lines 80–81): Tallies hits.
       4. `tmp_his += char` (line 82): Advances the visible history *after* both `predict` and `update` used the old `tmp_his`.
-  - **In [`sweep(history, ks=range(1, 9))`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/assignment_01/W02/E09_ngram_sweep.py#L86-L95):**
+  - **In [`sweep(history, ks=range(1, 9))`](../assignment_01/W02/E09_ngram_sweep.py#L86-L95):**
     - `ks=range(1, 9)`: Note `range` is **immutable**, so using `range(1, 9)` as a default argument is completely safe (unlike mutable `ks=[1, 2, ...]`)!
     - `dict = {}` (line 92): **Naming Watchout!** Shadows built-in `dict` (`results = {}` or `{k: accuracy(history, k) for k in ks}` is cleaner).
 

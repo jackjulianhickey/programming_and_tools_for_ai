@@ -27,56 +27,56 @@ Let `V` be the number of reachable vertices/states, `E` the number of edges/tran
 
 | Exercise File | Functions | Difficulty Tier | Time Complexity (Your Code) | Space Complexity (Your Code) |
 | :--- | :--- | :--- | :--- | :--- |
-| [E01_river.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py) | [`bfs_graph`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L154-L177), [`bfs`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L180-L205), [`dfs`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L208-L232), [`PriorityQueue`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L290-L353), [`dijkstra`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L356-L404) | Reference (Given) | BFS/DFS: `O(V + E)`<br>Dijkstra: `O((V + E) log E)` | BFS/DFS: `O(V)`<br>Dijkstra: `O(V + E)` |
-| [E02_neighbours.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py) | [`neighbours`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L18-L35)<br>[`is_edge`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L38-L50)<br>[`degree`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L53-L66) | Warm-up | `neighbours`: `O(d log d)`<br>`is_edge`: `O(1)` (`dict`) / `O(d)` (`list`)<br>`degree`: `O(d)` *(could be `O(1)`)* | `neighbours`: `O(d)`<br>`is_edge`: `O(1)`<br>`degree`: `O(1)` |
-| [E03_reachable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py) | [`reachable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py#L19-L48)<br>[`connected`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py#L50-L62) | Moderate | `reachable`: `O(V + E)`<br>`connected`: `O(V + E)` *(no early exit!)* | `O(V)` |
-| [E04_hops.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py) | [`hops_from`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L24-L52)<br>[`farthest_hops`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L55-L63) | Moderate | `hops_from`: `O(V + E)`<br>`farthest_hops`: `O(V + E)` | `O(V)` |
-| [E05_calculator.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py) | [`calc_successors`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L33-L43)<br>[`presses`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L46-L54)<br>[`fewest_presses`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L57-L67) | **Hard (8–10 Mark Target)** | `calc_successors`: `O(1)`<br>`presses` / `fewest_presses`: `O(3^k)` worst-case up to optimal depth `k` (`O(V_k)` states reached) | `O(3^k)` worst-case (`O(V_k)` in `came_from` & `frontier`) |
-| [E06_route.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py) | [`time_lost`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py#L17-L35)<br>[`quickest_times`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py#L38-L60) | **Hard (8–10 Mark Target)** | `time_lost`: `O((V + E) log E)`<br>`quickest_times`: `O(V * (V + E) log E)` *(runs `dijkstra` `V` times!)* | `O(V + E)` |
+| [E01_river.py](../week_06/W06/E01_river.py) | [`bfs_graph`](../week_06/W06/E01_river.py#L154-L177), [`bfs`](../week_06/W06/E01_river.py#L180-L205), [`dfs`](../week_06/W06/E01_river.py#L208-L232), [`PriorityQueue`](../week_06/W06/E01_river.py#L290-L353), [`dijkstra`](../week_06/W06/E01_river.py#L356-L404) | Reference (Given) | BFS/DFS: `O(V + E)`<br>Dijkstra: `O((V + E) log E)` | BFS/DFS: `O(V)`<br>Dijkstra: `O(V + E)` |
+| [E02_neighbours.py](../week_06/W06/E02_neighbours.py) | [`neighbours`](../week_06/W06/E02_neighbours.py#L18-L35)<br>[`is_edge`](../week_06/W06/E02_neighbours.py#L38-L50)<br>[`degree`](../week_06/W06/E02_neighbours.py#L53-L66) | Warm-up | `neighbours`: `O(d log d)`<br>`is_edge`: `O(1)` (`dict`) / `O(d)` (`list`)<br>`degree`: `O(d)` *(could be `O(1)`)* | `neighbours`: `O(d)`<br>`is_edge`: `O(1)`<br>`degree`: `O(1)` |
+| [E03_reachable.py](../week_06/W06/E03_reachable.py) | [`reachable`](../week_06/W06/E03_reachable.py#L19-L48)<br>[`connected`](../week_06/W06/E03_reachable.py#L50-L62) | Moderate | `reachable`: `O(V + E)`<br>`connected`: `O(V + E)` *(no early exit!)* | `O(V)` |
+| [E04_hops.py](../week_06/W06/E04_hops.py) | [`hops_from`](../week_06/W06/E04_hops.py#L24-L52)<br>[`farthest_hops`](../week_06/W06/E04_hops.py#L55-L63) | Moderate | `hops_from`: `O(V + E)`<br>`farthest_hops`: `O(V + E)` | `O(V)` |
+| [E05_calculator.py](../week_06/W06/E05_calculator.py) | [`calc_successors`](../week_06/W06/E05_calculator.py#L33-L43)<br>[`presses`](../week_06/W06/E05_calculator.py#L46-L54)<br>[`fewest_presses`](../week_06/W06/E05_calculator.py#L57-L67) | **Hard (8–10 Mark Target)** | `calc_successors`: `O(1)`<br>`presses` / `fewest_presses`: `O(3^k)` worst-case up to optimal depth `k` (`O(V_k)` states reached) | `O(3^k)` worst-case (`O(V_k)` in `came_from` & `frontier`) |
+| [E06_route.py](../week_06/W06/E06_route.py) | [`time_lost`](../week_06/W06/E06_route.py#L17-L35)<br>[`quickest_times`](../week_06/W06/E06_route.py#L38-L60) | **Hard (8–10 Mark Target)** | `time_lost`: `O((V + E) log E)`<br>`quickest_times`: `O(V * (V + E) log E)` *(runs `dijkstra` `V` times!)* | `O(V + E)` |
 
 ---
 
 ## 2. Reference Context: `E01_river.py` (Given Code)
 
-**File:** [E01_river.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py)
+**File:** [E01_river.py](../week_06/W06/E01_river.py)
 
-Every exercise in Week 6 imports data structures, graphs, or search routines directly from [E01_river.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py). You must be comfortable explaining any part of `E01` if asked how your functions work under the hood.
+Every exercise in Week 6 imports data structures, graphs, or search routines directly from [E01_river.py](../week_06/W06/E01_river.py). You must be comfortable explaining any part of `E01` if asked how your functions work under the hood.
 
 ### 2.1 Two Explicit Graph Shapes (`RIVER_GRAPH` vs. `ROADS`)
-- **`RIVER_GRAPH`** ([`RIVER_GRAPH`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L43-L54), `dict[str, list[str]]`): Unweighted adjacency list of the 10 safe states (out of $2^4 = 16$ total `"L"`/`"R"` strings for Farmer, Wolf, Goat, Cabbage). States are 4-character strings (`"LLLL"` to `"RRRR"`), which are **immutable and hashable**, so they can serve as `dict` keys and `set` members.
-- **`ROADS`** ([`ROADS`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L65-L78), `dict[str, dict[str, int]]`): Weighted undirected Connemara road network (12 towns, driving times in minutes). Because iterating over a Python `dict` yields its **keys**, `for nxt in graph[state]:` works identically on both `RIVER_GRAPH` and `ROADS` — though on `ROADS` it silently ignores the minute weights!
+- **`RIVER_GRAPH`** ([`RIVER_GRAPH`](../week_06/W06/E01_river.py#L43-L54), `dict[str, list[str]]`): Unweighted adjacency list of the 10 safe states (out of $2^4 = 16$ total `"L"`/`"R"` strings for Farmer, Wolf, Goat, Cabbage). States are 4-character strings (`"LLLL"` to `"RRRR"`), which are **immutable and hashable**, so they can serve as `dict` keys and `set` members.
+- **`ROADS`** ([`ROADS`](../week_06/W06/E01_river.py#L65-L78), `dict[str, dict[str, int]]`): Weighted undirected Connemara road network (12 towns, driving times in minutes). Because iterating over a Python `dict` yields its **keys**, `for nxt in graph[state]:` works identically on both `RIVER_GRAPH` and `ROADS` — though on `ROADS` it silently ignores the minute weights!
 
 ### 2.2 Explicit Graph Lookup vs. Implicit Graph Generation
-Compare [`bfs_graph`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L154-L177) and [`bfs`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L180-L205):
+Compare [`bfs_graph`](../week_06/W06/E01_river.py#L154-L177) and [`bfs`](../week_06/W06/E01_river.py#L180-L205):
 - Line 173 in `bfs_graph`: `for nxt in graph[state]:` (requires the entire graph to exist in memory upfront).
-- Line 201 in `bfs`: `for nxt in successors(state):` (computes neighbours **lazily on demand** via a function/generator like [`successors`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L102-L133)).
+- Line 201 in `bfs`: `for nxt in successors(state):` (computes neighbours **lazily on demand** via a function/generator like [`successors`](../week_06/W06/E01_river.py#L102-L133)).
 - **Why this matters:** In AI search (Rubik's cube with $\sim 4.3 \times 10^{19}$ states, chess, or `E05`'s **infinite** calculator graph), building `graph` as a `dict` is impossible. Passing a `successors` function lets `bfs` materialize only the states it actually visits. Conversely, any explicit `dict` graph `G` can be turned into a successor function with `lambda node: G[node]`.
 
 ### 2.3 `came_from` & `path_to`: One Dict Doing Two Jobs
-- In [`bfs_graph`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L168), `came_from = {start: None}` acts simultaneously as:
+- In [`bfs_graph`](../week_06/W06/E01_river.py#L168), `came_from = {start: None}` acts simultaneously as:
   1. **The `visited` set** (`if nxt not in came_from:` is an `O(1)` average hash lookup preventing cycles and duplicate frontier entries).
   2. **The parent-pointer tree** mapping each reached state to the state that first discovered it.
-- [`path_to`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L136-L151) reconstructs the route by walking backwards from `goal` until hitting the sentinel `None` at `start`, using `path.append(...)` (`O(1)` amortized) followed by `path.reverse()` (`O(L)`), avoiding `path.insert(0, ...)` which would shift elements and take `O(L^2)`.
+- [`path_to`](../week_06/W06/E01_river.py#L136-L151) reconstructs the route by walking backwards from `goal` until hitting the sentinel `None` at `start`, using `path.append(...)` (`O(1)` amortized) followed by `path.reverse()` (`O(L)`), avoiding `path.insert(0, ...)` which would shift elements and take `O(L^2)`.
 
 ### 2.4 `bfs` (`deque`) vs. `dfs` (`list`)
-- [`bfs`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L180-L205) uses `collections.deque` (a doubly-linked list of fixed-size blocks) so `frontier.append(nxt)` (right) and `frontier.popleft()` (left, FIFO) are both **`O(1)`**. Using a Python `list` with `frontier.pop(0)` would shift every remaining element left in `O(V)` time per pop, degrading BFS from `O(V + E)` to `O(V^2 + E)`.
-- [`dfs`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L208-L232) uses a plain `list` as a LIFO stack (`append` + `pop()` from the right end, both `O(1)` amortized). It finds *a* path (on finite graphs), **not** guaranteed to be shortest, and can diverge infinitely on infinite graphs even when a 1-step solution exists.
+- [`bfs`](../week_06/W06/E01_river.py#L180-L205) uses `collections.deque` (a doubly-linked list of fixed-size blocks) so `frontier.append(nxt)` (right) and `frontier.popleft()` (left, FIFO) are both **`O(1)`**. Using a Python `list` with `frontier.pop(0)` would shift every remaining element left in `O(V)` time per pop, degrading BFS from `O(V + E)` to `O(V^2 + E)`.
+- [`dfs`](../week_06/W06/E01_river.py#L208-L232) uses a plain `list` as a LIFO stack (`append` + `pop()` from the right end, both `O(1)` amortized). It finds *a* path (on finite graphs), **not** guaranteed to be shortest, and can diverge infinitely on infinite graphs even when a 1-step solution exists.
 
 ### 2.5 `PriorityQueue` (`heapq`) & `dijkstra`
-- [`PriorityQueue`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L290-L353) wraps Python's min-heap module `heapq`.
+- [`PriorityQueue`](../week_06/W06/E01_river.py#L290-L353) wraps Python's min-heap module `heapq`.
   - **Why `(priority, self._count, item)` on line 334?** Python compares tuples lexicographically element-by-element. If two items tie on `priority`, comparing `self._count` (a strictly increasing integer `0, 1, 2, ...`) does **two crucial jobs**: (1) breaks ties in FIFO insertion order, and (2) ensures Python **never** compares `item` against `item` (which would crash with `TypeError` if states were `dict`s or custom objects without `<`).
   - `push` and `pop` each run in **`O(log H)`** where `H` is the current heap size.
-- [`dijkstra`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L356-L404):
+- [`dijkstra`](../week_06/W06/E01_river.py#L356-L404):
   - `came_from` stores `(predecessor, best_cost_so_far)` pairs: `came_from = {start: (None, 0)}`.
-  - **Edge relaxation & Lazy Deletion ([lines 400–403](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L400-L403)):** Unlike BFS, the first path discovered to `nxt` may not be the cheapest! Whenever `cost + weight < came_from[nxt][1]`, Dijkstra updates `came_from[nxt]` and calls `frontier.push(nxt, cost + weight)`. Because `heapq` has no `O(log V)` `decrease_key` operation, the older higher-cost entry `(old_cost, old_count, nxt)` stays inside `self._heap` as a **stale entry** ("lazy deletion").
-  - **Subtle detail in `E01`'s `dijkstra`:** Notice `dijkstra` checks `if node == goal:` **when popping** ([line 395](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L395)), *never* when pushing, because `goal` might be pushed early via an expensive fewer-road route and improved later via a cheaper multi-road route before `goal` reaches the top of the min-heap. Also note `E01` does not write `if cost > came_from[node][1]: continue` after `pop()`; for non-negative edge weights, popping a stale `(node, cost)` still preserves correctness because `cost > came_from[node][1]` cannot beat already-relaxed neighbour costs, though adding `if cost > came_from[node][1]: continue` avoids redundant `successors(node)` expansions.
+  - **Edge relaxation & Lazy Deletion ([lines 400–403](../week_06/W06/E01_river.py#L400-L403)):** Unlike BFS, the first path discovered to `nxt` may not be the cheapest! Whenever `cost + weight < came_from[nxt][1]`, Dijkstra updates `came_from[nxt]` and calls `frontier.push(nxt, cost + weight)`. Because `heapq` has no `O(log V)` `decrease_key` operation, the older higher-cost entry `(old_cost, old_count, nxt)` stays inside `self._heap` as a **stale entry** ("lazy deletion").
+  - **Subtle detail in `E01`'s `dijkstra`:** Notice `dijkstra` checks `if node == goal:` **when popping** ([line 395](../week_06/W06/E01_river.py#L395)), *never* when pushing, because `goal` might be pushed early via an expensive fewer-road route and improved later via a cheaper multi-road route before `goal` reaches the top of the min-heap. Also note `E01` does not write `if cost > came_from[node][1]: continue` after `pop()`; for non-negative edge weights, popping a stale `(node, cost)` still preserves correctness because `cost > came_from[node][1]` cannot beat already-relaxed neighbour costs, though adding `if cost > came_from[node][1]: continue` avoids redundant `successors(node)` expansions.
 
 ---
 
 ## 3. `E02_neighbours.py` — Reading Explicit Graph Dicts
 
-- **File:** [E02_neighbours.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py)
-- **Functions:** [`neighbours`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L18-L35), [`is_edge`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L38-L50), [`degree`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L53-L66)
+- **File:** [E02_neighbours.py](../week_06/W06/E02_neighbours.py)
+- **Functions:** [`neighbours`](../week_06/W06/E02_neighbours.py#L18-L35), [`is_edge`](../week_06/W06/E02_neighbours.py#L38-L50), [`degree`](../week_06/W06/E02_neighbours.py#L53-L66)
 - **Difficulty Tier:** Warm-up
 
 ### Your Code
@@ -113,15 +113,15 @@ def degree(graph, node):
 
 - **2-Sentence Elevator Pitch:** These three helper functions inspect an explicit adjacency-dictionary graph—returning a node's sorted neighbour list, testing whether a directed edge `(a, b)` exists, and counting a node's outgoing edges—while returning safe defaults (`[]`, `False`, `0`) for unknown nodes instead of raising `KeyError`. All three work unchanged on both unweighted (`dict` of `list`s) and weighted (`dict` of `dict`s) graphs because iterating or checking `in` on a Python `dict` operates on its keys.
 - **Line-by-Line & Variable Breakdown:**
-  - **In [`neighbours`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L18-L35):**
+  - **In [`neighbours`](../week_06/W06/E02_neighbours.py#L18-L35):**
     - `L = []` (line 30): Accumulator list initialized empty so it can be returned immediately on line 32 if `node not in graph`. *(Interview self-awareness note: `L` is a capital single-letter name for "list"; if asked about naming, say a descriptive lowercase name like `adj` or `result`—or the one-liner `return sorted(graph.get(node, []))`—follows PEP 8 better.)*
     - `if node not in graph: return L` (lines 31–32): `O(1)` average hash-table guard against `KeyError` when `node` (e.g., `"Dublin"`) is absent.
     - `for nxt in graph[node]: L.append(nxt)` (lines 33–34): Iterates over `graph[node]`. When `graph` is `RIVER_GRAPH`, `graph[node]` is a `list[str]`; when `graph` is `ROADS`, `graph[node]` is a `dict[str, int]` and iterating yields its town-name keys (`nxt` = "next state/node").
     - `return sorted(L)` (line 35): Returns a new sorted `list` via Timsort for deterministic output regardless of insertion order.
-  - **In [`is_edge`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L38-L50):**
+  - **In [`is_edge`](../week_06/W06/E02_neighbours.py#L38-L50):**
     - `if a not in graph: return False` (lines 48–49): Guards `graph[a]` when source `a` is unknown.
     - `return True if b in graph[a] else False` (line 50): Tests membership of `b` in `graph[a]`. **Code quirk to know:** `b in graph[a]` *already* evaluates to `bool` (`True` or `False`), so the conditional expression `True if ... else False` is redundant; `return a in graph and b in graph[a]` is idiomatic. However, **algorithmically your `is_edge` beats the official solution** (`return b in neighbours(graph, a)`), which unnecessarily copies and *sorts* all neighbours in `O(d log d)` before scanning!
-  - **In [`degree`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E02_neighbours.py#L53-L66):**
+  - **In [`degree`](../week_06/W06/E02_neighbours.py#L53-L66):**
     - `num = 0` (line 61): Counter for outgoing edges, returned immediately (`0`) if `node not in graph`.
     - `for edge in graph[node]: num += 1` (lines 64–65): Counts each neighbour key/element `edge` in `graph[node]`. *(Note: `edge` is actually the neighbouring vertex name rather than a `(u, v)` tuple, and `len(graph[node])` would retrieve this count in `O(1)` instead of `O(d)`.)*
 
@@ -168,8 +168,8 @@ def degree(graph, node):
 
 ## 4. `E03_reachable.py` — Exhaustive State-Space Exploration
 
-- **File:** [E03_reachable.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py)
-- **Functions:** [`reachable`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py#L19-L48), [`connected`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E03_reachable.py#L50-L62)
+- **File:** [E03_reachable.py](../week_06/W06/E03_reachable.py)
+- **Functions:** [`reachable`](../week_06/W06/E03_reachable.py#L19-L48), [`connected`](../week_06/W06/E03_reachable.py#L50-L62)
 - **Difficulty Tier:** Moderate
 
 ### Your Code
@@ -249,8 +249,8 @@ def connected(successors, a, b):
 
 ## 5. `E04_hops.py` — Unweighted Single-Source Shortest Distances
 
-- **File:** [E04_hops.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py)
-- **Functions:** [`hops_from`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L24-L52), [`farthest_hops`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L55-L63)
+- **File:** [E04_hops.py](../week_06/W06/E04_hops.py)
+- **Functions:** [`hops_from`](../week_06/W06/E04_hops.py#L24-L52), [`farthest_hops`](../week_06/W06/E04_hops.py#L55-L63)
 - **Difficulty Tier:** Moderate (with high-value Embedded Question!)
 
 ### Your Code
@@ -315,8 +315,8 @@ def farthest_hops(successors, start):
   - `farthest_hops`: **`O(V + E)`** (`O(V + E)` for `hops_from` + `O(V)` for `max(...)`).
 - **Space Complexity:** **`O(V)`** for the `hops` dictionary and `frontier` deque.
 - **Embedded File Question (`# ANSWER` Review & Upgrade):**
-  - *Question ([lines 13–16](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L13-L16)):* Why is it safe for `hops_from` to record a state's distance the first time it sees it and never change it, and what would go wrong on `ROADS` if we wanted minutes rather than roads?
-  - *Your written answer ([lines 66–67](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L66-L67)):* Solid intuition ("moves outwards in circles" and "2 roads might take more time than a path with more roads").
+  - *Question ([lines 13–16](../week_06/W06/E04_hops.py#L13-L16)):* Why is it safe for `hops_from` to record a state's distance the first time it sees it and never change it, and what would go wrong on `ROADS` if we wanted minutes rather than roads?
+  - *Your written answer ([lines 66–67](../week_06/W06/E04_hops.py#L66-L67)):* Solid intuition ("moves outwards in circles" and "2 roads might take more time than a path with more roads").
   - **10/10 Spoken Upgrade for the Interview:**
     1. **Why BFS's first-seen distance is optimal:** Because every move costs `+1` and `frontier` is FIFO, the queue maintains a **monotonic two-layer invariant**—at any moment `frontier` holds only states at distance $d$ followed by states at distance $d + 1$. Therefore, the first time `nxt` is reached (from a state at distance $d$), no state popped later can have distance $< d$, so no path can reach `nxt` in fewer than $d + 1$ moves.
     2. **Two concrete `ROADS` counterexamples where minutes break this:**
@@ -334,8 +334,8 @@ def farthest_hops(successors, start):
 
 ## 6. `E05_calculator.py` — BFS on an Infinite Implicit Graph
 
-- **File:** [E05_calculator.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py)
-- **Functions:** [`calc_successors`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L33-L43), [`presses`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L46-L54), [`fewest_presses`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L57-L67)
+- **File:** [E05_calculator.py](../week_06/W06/E05_calculator.py)
+- **Functions:** [`calc_successors`](../week_06/W06/E05_calculator.py#L33-L43), [`presses`](../week_06/W06/E05_calculator.py#L46-L54), [`fewest_presses`](../week_06/W06/E05_calculator.py#L57-L67)
 - **Difficulty Tier:** **Hard (8–10 Mark Target)**
 
 ### Your Code
@@ -408,8 +408,8 @@ def fewest_presses(target):
   - `calc_successors(n)`: `O(1)` time and `O(1)` space.
   - `presses(target)` / `fewest_presses(target)`: Let $k$ be the minimum number of presses to reach an even `target` (note $k = O(\log |\text{target}|)$ because repeatedly multiplying by 3 and adjusting by $\pm 2$ builds numbers in base 3!). With branching factor $b = 3$, BFS explores at most $1 + 3 + 3^2 + \dots + 3^k = O(3^k)$ states before popping `target` (and significantly fewer in practice due to duplicate-state pruning in `came_from`, e.g., for `target = 100`, $k = 7$, $3^7 = 2187$, and `came_from` actually visits fewer than 700 integers!). Both **time** and **space** are **`O(b^k)` = `O(3^k)`** (or **`O(V_k)`** where `V_k` is the number of distinct states within $k$ steps of `0`), and $\infty$ if `target` is odd.
 - **Embedded File Question (`# ANSWER` Review & Mathematical Proof):**
-  - *Question ([lines 25–27](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L25-L27)):* Why does `fewest_presses(100)` return in a fraction of a second, while `fewest_presses(101)` never returns?
-  - *Your written answer ([lines 70–72](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E05_calculator.py#L70-L72)):* Spot-on! Spotlights both **even parity invariance** and the **infinite state space**.
+  - *Question ([lines 25–27](../week_06/W06/E05_calculator.py#L25-L27)):* Why does `fewest_presses(100)` return in a fraction of a second, while `fewest_presses(101)` never returns?
+  - *Your written answer ([lines 70–72](../week_06/W06/E05_calculator.py#L70-L72)):* Spot-on! Spotlights both **even parity invariance** and the **infinite state space**.
   - **Crisp Mathematical Proof if Asked to Formalize:**
     - **Parity Invariant:** Let $P(n)$ be the property "$n$ is an even integer" ($n \equiv 0 \pmod 2$).
       1. *Base case:* Start state $0 = 2(0)$ is even.
@@ -428,8 +428,8 @@ def fewest_presses(target):
 
 ## 7. `E06_route.py` — BFS ("Fewest Roads") vs. Dijkstra ("Least Time")
 
-- **File:** [E06_route.py](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py)
-- **Functions:** [`time_lost`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py#L17-L35), [`quickest_times`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E06_route.py#L38-L60)
+- **File:** [E06_route.py](../week_06/W06/E06_route.py)
+- **Functions:** [`time_lost`](../week_06/W06/E06_route.py#L17-L35), [`quickest_times`](../week_06/W06/E06_route.py#L38-L60)
 - **Difficulty Tier:** **Hard (8–10 Mark Target)**
 
 ### Your Code
@@ -461,7 +461,7 @@ def quickest_times(start):
 - **2-Sentence Elevator Pitch:** `time_lost` quantifies in minutes the penalty of choosing an unweighted "fewest roads" route (`bfs_graph`) over a weighted "minimum driving time" route (`dijkstra`) on Connemara's `ROADS` map. `quickest_times` uses a dictionary comprehension to map every town in `ROADS` to its minimum driving time from `start`.
 - **Line-by-Line & Variable Breakdown:**
   - `fewest_roads = bfs_graph(ROADS, start, goal)` (line 31): Runs unweighted BFS on `ROADS` (`dict` of `dict`s), returning a `list[str]` of towns with the minimum number of road segments, ignoring minute weights.
-  - `fewest_roads_time = road_time(fewest_roads)` (line 32): Passes that town list to `E01`'s [`road_time`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E01_river.py#L279-L287) (`sum(ROADS[a][b] for a, b in zip(route, route[1:]))`) to sum the actual driving minutes of the BFS route.
+  - `fewest_roads_time = road_time(fewest_roads)` (line 32): Passes that town list to `E01`'s [`road_time`](../week_06/W06/E01_river.py#L279-L287) (`sum(ROADS[a][b] for a, b in zip(route, route[1:]))`) to sum the actual driving minutes of the BFS route.
   - `quickest_roads_time, quickest_path = dijkstra(roads_from, start, goal)` (line 34): Unpacks the `(cost, path)` tuple returned by `dijkstra`. *(Minor style note: `quickest_path` is unused, so Python convention often names it `_` as in `quickest_roads_time, _ = ...`.)*
   - `return fewest_roads_time - quickest_roads_time` (line 35): Returns the non-negative difference in minutes (`0` when BFS happens to pick an optimal-time route).
   - `return {town: dijkstra(roads_from, start, town)[0] for town in ROADS}` (line 60): Dictionary comprehension iterating over all 12 town keys in `ROADS`, running `dijkstra` to `town`, and indexing `[0]` to keep just the `cost` integer (concise version of your commented-out accumulator loop on lines 54–59).
@@ -495,7 +495,7 @@ def quickest_times(start):
   - `time_lost`: `O(V + E)` for `bfs_graph` + `O(V)` for `road_time` + `O((V + E) log E)` for `dijkstra` = **`O((V + E) log E)`** (which equals `O((V + E) log V)` on simple graphs since $E \le V^2 \implies \log E \le 2 \log V$).
   - `quickest_times` **(YOUR CODE — EXPECT THIS QUESTION!):** Your dict comprehension calls `dijkstra(roads_from, start, town)` **once for each of the `V` towns in `ROADS`**, giving **`O(V * (V + E) log V)`**! On `ROADS` (`V = 12`), 12 searches take microseconds, and because `E06` only imported `dijkstra` (which requires a `goal`) and not `PriorityQueue`, composing `dijkstra` was the intended short solution.
   - **How to optimize `quickest_times` by a factor of `V` to `O((V + E) log V)`:**
-    Compare `quickest_times` with `E04`'s [`hops_from`](file:///Users/jackhickey/Documents/university/Semester1/programming_and_tools_for_ai/W06/W06/E04_hops.py#L24-L52)! Just as removing `if state == goal:` from `bfs` let **one** BFS compute shortest hop counts to *every* vertex at once, removing `if node == goal:` from `dijkstra` and letting the `PriorityQueue` run until empty computes shortest driving times from `start` to **all `V` towns in ONE single-source Dijkstra pass** (`O((V + E) log V)`):
+    Compare `quickest_times` with `E04`'s [`hops_from`](../week_06/W06/E04_hops.py#L24-L52)! Just as removing `if state == goal:` from `bfs` let **one** BFS compute shortest hop counts to *every* vertex at once, removing `if node == goal:` from `dijkstra` and letting the `PriorityQueue` run until empty computes shortest driving times from `start` to **all `V` towns in ONE single-source Dijkstra pass** (`O((V + E) log V)`):
     ```python
     frontier = PriorityQueue()
     frontier.push(start, 0)
